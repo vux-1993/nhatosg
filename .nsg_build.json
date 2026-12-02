@@ -1,7 +1,7 @@
 {
-  "base_web_commit": "6097d91f453fc97f7153ae46f0ba3486b1a77de2",
-  "db_fingerprint": "8099eb4294d2fb746a96741cc6c09bb83d56b4e475bd95cb4de373ff3b8613c1",
-  "payload_sha256": "e199f49098008d59633b33cae5ad2257b0d14d097f2dafc75808a8f69c30eab2",
+  "base_web_commit": "9fe299c9b2c3a8c1e89cd1b42e088993f5d2c798",
+  "db_fingerprint": "5bc7ea579b83326ca88eac864bf43f829ab1ab6f82ca08d6ab6f47257e7109f0",
+  "payload_sha256": "ee37c997357865b0f309e72d5ca6a6cad0acda3d4317059784b0fa50664e36a6",
   "property_schema_sha256": "f2081bb8d223cb3f41702b5c745f178a30e60f71422dc154f00a3338d7791535",
   "public_schema_version": "3.9-SEO-MAX",
   "publish_hold_scope_sha256": "3b3de331260a4aedc99bdd319a1858149d8395a3a077e96f12ca879b50525807",
