@@ -4799,6 +4799,2395 @@ window.__OPTIMIZED_IMAGE_MAP__ = {
     "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-1-4efd.webp",
     "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-1-4efd.webp",
     "lightbox": "https://media.nhatosg.com.vn/web_images/public/lightbox/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-1-4efd.webp"
+  },
+  "web_images\\nsg-0893\\ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-1-4efd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-1-4efd-27473ee5adc6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-1-4efd-27473ee5adc6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-1-4efd-27473ee5adc6.webp"
+  },
+  "web_images\\nsg-0893\\ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-2-3fb5-47ec773fdfa9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-2-3fb5-47ec773fdfa9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0893/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0893-hinh-2-3fb5-47ec773fdfa9.webp"
+  },
+  "web_images\\nsg-0913\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0913/01-44a290760035.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0913/01-44a290760035.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0913/01-44a290760035.webp"
+  },
+  "web_images\\nsg-0913\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0913/02-e5ff36a8ad49.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0913/02-e5ff36a8ad49.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0913/02-e5ff36a8ad49.webp"
+  },
+  "web_images\\nsg-0913\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0913/03-299a5daba06a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0913/03-299a5daba06a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0913/03-299a5daba06a.webp"
+  },
+  "web_images\\nsg-0912\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0912/01-4dd90af031d5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0912/01-4dd90af031d5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0912/01-4dd90af031d5.webp"
+  },
+  "web_images\\nsg-0912\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0912/02-ba333b96d467.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0912/02-ba333b96d467.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0912/02-ba333b96d467.webp"
+  },
+  "web_images\\nsg-0912\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0912/03-3f70810408bf.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0912/03-3f70810408bf.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0912/03-3f70810408bf.webp"
+  },
+  "web_images\\nsg-0911\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0911/01-0721e0fcaffc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0911/01-0721e0fcaffc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0911/01-0721e0fcaffc.webp"
+  },
+  "web_images\\nsg-0911\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0911/02-ec2d23d8888b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0911/02-ec2d23d8888b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0911/02-ec2d23d8888b.webp"
+  },
+  "web_images\\nsg-0903\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0903/01-aea7c1bb895d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0903/01-aea7c1bb895d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0903/01-aea7c1bb895d.webp"
+  },
+  "web_images\\nsg-0903\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0903/02-e7d2bf56f6d8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0903/02-e7d2bf56f6d8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0903/02-e7d2bf56f6d8.webp"
+  },
+  "web_images\\nsg-0903\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0903/03-552ea4887aa7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0903/03-552ea4887aa7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0903/03-552ea4887aa7.webp"
+  },
+  "web_images\\nsg-0914\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/01-293225271a97.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/01-293225271a97.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/01-293225271a97.webp"
+  },
+  "web_images\\nsg-0914\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/02-d4d453e184c2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/02-d4d453e184c2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/02-d4d453e184c2.webp"
+  },
+  "web_images\\nsg-0914\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/03-c17e079b9527.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/03-c17e079b9527.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/03-c17e079b9527.webp"
+  },
+  "web_images\\nsg-0914\\04.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/04-b8b168f6ebee.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/04-b8b168f6ebee.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/04-b8b168f6ebee.webp"
+  },
+  "web_images\\nsg-0914\\05.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/05-588bd69197d4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/05-588bd69197d4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/05-588bd69197d4.webp"
+  },
+  "web_images\\nsg-0914\\06.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/06-b2d6210eb6d2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/06-b2d6210eb6d2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/06-b2d6210eb6d2.webp"
+  },
+  "web_images\\nsg-0914\\07.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0914/07-4d07db048f34.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0914/07-4d07db048f34.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0914/07-4d07db048f34.webp"
+  },
+  "web_images\\nsg-0562\\ban-quy-dat-tai-san-hien-huu-duong-luy-ban-bich-phuong-hoa-thanh-tan-phu-nsg-0562-hinh-3-c315c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0562/ban-quy-dat-tai-san-hien-huu-duong-luy-ban-bich-phuong-hoa-thanh-tan-phu-nsg-0562-hinh-3-c315c-df716358e1c2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0562/ban-quy-dat-tai-san-hien-huu-duong-luy-ban-bich-phuong-hoa-thanh-tan-phu-nsg-0562-hinh-3-c315c-df716358e1c2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0562/ban-quy-dat-tai-san-hien-huu-duong-luy-ban-bich-phuong-hoa-thanh-tan-phu-nsg-0562-hinh-3-c315c-df716358e1c2.webp"
+  },
+  "web_images\\nsg-0550\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0550/03-1ab4f9ad2c6d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0550/03-1ab4f9ad2c6d.webp"
+  },
+  "web_images\\nsg-0550\\04.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0550/04-9b16cffced56.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0550/04-9b16cffced56.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0550/04-9b16cffced56.webp"
+  },
+  "web_images\\nsg-0550\\05.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0550/05-42ec594e4e3d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0550/05-42ec594e4e3d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0550/05-42ec594e4e3d.webp"
+  },
+  "web_images\\nsg-0792\\ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-2-c5420.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-2-c5420-690f045118d6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-2-c5420-690f045118d6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-2-c5420-690f045118d6.webp"
+  },
+  "web_images\\nsg-0792\\ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-3-70f79.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-3-70f79-4e9807d792af.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-3-70f79-4e9807d792af.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0792/ban-nha-pho-mat-tien-duong-nguyen-trai-phuong-ben-thanh-quan-1-nsg-0792-hinh-3-70f79-4e9807d792af.webp"
+  },
+  "web_images\\nsg-0888\\ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-2-3fb5-640d965b4c80.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-2-3fb5-640d965b4c80.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-2-3fb5-640d965b4c80.webp"
+  },
+  "web_images\\nsg-0888\\ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-3-f996-2b311ff7ac56.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-3-f996-2b311ff7ac56.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-3-f996-2b311ff7ac56.webp"
+  },
+  "web_images\\nsg-0888\\ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-4-2de4-4b8b886866dc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-4-2de4-4b8b886866dc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-4-2de4-4b8b886866dc.webp"
+  },
+  "web_images\\nsg-0888\\ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-5-1350-c0c199fb7f69.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-5-1350-c0c199fb7f69.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0888/ban-toa-van-phong-phuong-phu-nhuan-phu-nhuan-nsg-0888-hinh-5-1350-c0c199fb7f69.webp"
+  },
+  "web_images\\nsg-0596\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0596/01-38980d83b33a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0596/01-38980d83b33a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0596/01-38980d83b33a.webp"
+  },
+  "web_images\\nsg-0910\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0910/01-9866e66aefdc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0910/01-9866e66aefdc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0910/01-9866e66aefdc.webp"
+  },
+  "web_images\\nsg-0909\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/01-3265b585d270.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/01-3265b585d270.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/01-3265b585d270.webp"
+  },
+  "web_images\\nsg-0909\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/02-37640b57cf87.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/02-37640b57cf87.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/02-37640b57cf87.webp"
+  },
+  "web_images\\nsg-0909\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/03-a92c119cd084.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/03-a92c119cd084.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/03-a92c119cd084.webp"
+  },
+  "web_images\\nsg-0909\\04.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/04-9dab25463c8c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/04-9dab25463c8c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/04-9dab25463c8c.webp"
+  },
+  "web_images\\nsg-0909\\05.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/05-dc282c1bd328.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/05-dc282c1bd328.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/05-dc282c1bd328.webp"
+  },
+  "web_images\\nsg-0909\\06.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0909/06-b3ba47ad2162.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0909/06-b3ba47ad2162.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0909/06-b3ba47ad2162.webp"
+  },
+  "web_images\\nsg-0908\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0908/01-e4c7a3e8d5b9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0908/01-e4c7a3e8d5b9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0908/01-e4c7a3e8d5b9.webp"
+  },
+  "web_images\\nsg-0908\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0908/02-33d175452e52.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0908/02-33d175452e52.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0908/02-33d175452e52.webp"
+  },
+  "web_images\\nsg-0908\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0908/03-a922ab0bd591.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0908/03-a922ab0bd591.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0908/03-a922ab0bd591.webp"
+  },
+  "web_images\\nsg-0907\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0907/01-381a607bfd0c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0907/01-381a607bfd0c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0907/01-381a607bfd0c.webp"
+  },
+  "web_images\\nsg-0907\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0907/02-f77db1b30e69.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0907/02-f77db1b30e69.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0907/02-f77db1b30e69.webp"
+  },
+  "web_images\\nsg-0907\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0907/03-de388b786f7b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0907/03-de388b786f7b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0907/03-de388b786f7b.webp"
+  },
+  "web_images\\nsg-0906\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/01-94589036c565.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/01-94589036c565.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/01-94589036c565.webp"
+  },
+  "web_images\\nsg-0906\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/02-00ac0df514eb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/02-00ac0df514eb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/02-00ac0df514eb.webp"
+  },
+  "web_images\\nsg-0906\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/03-085917f8fc8c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/03-085917f8fc8c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/03-085917f8fc8c.webp"
+  },
+  "web_images\\nsg-0906\\04.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/04-faca99f94ffd.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/04-faca99f94ffd.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/04-faca99f94ffd.webp"
+  },
+  "web_images\\nsg-0906\\05.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/05-d896be90fd9a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/05-d896be90fd9a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/05-d896be90fd9a.webp"
+  },
+  "web_images\\nsg-0906\\06.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/06-a33a3171a6b1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/06-a33a3171a6b1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/06-a33a3171a6b1.webp"
+  },
+  "web_images\\nsg-0906\\07.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/07-4d38d705bb86.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/07-4d38d705bb86.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/07-4d38d705bb86.webp"
+  },
+  "web_images\\nsg-0906\\08.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/08-563af457a038.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/08-563af457a038.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/08-563af457a038.webp"
+  },
+  "web_images\\nsg-0906\\09.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/09-3214ec7e3053.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/09-3214ec7e3053.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/09-3214ec7e3053.webp"
+  },
+  "web_images\\nsg-0906\\10.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/10-f6edbafa5a6c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/10-f6edbafa5a6c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/10-f6edbafa5a6c.webp"
+  },
+  "web_images\\nsg-0906\\11.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0906/11-0d1b52247f4f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0906/11-0d1b52247f4f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0906/11-0d1b52247f4f.webp"
+  },
+  "web_images\\nsg-0902\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0902/01-509540706483.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0902/01-509540706483.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0902/01-509540706483.webp"
+  },
+  "web_images\\nsg-0902\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0902/02-7acd109fa081.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0902/02-7acd109fa081.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0902/02-7acd109fa081.webp"
+  },
+  "web_images\\nsg-0902\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0902/03-e73747558813.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0902/03-e73747558813.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0902/03-e73747558813.webp"
+  },
+  "web_images\\nsg-0901\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0901/01-90f2541781df.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0901/01-90f2541781df.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0901/01-90f2541781df.webp"
+  },
+  "web_images\\nsg-0901\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0901/02-6ff0529bd969.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0901/02-6ff0529bd969.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0901/02-6ff0529bd969.webp"
+  },
+  "web_images\\nsg-0901\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0901/03-c9cd13d07bd5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0901/03-c9cd13d07bd5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0901/03-c9cd13d07bd5.webp"
+  },
+  "web_images\\nsg-0901\\04.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0901/04-e845fc21853d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0901/04-e845fc21853d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0901/04-e845fc21853d.webp"
+  },
+  "web_images\\nsg-0725\\ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-2-21c8d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-2-21c8d-057f7297873b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-2-21c8d-057f7297873b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-2-21c8d-057f7297873b.webp"
+  },
+  "web_images\\nsg-0725\\ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-3-811c6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-3-811c6-5f84afe9b0a4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-3-811c6-5f84afe9b0a4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0725/ban-khach-san-phuong-2-tan-binh-nsg-0725-hinh-3-811c6-5f84afe9b0a4.webp"
+  },
+  "web_images\\nsg-0900\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0900/01-40077d83d9a9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0900/01-40077d83d9a9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0900/01-40077d83d9a9.webp"
+  },
+  "web_images\\nsg-0900\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0900/02-e932c1d71ca2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0900/02-e932c1d71ca2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0900/02-e932c1d71ca2.webp"
+  },
+  "web_images\\nsg-0900\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0900/03-3d0553be055f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0900/03-3d0553be055f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0900/03-3d0553be055f.webp"
+  },
+  "web_images\\nsg-0899\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0899/01-420f460f1800.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0899/01-420f460f1800.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0899/01-420f460f1800.webp"
+  },
+  "web_images\\nsg-0898\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0898/01-e27b03935a76.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0898/01-e27b03935a76.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0898/01-e27b03935a76.webp"
+  },
+  "web_images\\nsg-0898\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0898/02-48a4fbb848b0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0898/02-48a4fbb848b0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0898/02-48a4fbb848b0.webp"
+  },
+  "web_images\\nsg-0898\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0898/03-a2a03555b10c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0898/03-a2a03555b10c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0898/03-a2a03555b10c.webp"
+  },
+  "web_images\\nsg-0897\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0897/01-5cd4a52fdfa6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0897/01-5cd4a52fdfa6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0897/01-5cd4a52fdfa6.webp"
+  },
+  "web_images\\nsg-0897\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0897/02-0ca2a1862734.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0897/02-0ca2a1862734.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0897/02-0ca2a1862734.webp"
+  },
+  "web_images\\nsg-0897\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0897/03-0006f5ad757f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0897/03-0006f5ad757f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0897/03-0006f5ad757f.webp"
+  },
+  "web_images\\nsg-0896\\01.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0896/01-17f30e90014e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0896/01-17f30e90014e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0896/01-17f30e90014e.webp"
+  },
+  "web_images\\nsg-0896\\02.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0896/02-ba04f141e72f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0896/02-ba04f141e72f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0896/02-ba04f141e72f.webp"
+  },
+  "web_images\\nsg-0896\\03.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0896/03-895d43681308.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0896/03-895d43681308.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0896/03-895d43681308.webp"
+  },
+  "web_images\\nsg-0664\\ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-1-3f010.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-1-3f010-47241dd1ef6e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-1-3f010-47241dd1ef6e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-1-3f010-47241dd1ef6e.webp"
+  },
+  "web_images\\nsg-0664\\ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-2-e5965.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-2-e5965-6850960b1bed.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-2-e5965-6850960b1bed.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0664/ban-nha-pho-thuong-mai-phuong-7-binh-thanh-nsg-0664-hinh-2-e5965-6850960b1bed.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-1-4efd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-1-4efd-6af7779a0bfa.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-1-4efd-6af7779a0bfa.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-1-4efd-6af7779a0bfa.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-2-3fb5-f441abef0a53.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-2-3fb5-f441abef0a53.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-2-3fb5-f441abef0a53.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-3-f996-0bcef1f0d132.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-3-f996-0bcef1f0d132.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-3-f996-0bcef1f0d132.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-4-2de4-3d9fd563b346.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-4-2de4-3d9fd563b346.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-4-2de4-3d9fd563b346.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-5-1350-d8cb58bd5cc4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-5-1350-d8cb58bd5cc4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-5-1350-d8cb58bd5cc4.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-6-fac4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-6-fac4-41ad18fe175a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-6-fac4-41ad18fe175a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-6-fac4-41ad18fe175a.webp"
+  },
+  "web_images\\nsg-0891\\ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-7-e4bd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-7-e4bd-6813994174b8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-7-e4bd-6813994174b8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0891/ban-toa-van-phong-phuong-hiep-phu-tp-thu-duc-nsg-0891-hinh-7-e4bd-6813994174b8.webp"
+  },
+  "web_images\\nsg-0753\\ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-2-10020.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-2-10020-63441e1c2b42.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-2-10020-63441e1c2b42.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-2-10020-63441e1c2b42.webp"
+  },
+  "web_images\\nsg-0753\\ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-3-13063.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-3-13063-320d223c3036.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-3-13063-320d223c3036.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0753/ban-nha-pho-mat-tien-duong-nguyen-thien-thuat-phuong-24-binh-thanh-nsg-0753-hinh-3-13063-320d223c3036.webp"
+  },
+  "web_images\\nsg-0753\\ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-4-2de4-dc8096ab0c22.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-4-2de4-dc8096ab0c22.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-4-2de4-dc8096ab0c22.webp"
+  },
+  "web_images\\nsg-0753\\ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-5-1350-09d339dc7e88.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-5-1350-09d339dc7e88.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0753/ban-nha-pho-mat-tien-phuong-24-binh-thanh-nsg-0753-hinh-5-1350-09d339dc7e88.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-2-77221.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-2-77221-13fabff71b2a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-2-77221-13fabff71b2a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-2-77221-13fabff71b2a.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-3-79760.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-3-79760-b6b0bfe85d38.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-3-79760-b6b0bfe85d38.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-3-79760-b6b0bfe85d38.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-4-82237.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-4-82237-0ec579dcd61d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-4-82237-0ec579dcd61d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-4-82237-0ec579dcd61d.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-5-84527.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-5-84527-b423d385e3ae.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-5-84527-b423d385e3ae.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-5-84527-b423d385e3ae.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-6-87012.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-6-87012-fc261e6c723c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-6-87012-fc261e6c723c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-6-87012-fc261e6c723c.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-7-89235.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-7-89235-3e29d6e509b1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-7-89235-3e29d6e509b1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-7-89235-3e29d6e509b1.webp"
+  },
+  "web_images\\nsg-0703\\ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-8-91575.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-8-91575-d6f91bf00966.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-8-91575-d6f91bf00966.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0703/ban-nha-pho-mat-tien-phuong-phu-thanh-tan-phu-nsg-0703-hinh-8-91575-d6f91bf00966.webp"
+  },
+  "web_images\\nsg-0895\\ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-1-4efd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-1-4efd-a2406eaaee19.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-1-4efd-a2406eaaee19.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-1-4efd-a2406eaaee19.webp"
+  },
+  "web_images\\nsg-0895\\ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-2-3fb5-bd7c1924513a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-2-3fb5-bd7c1924513a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-2-3fb5-bd7c1924513a.webp"
+  },
+  "web_images\\nsg-0895\\ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-3-f996-c52ed0cd0e5f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-3-f996-c52ed0cd0e5f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0895/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0895-hinh-3-f996-c52ed0cd0e5f.webp"
+  },
+  "web_images\\nsg-0894\\ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-1-4efd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-1-4efd-cc93f1fb600b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-1-4efd-cc93f1fb600b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-1-4efd-cc93f1fb600b.webp"
+  },
+  "web_images\\nsg-0894\\ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-2-3fb5-977d3c969bab.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-2-3fb5-977d3c969bab.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-2-3fb5-977d3c969bab.webp"
+  },
+  "web_images\\nsg-0894\\ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-3-f996-71ffe5c60bd8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-3-f996-71ffe5c60bd8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0894/ban-nha-pho-mat-tien-phuong-12-go-vap-nsg-0894-hinh-3-f996-71ffe5c60bd8.webp"
+  },
+  "web_images\\nsg-0892\\ban-toa-van-phong-phuong-an-dong-quan-5-nsg-0892-hinh-1-4efd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0892/ban-toa-van-phong-phuong-an-dong-quan-5-nsg-0892-hinh-1-4efd-a498e73507bc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0892/ban-toa-van-phong-phuong-an-dong-quan-5-nsg-0892-hinh-1-4efd-a498e73507bc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0892/ban-toa-van-phong-phuong-an-dong-quan-5-nsg-0892-hinh-1-4efd-a498e73507bc.webp"
+  },
+  "web_images\\nsg-0890\\ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-2-3fb5-043cee7ccffd.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-2-3fb5-043cee7ccffd.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0890/ban-quy-dat-tai-san-hien-huu-phuong-11-go-vap-nsg-0890-hinh-2-3fb5-043cee7ccffd.webp"
+  },
+  "web_images\\nsg-0889\\ban-toa-chdv-khach-san-phuong-11-go-vap-nsg-0889-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0889/ban-toa-chdv-khach-san-phuong-11-go-vap-nsg-0889-hinh-2-3fb5-cdf269591eb0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0889/ban-toa-chdv-khach-san-phuong-11-go-vap-nsg-0889-hinh-2-3fb5-cdf269591eb0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0889/ban-toa-chdv-khach-san-phuong-11-go-vap-nsg-0889-hinh-2-3fb5-cdf269591eb0.webp"
+  },
+  "web_images\\nsg-0887\\ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-2-3fb5-be32e8040b9a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-2-3fb5-be32e8040b9a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-2-3fb5-be32e8040b9a.webp"
+  },
+  "web_images\\nsg-0887\\ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-3-f996-29360af8d952.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-3-f996-29360af8d952.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0887/ban-nha-pho-mat-tien-phuong-3-quan-3-nsg-0887-hinh-3-f996-29360af8d952.webp"
+  },
+  "web_images\\nsg-0886\\ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-2-3fb5-43cf443199a4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-2-3fb5-43cf443199a4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-2-3fb5-43cf443199a4.webp"
+  },
+  "web_images\\nsg-0886\\ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-3-f996-4fa503540a64.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-3-f996-4fa503540a64.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0886/ban-nha-pho-mat-tien-phuong-5-quan-3-nsg-0886-hinh-3-f996-4fa503540a64.webp"
+  },
+  "web_images\\nsg-0718\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-2-1a9e4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-2-1a9e4-34d3e0295d0f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-2-1a9e4-34d3e0295d0f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-2-1a9e4-34d3e0295d0f.webp"
+  },
+  "web_images\\nsg-0718\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-3-eeeec.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-3-eeeec-2ba76e64796d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-3-eeeec-2ba76e64796d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-3-eeeec-2ba76e64796d.webp"
+  },
+  "web_images\\nsg-0718\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-4-2d96e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-4-2d96e-30aa27bba9cf.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-4-2d96e-30aa27bba9cf.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0718/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0718-hinh-4-2d96e-30aa27bba9cf.webp"
+  },
+  "web_images\\nsg-0841\\ban-nha-pho-mat-tien-phuong-13-tan-binh-nsg-0841-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0841/ban-nha-pho-mat-tien-phuong-13-tan-binh-nsg-0841-hinh-2-3fb5-7aab27f41c22.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0841/ban-nha-pho-mat-tien-phuong-13-tan-binh-nsg-0841-hinh-2-3fb5-7aab27f41c22.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0841/ban-nha-pho-mat-tien-phuong-13-tan-binh-nsg-0841-hinh-2-3fb5-7aab27f41c22.webp"
+  },
+  "web_images\\nsg-0765\\ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-2-66ae2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-2-66ae2-a1326283f709.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-2-66ae2-a1326283f709.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-2-66ae2-a1326283f709.webp"
+  },
+  "web_images\\nsg-0765\\ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-3-313a0.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-3-313a0-a833f0e157e6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-3-313a0-a833f0e157e6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-3-313a0-a833f0e157e6.webp"
+  },
+  "web_images\\nsg-0765\\ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-4-bbed6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-4-bbed6-f56b1e079d65.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-4-bbed6-f56b1e079d65.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-4-bbed6-f56b1e079d65.webp"
+  },
+  "web_images\\nsg-0765\\ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-5-1c98c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-5-1c98c-fa93d9e855c6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-5-1c98c-fa93d9e855c6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0765/ban-toa-chdv-khach-san-duong-au-co-phuong-9-tan-binh-nsg-0765-hinh-5-1c98c-fa93d9e855c6.webp"
+  },
+  "web_images\\nsg-0768\\ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-2-7c13e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-2-7c13e-98a37ab50760.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-2-7c13e-98a37ab50760.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-2-7c13e-98a37ab50760.webp"
+  },
+  "web_images\\nsg-0768\\ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-4-c25cb.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-4-c25cb-ce9731d91b24.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-4-c25cb-ce9731d91b24.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0768/ban-quy-dat-xay-cao-tang-duong-le-van-thinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0768-hinh-4-c25cb-ce9731d91b24.webp"
+  },
+  "web_images\\nsg-0754\\ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-2-45f7e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-2-45f7e-066598e012c2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-2-45f7e-066598e012c2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-2-45f7e-066598e012c2.webp"
+  },
+  "web_images\\nsg-0754\\ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-3-d7458.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-3-d7458-5b85e38c78ba.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-3-d7458-5b85e38c78ba.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0754/ban-toa-chdv-khach-san-duong-bui-vien-phuong-pham-ngu-lao-quan-1-nsg-0754-hinh-3-d7458-5b85e38c78ba.webp"
+  },
+  "web_images\\nsg-0885\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-2-3fb5-6c743b414e48.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-2-3fb5-6c743b414e48.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-2-3fb5-6c743b414e48.webp"
+  },
+  "web_images\\nsg-0885\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-3-f996-f7849d1ebdcb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-3-f996-f7849d1ebdcb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-3-f996-f7849d1ebdcb.webp"
+  },
+  "web_images\\nsg-0885\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-4-2de4-ab1222b7d48a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-4-2de4-ab1222b7d48a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0885/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0885-hinh-4-2de4-ab1222b7d48a.webp"
+  },
+  "web_images\\nsg-0872\\ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-2-3fb5-e5255d56f937.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-2-3fb5-e5255d56f937.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-2-3fb5-e5255d56f937.webp"
+  },
+  "web_images\\nsg-0872\\ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-3-f996-538936807a8f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-3-f996-538936807a8f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0872/ban-nha-pho-mat-tien-phuong-nhieu-loc-chua-ro-nsg-0872-hinh-3-f996-538936807a8f.webp"
+  },
+  "web_images\\nsg-0855\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-2-3fb5-8d7aba92e529.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-2-3fb5-8d7aba92e529.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-2-3fb5-8d7aba92e529.webp"
+  },
+  "web_images\\nsg-0855\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-3-f996-cf572f8643a6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-3-f996-cf572f8643a6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-3-f996-cf572f8643a6.webp"
+  },
+  "web_images\\nsg-0855\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-4-2de4-e0bca1205e0f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-4-2de4-e0bca1205e0f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0855/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0855-hinh-4-2de4-e0bca1205e0f.webp"
+  },
+  "web_images\\nsg-0602\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-4-d4c12.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-4-d4c12-82aae199c321.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-4-d4c12-82aae199c321.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-4-d4c12-82aae199c321.webp"
+  },
+  "web_images\\nsg-0602\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-5-818d8.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-5-818d8-3eeeec55f86a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-5-818d8-3eeeec55f86a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-5-818d8-3eeeec55f86a.webp"
+  },
+  "web_images\\nsg-0602\\ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-6-cb034.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-6-cb034-ce4c5345290a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-6-cb034-ce4c5345290a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0602/ban-quy-dat-tai-san-hien-huu-phuong-25-binh-thanh-nsg-0602-hinh-6-cb034-ce4c5345290a.webp"
+  },
+  "web_images\\nsg-0884\\ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-2-3fb5-746609d1d33c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-2-3fb5-746609d1d33c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-2-3fb5-746609d1d33c.webp"
+  },
+  "web_images\\nsg-0884\\ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-3-f996-b0784dab6df1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-3-f996-b0784dab6df1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-3-f996-b0784dab6df1.webp"
+  },
+  "web_images\\nsg-0884\\ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-4-2de4-7a519c8ce956.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-4-2de4-7a519c8ce956.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-4-2de4-7a519c8ce956.webp"
+  },
+  "web_images\\nsg-0884\\ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-5-1350-c0d63221907f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-5-1350-c0d63221907f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0884/ban-quy-dat-tai-san-hien-huu-phuong-5-quan-4-nsg-0884-hinh-5-1350-c0d63221907f.webp"
+  },
+  "web_images\\nsg-0883\\ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-2-3fb5-bd41b981857e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-2-3fb5-bd41b981857e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-2-3fb5-bd41b981857e.webp"
+  },
+  "web_images\\nsg-0883\\ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-3-f996-2210331b9125.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-3-f996-2210331b9125.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-3-f996-2210331b9125.webp"
+  },
+  "web_images\\nsg-0883\\ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-4-2de4-6659cbdc09df.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-4-2de4-6659cbdc09df.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0883/ban-toa-van-phong-phuong-10-phu-nhuan-nsg-0883-hinh-4-2de4-6659cbdc09df.webp"
+  },
+  "web_images\\nsg-0882\\ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-2-3fb5-1f93e79bbc19.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-2-3fb5-1f93e79bbc19.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-2-3fb5-1f93e79bbc19.webp"
+  },
+  "web_images\\nsg-0882\\ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-3-f996-ebc3b5f222eb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-3-f996-ebc3b5f222eb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-3-f996-ebc3b5f222eb.webp"
+  },
+  "web_images\\nsg-0882\\ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-4-2de4-5b7556b0b9e7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-4-2de4-5b7556b0b9e7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-4-2de4-5b7556b0b9e7.webp"
+  },
+  "web_images\\nsg-0882\\ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-5-1350-2cc5542c7cf9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-5-1350-2cc5542c7cf9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0882/ban-nha-pho-mat-tien-phuong-2-tan-binh-nsg-0882-hinh-5-1350-2cc5542c7cf9.webp"
+  },
+  "web_images\\nsg-0881\\ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-2-3fb5-2c1a92d239da.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-2-3fb5-2c1a92d239da.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-2-3fb5-2c1a92d239da.webp"
+  },
+  "web_images\\nsg-0881\\ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-3-f996-71524562a599.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-3-f996-71524562a599.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0881/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0881-hinh-3-f996-71524562a599.webp"
+  },
+  "web_images\\nsg-0880\\ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0880-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0880/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0880-hinh-2-3fb5-9590bad21f6d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0880/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0880-hinh-2-3fb5-9590bad21f6d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0880/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0880-hinh-2-3fb5-9590bad21f6d.webp"
+  },
+  "web_images\\nsg-0879\\ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-2-3fb5-10c430b32df2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-2-3fb5-10c430b32df2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-2-3fb5-10c430b32df2.webp"
+  },
+  "web_images\\nsg-0879\\ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-3-f996-f2417d383328.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-3-f996-f2417d383328.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0879/ban-quy-dat-tai-san-hien-huu-phuong-15-go-vap-nsg-0879-hinh-3-f996-f2417d383328.webp"
+  },
+  "web_images\\nsg-0878\\ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-2-3fb5-d3dc9d27b230.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-2-3fb5-d3dc9d27b230.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-2-3fb5-d3dc9d27b230.webp"
+  },
+  "web_images\\nsg-0878\\ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-3-f996-71db54b75ae9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-3-f996-71db54b75ae9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0878/ban-quy-dat-tai-san-hien-huu-phuong-2-tan-binh-nsg-0878-hinh-3-f996-71db54b75ae9.webp"
+  },
+  "web_images\\nsg-0877\\ban-quy-dat-tai-san-hien-huu-phuong-da-kao-quan-1-nsg-0877-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0877/ban-quy-dat-tai-san-hien-huu-phuong-da-kao-quan-1-nsg-0877-hinh-2-3fb5-78bd2f96c745.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0877/ban-quy-dat-tai-san-hien-huu-phuong-da-kao-quan-1-nsg-0877-hinh-2-3fb5-78bd2f96c745.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0877/ban-quy-dat-tai-san-hien-huu-phuong-da-kao-quan-1-nsg-0877-hinh-2-3fb5-78bd2f96c745.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-2-3fb5-3450f224e260.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-2-3fb5-3450f224e260.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-2-3fb5-3450f224e260.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-3-f996-7f19989543d7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-3-f996-7f19989543d7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-3-f996-7f19989543d7.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-4-2de4-7c1771bca7f3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-4-2de4-7c1771bca7f3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-4-2de4-7c1771bca7f3.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-5-1350-ee53440cdaf3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-5-1350-ee53440cdaf3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-5-1350-ee53440cdaf3.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-6-fac4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-6-fac4-237319d5a4e3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-6-fac4-237319d5a4e3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-6-fac4-237319d5a4e3.webp"
+  },
+  "web_images\\nsg-0875\\ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-7-e4bd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-7-e4bd-c852a02e8b4e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-7-e4bd-c852a02e8b4e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0875/ban-biet-thu-dinh-thu-phuong-15-tan-binh-nsg-0875-hinh-7-e4bd-c852a02e8b4e.webp"
+  },
+  "web_images\\nsg-0871\\ban-toa-van-phong-quan-7-nsg-0871-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-2-3fb5-169302c7adbb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-2-3fb5-169302c7adbb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-2-3fb5-169302c7adbb.webp"
+  },
+  "web_images\\nsg-0871\\ban-toa-van-phong-quan-7-nsg-0871-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-3-f996-29eaa2f04dd9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-3-f996-29eaa2f04dd9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-3-f996-29eaa2f04dd9.webp"
+  },
+  "web_images\\nsg-0871\\ban-toa-van-phong-quan-7-nsg-0871-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-4-2de4-86b08d4a9e91.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-4-2de4-86b08d4a9e91.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-4-2de4-86b08d4a9e91.webp"
+  },
+  "web_images\\nsg-0871\\ban-toa-van-phong-quan-7-nsg-0871-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-5-1350-68608d40774c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-5-1350-68608d40774c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0871/ban-toa-van-phong-quan-7-nsg-0871-hinh-5-1350-68608d40774c.webp"
+  },
+  "web_images\\nsg-0870\\ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0870-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0870/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0870-hinh-2-3fb5-7f4c3d476a7b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0870/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0870-hinh-2-3fb5-7f4c3d476a7b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0870/ban-nha-pho-mat-tien-phuong-tan-dinh-quan-1-nsg-0870-hinh-2-3fb5-7f4c3d476a7b.webp"
+  },
+  "web_images\\nsg-0869\\ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-2-3fb5-923b5cdc7b9b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-2-3fb5-923b5cdc7b9b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-2-3fb5-923b5cdc7b9b.webp"
+  },
+  "web_images\\nsg-0869\\ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-3-f996-feb87432bd3e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-3-f996-feb87432bd3e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0869/ban-toa-van-phong-chua-ro-quan-10-nsg-0869-hinh-3-f996-feb87432bd3e.webp"
+  },
+  "web_images\\nsg-0868\\ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-2-3fb5-bf29f8b02a76.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-2-3fb5-bf29f8b02a76.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-2-3fb5-bf29f8b02a76.webp"
+  },
+  "web_images\\nsg-0868\\ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-3-f996-5be653d2bf13.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-3-f996-5be653d2bf13.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-3-f996-5be653d2bf13.webp"
+  },
+  "web_images\\nsg-0868\\ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-4-2de4-77289a65d71e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-4-2de4-77289a65d71e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-4-2de4-77289a65d71e.webp"
+  },
+  "web_images\\nsg-0868\\ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-5-1350-8bfb33144627.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-5-1350-8bfb33144627.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-5-1350-8bfb33144627.webp"
+  },
+  "web_images\\nsg-0868\\ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-6-fac4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-6-fac4-e06d47b24b08.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-6-fac4-e06d47b24b08.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0868/ban-biet-thu-dinh-thu-thao-dien-tp-thu-duc-nsg-0868-hinh-6-fac4-e06d47b24b08.webp"
+  },
+  "web_images\\nsg-0867\\ban-nha-pho-mat-tien-phuong-5-quan-10-nsg-0867-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0867/ban-nha-pho-mat-tien-phuong-5-quan-10-nsg-0867-hinh-2-3fb5-7b352f053fd0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0867/ban-nha-pho-mat-tien-phuong-5-quan-10-nsg-0867-hinh-2-3fb5-7b352f053fd0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0867/ban-nha-pho-mat-tien-phuong-5-quan-10-nsg-0867-hinh-2-3fb5-7b352f053fd0.webp"
+  },
+  "web_images\\nsg-0866\\ban-toa-chdv-khach-san-phuong-14-tan-binh-nsg-0866-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0866/ban-toa-chdv-khach-san-phuong-14-tan-binh-nsg-0866-hinh-2-3fb5-a55ef85c1802.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0866/ban-toa-chdv-khach-san-phuong-14-tan-binh-nsg-0866-hinh-2-3fb5-a55ef85c1802.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0866/ban-toa-chdv-khach-san-phuong-14-tan-binh-nsg-0866-hinh-2-3fb5-a55ef85c1802.webp"
+  },
+  "web_images\\nsg-0862\\ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0862-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0862/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0862-hinh-2-3fb5-bcf7f16bb6ae.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0862/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0862-hinh-2-3fb5-bcf7f16bb6ae.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0862/ban-nha-pho-mat-tien-phuong-ben-thanh-quan-1-nsg-0862-hinh-2-3fb5-bcf7f16bb6ae.webp"
+  },
+  "web_images\\nsg-0861\\ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-2-3fb5-e28d78a1f01d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-2-3fb5-e28d78a1f01d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-2-3fb5-e28d78a1f01d.webp"
+  },
+  "web_images\\nsg-0861\\ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-3-f996-a632f2d86f06.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-3-f996-a632f2d86f06.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0861/ban-toa-van-phong-phuong-vo-thi-sau-quan-3-nsg-0861-hinh-3-f996-a632f2d86f06.webp"
+  },
+  "web_images\\nsg-0860\\ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-2-3fb5-7b2f2da79de9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-2-3fb5-7b2f2da79de9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-2-3fb5-7b2f2da79de9.webp"
+  },
+  "web_images\\nsg-0860\\ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-3-f996-6bff918d9df3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-3-f996-6bff918d9df3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-3-f996-6bff918d9df3.webp"
+  },
+  "web_images\\nsg-0860\\ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-4-2de4-5cd703a36d7e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-4-2de4-5cd703a36d7e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0860/ban-biet-thu-dinh-thu-phuong-5-quan-3-nsg-0860-hinh-4-2de4-5cd703a36d7e.webp"
+  },
+  "web_images\\nsg-0859\\ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-2-3fb5-4bb02000bde9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-2-3fb5-4bb02000bde9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-2-3fb5-4bb02000bde9.webp"
+  },
+  "web_images\\nsg-0859\\ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-3-f996-a792eef7aec4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-3-f996-a792eef7aec4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-3-f996-a792eef7aec4.webp"
+  },
+  "web_images\\nsg-0859\\ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-4-2de4-ef2e6d8af45e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-4-2de4-ef2e6d8af45e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0859/ban-nha-pho-mat-tien-phuong-1-tan-binh-nsg-0859-hinh-4-2de4-ef2e6d8af45e.webp"
+  },
+  "web_images\\nsg-0858\\ban-toa-chdv-khach-san-phuong-15-tan-binh-nsg-0858-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0858/ban-toa-chdv-khach-san-phuong-15-tan-binh-nsg-0858-hinh-2-3fb5-b6828cb3f5d4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0858/ban-toa-chdv-khach-san-phuong-15-tan-binh-nsg-0858-hinh-2-3fb5-b6828cb3f5d4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0858/ban-toa-chdv-khach-san-phuong-15-tan-binh-nsg-0858-hinh-2-3fb5-b6828cb3f5d4.webp"
+  },
+  "web_images\\nsg-0857\\ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-2-3fb5-a637e4de2571.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-2-3fb5-a637e4de2571.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-2-3fb5-a637e4de2571.webp"
+  },
+  "web_images\\nsg-0857\\ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-3-f996-479808fd9fc5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-3-f996-479808fd9fc5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0857/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0857-hinh-3-f996-479808fd9fc5.webp"
+  },
+  "web_images\\nsg-0853\\ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-2-3fb5-6c3d22fd2824.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-2-3fb5-6c3d22fd2824.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-2-3fb5-6c3d22fd2824.webp"
+  },
+  "web_images\\nsg-0853\\ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-3-f996-64d795d50309.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-3-f996-64d795d50309.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0853/ban-quy-dat-tai-san-hien-huu-tp-thu-duc-nsg-0853-hinh-3-f996-64d795d50309.webp"
+  },
+  "web_images\\nsg-0852\\ban-quy-dat-tai-san-hien-huu-phuong-hiep-tan-tan-phu-nsg-0852-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0852/ban-quy-dat-tai-san-hien-huu-phuong-hiep-tan-tan-phu-nsg-0852-hinh-2-3fb5-1b1c2dc2c1bc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0852/ban-quy-dat-tai-san-hien-huu-phuong-hiep-tan-tan-phu-nsg-0852-hinh-2-3fb5-1b1c2dc2c1bc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0852/ban-quy-dat-tai-san-hien-huu-phuong-hiep-tan-tan-phu-nsg-0852-hinh-2-3fb5-1b1c2dc2c1bc.webp"
+  },
+  "web_images\\nsg-0851\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-2-3fb5-de1d484c0919.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-2-3fb5-de1d484c0919.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-2-3fb5-de1d484c0919.webp"
+  },
+  "web_images\\nsg-0851\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-3-f996-24b0676b495f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-3-f996-24b0676b495f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-3-f996-24b0676b495f.webp"
+  },
+  "web_images\\nsg-0851\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-4-2de4-78d08f5b2fee.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-4-2de4-78d08f5b2fee.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0851/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0851-hinh-4-2de4-78d08f5b2fee.webp"
+  },
+  "web_images\\nsg-0850\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-2-3fb5-9b2b6d46956f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-2-3fb5-9b2b6d46956f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-2-3fb5-9b2b6d46956f.webp"
+  },
+  "web_images\\nsg-0850\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-3-f996-a18c50a26020.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-3-f996-a18c50a26020.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-3-f996-a18c50a26020.webp"
+  },
+  "web_images\\nsg-0850\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-4-2de4-8175d6c6be52.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-4-2de4-8175d6c6be52.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-4-2de4-8175d6c6be52.webp"
+  },
+  "web_images\\nsg-0850\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-5-1350-65bc3f0bdf43.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-5-1350-65bc3f0bdf43.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0850/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0850-hinh-5-1350-65bc3f0bdf43.webp"
+  },
+  "web_images\\nsg-0849\\ban-quy-dat-tai-san-hien-huu-phuong-4-tan-binh-nsg-0849-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0849/ban-quy-dat-tai-san-hien-huu-phuong-4-tan-binh-nsg-0849-hinh-2-3fb5-b2da6bea2a27.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0849/ban-quy-dat-tai-san-hien-huu-phuong-4-tan-binh-nsg-0849-hinh-2-3fb5-b2da6bea2a27.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0849/ban-quy-dat-tai-san-hien-huu-phuong-4-tan-binh-nsg-0849-hinh-2-3fb5-b2da6bea2a27.webp"
+  },
+  "web_images\\nsg-0848\\ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-2-3fb5-84a30322583e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-2-3fb5-84a30322583e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-2-3fb5-84a30322583e.webp"
+  },
+  "web_images\\nsg-0848\\ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-3-f996-3d04c746d58b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-3-f996-3d04c746d58b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0848/ban-biet-thu-dinh-thu-tp-thu-duc-nsg-0848-hinh-3-f996-3d04c746d58b.webp"
+  },
+  "web_images\\nsg-0847\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-2-3fb5-3c6578a1bb6e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-2-3fb5-3c6578a1bb6e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-2-3fb5-3c6578a1bb6e.webp"
+  },
+  "web_images\\nsg-0847\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-3-f996-8ac2630c6ae3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-3-f996-8ac2630c6ae3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-3-f996-8ac2630c6ae3.webp"
+  },
+  "web_images\\nsg-0847\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-4-2de4-6e43f12117f7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-4-2de4-6e43f12117f7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-4-2de4-6e43f12117f7.webp"
+  },
+  "web_images\\nsg-0847\\ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-5-1350-a16f8611192c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-5-1350-a16f8611192c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0847/ban-biet-thu-dinh-thu-phuong-thao-dien-tp-thu-duc-nsg-0847-hinh-5-1350-a16f8611192c.webp"
+  },
+  "web_images\\nsg-0846\\ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0846-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0846/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0846-hinh-2-3fb5-0db069ab227e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0846/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0846-hinh-2-3fb5-0db069ab227e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0846/ban-toa-van-phong-phuong-nguyen-cu-trinh-quan-1-nsg-0846-hinh-2-3fb5-0db069ab227e.webp"
+  },
+  "web_images\\nsg-0845\\ban-nha-pho-mat-tien-phuong-cau-kho-quan-1-nsg-0845-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0845/ban-nha-pho-mat-tien-phuong-cau-kho-quan-1-nsg-0845-hinh-2-3fb5-fc15b2be15d9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0845/ban-nha-pho-mat-tien-phuong-cau-kho-quan-1-nsg-0845-hinh-2-3fb5-fc15b2be15d9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0845/ban-nha-pho-mat-tien-phuong-cau-kho-quan-1-nsg-0845-hinh-2-3fb5-fc15b2be15d9.webp"
+  },
+  "web_images\\nsg-0844\\ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-2-3fb5-f5ce88fdfa1b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-2-3fb5-f5ce88fdfa1b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-2-3fb5-f5ce88fdfa1b.webp"
+  },
+  "web_images\\nsg-0844\\ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-3-f996-fa9234ed5fc0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-3-f996-fa9234ed5fc0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0844/ban-nha-pho-mat-tien-phuong-4-go-vap-nsg-0844-hinh-3-f996-fa9234ed5fc0.webp"
+  },
+  "web_images\\nsg-0828\\ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-2-3fb5-19fcbc2e482c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-2-3fb5-19fcbc2e482c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-2-3fb5-19fcbc2e482c.webp"
+  },
+  "web_images\\nsg-0828\\ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-3-f996-f2f744d74895.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-3-f996-f2f744d74895.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-3-f996-f2f744d74895.webp"
+  },
+  "web_images\\nsg-0828\\ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-4-2de4-fcd379562abe.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-4-2de4-fcd379562abe.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0828/ban-nha-pho-mat-tien-ben-thanh-quan-1-nsg-0828-hinh-4-2de4-fcd379562abe.webp"
+  },
+  "web_images\\nsg-0829\\ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-2-3fb5-6cb601dcb216.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-2-3fb5-6cb601dcb216.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-2-3fb5-6cb601dcb216.webp"
+  },
+  "web_images\\nsg-0829\\ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-3-f996-49fd4c167967.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-3-f996-49fd4c167967.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-3-f996-49fd4c167967.webp"
+  },
+  "web_images\\nsg-0829\\ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-4-2de4-85bb70ab6eca.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-4-2de4-85bb70ab6eca.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0829/ban-nha-pho-mat-tien-phuong-ben-nghe-quan-1-nsg-0829-hinh-4-2de4-85bb70ab6eca.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-2-3fb5-22a194ee1cb4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-2-3fb5-22a194ee1cb4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-2-3fb5-22a194ee1cb4.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-3-f996-a658c48639c8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-3-f996-a658c48639c8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-3-f996-a658c48639c8.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-4-2de4-11902596e7d3.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-4-2de4-11902596e7d3.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-4-2de4-11902596e7d3.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-5-1350-fda5f78fc7ee.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-5-1350-fda5f78fc7ee.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-5-1350-fda5f78fc7ee.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-6-fac4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-6-fac4-8656ff48c938.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-6-fac4-8656ff48c938.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-6-fac4-8656ff48c938.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-7-e4bd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-7-e4bd-9c12091319f8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-7-e4bd-9c12091319f8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-7-e4bd-9c12091319f8.webp"
+  },
+  "web_images\\nsg-0832\\ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-8-86c3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-8-86c3-1eba85c36c94.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-8-86c3-1eba85c36c94.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0832/ban-toa-van-phong-phuong-13-binh-thanh-nsg-0832-hinh-8-86c3-1eba85c36c94.webp"
+  },
+  "web_images\\nsg-0833\\ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-2-3fb5-428a5566a1b5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-2-3fb5-428a5566a1b5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-2-3fb5-428a5566a1b5.webp"
+  },
+  "web_images\\nsg-0833\\ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-3-f996-3271ed609392.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-3-f996-3271ed609392.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0833/ban-nha-pho-mat-tien-phuong-1-quan-3-nsg-0833-hinh-3-f996-3271ed609392.webp"
+  },
+  "web_images\\nsg-0834\\ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-2-3fb5-d039177e9bb5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-2-3fb5-d039177e9bb5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-2-3fb5-d039177e9bb5.webp"
+  },
+  "web_images\\nsg-0834\\ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-3-f996-d0a76dafc77d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-3-f996-d0a76dafc77d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-3-f996-d0a76dafc77d.webp"
+  },
+  "web_images\\nsg-0834\\ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-4-2de4-7f43ac06977d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-4-2de4-7f43ac06977d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-4-2de4-7f43ac06977d.webp"
+  },
+  "web_images\\nsg-0834\\ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-5-1350-88e9ff4f862a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-5-1350-88e9ff4f862a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0834/ban-toa-van-phong-chua-ro-phu-nhuan-nsg-0834-hinh-5-1350-88e9ff4f862a.webp"
+  },
+  "web_images\\nsg-0836\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-2-3fb5-c6b39a835a02.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-2-3fb5-c6b39a835a02.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-2-3fb5-c6b39a835a02.webp"
+  },
+  "web_images\\nsg-0836\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-3-f996-c6dbead078b1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-3-f996-c6dbead078b1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-3-f996-c6dbead078b1.webp"
+  },
+  "web_images\\nsg-0836\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-4-2de4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-4-2de4-d36fbc52d3cb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-4-2de4-d36fbc52d3cb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-4-2de4-d36fbc52d3cb.webp"
+  },
+  "web_images\\nsg-0836\\ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-5-1350.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-5-1350-8799254e52da.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-5-1350-8799254e52da.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0836/ban-nha-pho-mat-tien-phuong-thao-dien-tp-thu-duc-nsg-0836-hinh-5-1350-8799254e52da.webp"
+  },
+  "web_images\\nsg-0837\\ban-nha-pho-mat-tien-phuong-25-binh-thanh-nsg-0837-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0837/ban-nha-pho-mat-tien-phuong-25-binh-thanh-nsg-0837-hinh-2-3fb5-a2881c7a1258.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0837/ban-nha-pho-mat-tien-phuong-25-binh-thanh-nsg-0837-hinh-2-3fb5-a2881c7a1258.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0837/ban-nha-pho-mat-tien-phuong-25-binh-thanh-nsg-0837-hinh-2-3fb5-a2881c7a1258.webp"
+  },
+  "web_images\\nsg-0838\\ban-nha-pho-mat-tien-phuong-nguyen-cu-trinh-quan-1-nsg-0838-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0838/ban-nha-pho-mat-tien-phuong-nguyen-cu-trinh-quan-1-nsg-0838-hinh-2-3fb5-39542e970964.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0838/ban-nha-pho-mat-tien-phuong-nguyen-cu-trinh-quan-1-nsg-0838-hinh-2-3fb5-39542e970964.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0838/ban-nha-pho-mat-tien-phuong-nguyen-cu-trinh-quan-1-nsg-0838-hinh-2-3fb5-39542e970964.webp"
+  },
+  "web_images\\nsg-0839\\ban-nha-pho-mat-tien-phuong-15-phu-nhuan-nsg-0839-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0839/ban-nha-pho-mat-tien-phuong-15-phu-nhuan-nsg-0839-hinh-2-3fb5-00e46f1f46b8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0839/ban-nha-pho-mat-tien-phuong-15-phu-nhuan-nsg-0839-hinh-2-3fb5-00e46f1f46b8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0839/ban-nha-pho-mat-tien-phuong-15-phu-nhuan-nsg-0839-hinh-2-3fb5-00e46f1f46b8.webp"
+  },
+  "web_images\\nsg-0840\\ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-2-3fb5-744011335a64.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-2-3fb5-744011335a64.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-2-3fb5-744011335a64.webp"
+  },
+  "web_images\\nsg-0840\\ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-3-f996-b270a5c52520.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-3-f996-b270a5c52520.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0840/ban-toa-chdv-khach-san-phuong-2-tan-binh-nsg-0840-hinh-3-f996-b270a5c52520.webp"
+  },
+  "web_images\\nsg-0827\\ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-2-3fb5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-2-3fb5-1337825b1a17.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-2-3fb5-1337825b1a17.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-2-3fb5-1337825b1a17.webp"
+  },
+  "web_images\\nsg-0827\\ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-3-f996.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-3-f996-a10e240c14b1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-3-f996-a10e240c14b1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0827/ban-nha-pho-mat-tien-phuong-an-loi-dong-tp-thu-duc-nsg-0827-hinh-3-f996-a10e240c14b1.webp"
+  },
+  "web_images\\nsg-0741\\ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-2-7e954.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-2-7e954-bc98b269f7f9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-2-7e954-bc98b269f7f9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-2-7e954-bc98b269f7f9.webp"
+  },
+  "web_images\\nsg-0741\\ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-3-c343a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-3-c343a-22d49ae00184.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-3-c343a-22d49ae00184.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-3-c343a-22d49ae00184.webp"
+  },
+  "web_images\\nsg-0741\\ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-4-ee858.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-4-ee858-ed7ca995a354.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-4-ee858-ed7ca995a354.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-4-ee858-ed7ca995a354.webp"
+  },
+  "web_images\\nsg-0741\\ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-5-d0133.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-5-d0133-0a7ee778cf70.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-5-d0133-0a7ee778cf70.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0741/ban-toa-nha-building-mat-tien-duong-nguyen-cong-tru-phuong-nguyen-thai-binh-quan-1-nsg-0741-hinh-5-d0133-0a7ee778cf70.webp"
+  },
+  "web_images\\nsg-0793\\ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-2-7779e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-2-7779e-618eb2c4e4fa.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-2-7779e-618eb2c4e4fa.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-2-7779e-618eb2c4e4fa.webp"
+  },
+  "web_images\\nsg-0793\\ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-3-5aa92.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-3-5aa92-e8abaf0ec22f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-3-5aa92-e8abaf0ec22f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0793/ban-quy-dat-xay-cao-tang-duong-bach-dong-on-phuong-an-khanh-tp-thu-duc-nsg-0793-hinh-3-5aa92-e8abaf0ec22f.webp"
+  },
+  "web_images\\nsg-0791\\ban-biet-thu-dinh-thu-duong-truong-dinh-phuong-vo-thi-sau-quan-3-nsg-0791-hinh-2-5c808.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0791/ban-biet-thu-dinh-thu-duong-truong-dinh-phuong-vo-thi-sau-quan-3-nsg-0791-hinh-2-5c808-a273d375fff5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0791/ban-biet-thu-dinh-thu-duong-truong-dinh-phuong-vo-thi-sau-quan-3-nsg-0791-hinh-2-5c808-a273d375fff5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0791/ban-biet-thu-dinh-thu-duong-truong-dinh-phuong-vo-thi-sau-quan-3-nsg-0791-hinh-2-5c808-a273d375fff5.webp"
+  },
+  "web_images\\nsg-0790\\ban-toa-van-phong-duong-chu-van-an-phuong-26-binh-thanh-nsg-0790-hinh-2-f412b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0790/ban-toa-van-phong-duong-chu-van-an-phuong-26-binh-thanh-nsg-0790-hinh-2-f412b-ed3665c38ae2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0790/ban-toa-van-phong-duong-chu-van-an-phuong-26-binh-thanh-nsg-0790-hinh-2-f412b-ed3665c38ae2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0790/ban-toa-van-phong-duong-chu-van-an-phuong-26-binh-thanh-nsg-0790-hinh-2-f412b-ed3665c38ae2.webp"
+  },
+  "web_images\\nsg-0789\\ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-2-c34d1.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-2-c34d1-ee4e74de25f8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-2-c34d1-ee4e74de25f8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-2-c34d1-ee4e74de25f8.webp"
+  },
+  "web_images\\nsg-0789\\ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-3-a3774.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-3-a3774-922ad8cf2fae.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-3-a3774-922ad8cf2fae.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-3-a3774-922ad8cf2fae.webp"
+  },
+  "web_images\\nsg-0789\\ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-4-36508.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-4-36508-1917424483e9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-4-36508-1917424483e9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0789/ban-nha-pho-mat-tien-duong-tran-quoc-hoan-phuong-4-tan-binh-nsg-0789-hinh-4-36508-1917424483e9.webp"
+  },
+  "web_images\\nsg-0788\\ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-2-e52ec.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-2-e52ec-ce7f6bd31ebe.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-2-e52ec-ce7f6bd31ebe.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-2-e52ec-ce7f6bd31ebe.webp"
+  },
+  "web_images\\nsg-0788\\ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-3-0a1ef.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-3-0a1ef-5a47348e4356.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-3-0a1ef-5a47348e4356.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-3-0a1ef-5a47348e4356.webp"
+  },
+  "web_images\\nsg-0788\\ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-4-67c2b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-4-67c2b-6db6d6688b22.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-4-67c2b-6db6d6688b22.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-4-67c2b-6db6d6688b22.webp"
+  },
+  "web_images\\nsg-0788\\ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-5-52902.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-5-52902-3175b9777c19.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-5-52902-3175b9777c19.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0788/ban-quy-dat-xay-cao-tang-duong-hoang-huu-nam-phuong-long-thanh-my-tp-thu-duc-nsg-0788-hinh-5-52902-3175b9777c19.webp"
+  },
+  "web_images\\nsg-0787\\ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-2-82cef.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-2-82cef-605c2a17f0b7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-2-82cef-605c2a17f0b7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-2-82cef-605c2a17f0b7.webp"
+  },
+  "web_images\\nsg-0787\\ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-3-4f9b7.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-3-4f9b7-83c7caee3ca8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-3-4f9b7-83c7caee3ca8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-3-4f9b7-83c7caee3ca8.webp"
+  },
+  "web_images\\nsg-0787\\ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-4-a8b79.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-4-a8b79-0d54ca6f0b22.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-4-a8b79-0d54ca6f0b22.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0787/ban-nha-pho-mat-tien-duong-nguyen-duy-trinh-phuong-binh-trung-tay-tp-thu-duc-nsg-0787-hinh-4-a8b79-0d54ca6f0b22.webp"
+  },
+  "web_images\\nsg-0785\\ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0785-hinh-2-61b90.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0785/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0785-hinh-2-61b90-813df0263236.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0785/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0785-hinh-2-61b90-813df0263236.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0785/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0785-hinh-2-61b90-813df0263236.webp"
+  },
+  "web_images\\nsg-0784\\ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0784-hinh-2-26457.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0784/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0784-hinh-2-26457-4cca70e2130f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0784/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0784-hinh-2-26457-4cca70e2130f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0784/ban-nha-pho-mat-tien-duong-le-thanh-ton-phuong-ben-nghe-quan-1-nsg-0784-hinh-2-26457-4cca70e2130f.webp"
+  },
+  "web_images\\nsg-0783\\ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-2-fdf8c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-2-fdf8c-fdaf9798bda0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-2-fdf8c-fdaf9798bda0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-2-fdf8c-fdaf9798bda0.webp"
+  },
+  "web_images\\nsg-0783\\ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-3-f7f12.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-3-f7f12-a7f11095f926.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-3-f7f12-a7f11095f926.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-3-f7f12-a7f11095f926.webp"
+  },
+  "web_images\\nsg-0783\\ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-4-69e59.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-4-69e59-f2e4265da26c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-4-69e59-f2e4265da26c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-4-69e59-f2e4265da26c.webp"
+  },
+  "web_images\\nsg-0783\\ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-5-ad648.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-5-ad648-1fc7c0c082c8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-5-ad648-1fc7c0c082c8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0783/ban-quy-dat-xay-cao-tang-duong-giang-van-minh-phuong-an-phu-tp-thu-duc-nsg-0783-hinh-5-ad648-1fc7c0c082c8.webp"
+  },
+  "web_images\\nsg-0781\\ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-2-a453a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-2-a453a-3a9824552bca.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-2-a453a-3a9824552bca.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-2-a453a-3a9824552bca.webp"
+  },
+  "web_images\\nsg-0781\\ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-3-1347f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-3-1347f-277de7e265ec.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-3-1347f-277de7e265ec.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0781/ban-nha-pho-mat-tien-duong-cong-hoa-phuong-13-tan-binh-nsg-0781-hinh-3-1347f-277de7e265ec.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-2-d70bc.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-2-d70bc-3c060633424a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-2-d70bc-3c060633424a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-2-d70bc-3c060633424a.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-3-1fddb.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-3-1fddb-2abf36d2ca7b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-3-1fddb-2abf36d2ca7b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-3-1fddb-2abf36d2ca7b.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-4-e939d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-4-e939d-1ff370a761b2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-4-e939d-1ff370a761b2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-4-e939d-1ff370a761b2.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-5-9580f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-5-9580f-78c295cc4792.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-5-9580f-78c295cc4792.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-5-9580f-78c295cc4792.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-6-0bda1.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-6-0bda1-2b3cca5ae5bb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-6-0bda1-2b3cca5ae5bb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-6-0bda1-2b3cca5ae5bb.webp"
+  },
+  "web_images\\nsg-0780\\ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-7-ae532.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-7-ae532-fbfc2686c77d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-7-ae532-fbfc2686c77d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0780/ban-toa-chdv-khach-san-duong-duong-so-36-phuong-tan-quy-quan-7-nsg-0780-hinh-7-ae532-fbfc2686c77d.webp"
+  },
+  "web_images\\nsg-0779\\ban-nha-pho-mat-tien-duong-tran-quang-dieu-phuong-14-quan-3-nsg-0779-hinh-2-5d17b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0779/ban-nha-pho-mat-tien-duong-tran-quang-dieu-phuong-14-quan-3-nsg-0779-hinh-2-5d17b-05fbff0dd19a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0779/ban-nha-pho-mat-tien-duong-tran-quang-dieu-phuong-14-quan-3-nsg-0779-hinh-2-5d17b-05fbff0dd19a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0779/ban-nha-pho-mat-tien-duong-tran-quang-dieu-phuong-14-quan-3-nsg-0779-hinh-2-5d17b-05fbff0dd19a.webp"
+  },
+  "web_images\\nsg-0778\\ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-2-7e433.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-2-7e433-fdf313e4e385.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-2-7e433-fdf313e4e385.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-2-7e433-fdf313e4e385.webp"
+  },
+  "web_images\\nsg-0778\\ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-3-7cf2a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-3-7cf2a-32de69488f80.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-3-7cf2a-32de69488f80.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0778/ban-nha-pho-mat-tien-duong-hoa-binh-phuong-hoa-thanh-tan-phu-nsg-0778-hinh-3-7cf2a-32de69488f80.webp"
+  },
+  "web_images\\nsg-0776\\ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-2-70b1e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-2-70b1e-f52d31a80e86.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-2-70b1e-f52d31a80e86.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-2-70b1e-f52d31a80e86.webp"
+  },
+  "web_images\\nsg-0776\\ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-3-af594.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-3-af594-e5dc70d8330f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-3-af594-e5dc70d8330f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0776/ban-nha-pho-mat-tien-duong-co-bac-phuong-co-giang-quan-1-nsg-0776-hinh-3-af594-e5dc70d8330f.webp"
+  },
+  "web_images\\nsg-0775\\ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-2-46540.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-2-46540-17220028220c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-2-46540-17220028220c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-2-46540-17220028220c.webp"
+  },
+  "web_images\\nsg-0775\\ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-3-2f2a1.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-3-2f2a1-1e7aa3eb9c58.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-3-2f2a1-1e7aa3eb9c58.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-3-2f2a1-1e7aa3eb9c58.webp"
+  },
+  "web_images\\nsg-0775\\ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-4-34dd4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-4-34dd4-91e9d86df92d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-4-34dd4-91e9d86df92d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-4-34dd4-91e9d86df92d.webp"
+  },
+  "web_images\\nsg-0775\\ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-5-e2a06.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-5-e2a06-b4d40337ec68.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-5-e2a06-b4d40337ec68.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0775/ban-biet-thu-dinh-thu-duong-duong-so-28-phuong-an-phu-tp-thu-duc-nsg-0775-hinh-5-e2a06-b4d40337ec68.webp"
+  },
+  "web_images\\nsg-0773\\ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-2-8ae07.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-2-8ae07-8dffc2156fa5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-2-8ae07-8dffc2156fa5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-2-8ae07-8dffc2156fa5.webp"
+  },
+  "web_images\\nsg-0773\\ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-3-e6ac5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-3-e6ac5-5472c7317c4d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-3-e6ac5-5472c7317c4d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-3-e6ac5-5472c7317c4d.webp"
+  },
+  "web_images\\nsg-0773\\ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-4-bc055.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-4-bc055-67efbf7e85ad.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-4-bc055-67efbf7e85ad.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0773/ban-nha-pho-mat-tien-duong-ba-van-phuong-14-tan-binh-nsg-0773-hinh-4-bc055-67efbf7e85ad.webp"
+  },
+  "web_images\\nsg-0772\\ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-2-86cd5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-2-86cd5-6117c2e83e2c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-2-86cd5-6117c2e83e2c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-2-86cd5-6117c2e83e2c.webp"
+  },
+  "web_images\\nsg-0772\\ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-3-cc646.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-3-cc646-d95e633ffffd.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-3-cc646-d95e633ffffd.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-3-cc646-d95e633ffffd.webp"
+  },
+  "web_images\\nsg-0772\\ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-4-f1af0.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-4-f1af0-bcaefcede283.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-4-f1af0-bcaefcede283.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-4-f1af0-bcaefcede283.webp"
+  },
+  "web_images\\nsg-0772\\ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-5-17b12.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-5-17b12-82659b1f0f19.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-5-17b12-82659b1f0f19.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0772/ban-biet-thu-dinh-thu-duong-duong-so-15-phuong-an-phu-tp-thu-duc-nsg-0772-hinh-5-17b12-82659b1f0f19.webp"
+  },
+  "web_images\\nsg-0764\\ban-nha-pho-mat-tien-duong-tran-quoc-thao-phuong-7-quan-3-nsg-0764-hinh-2-06b13.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0764/ban-nha-pho-mat-tien-duong-tran-quoc-thao-phuong-7-quan-3-nsg-0764-hinh-2-06b13-730179b27347.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0764/ban-nha-pho-mat-tien-duong-tran-quoc-thao-phuong-7-quan-3-nsg-0764-hinh-2-06b13-730179b27347.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0764/ban-nha-pho-mat-tien-duong-tran-quoc-thao-phuong-7-quan-3-nsg-0764-hinh-2-06b13-730179b27347.webp"
+  },
+  "web_images\\nsg-0763\\ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-2-23ee4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-2-23ee4-8ec8e37e195d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-2-23ee4-8ec8e37e195d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-2-23ee4-8ec8e37e195d.webp"
+  },
+  "web_images\\nsg-0763\\ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-3-3297c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-3-3297c-0077f01fd6a1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-3-3297c-0077f01fd6a1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-3-3297c-0077f01fd6a1.webp"
+  },
+  "web_images\\nsg-0763\\ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-4-fd6ec.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-4-fd6ec-72477f3c5a89.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-4-fd6ec-72477f3c5a89.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0763/ban-nha-pho-mat-tien-duong-nguyen-thai-binh-phuong-nguyen-thai-binh-quan-1-nsg-0763-hinh-4-fd6ec-72477f3c5a89.webp"
+  },
+  "web_images\\nsg-0762\\ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-2-75d40.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-2-75d40-e1680f090186.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-2-75d40-e1680f090186.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-2-75d40-e1680f090186.webp"
+  },
+  "web_images\\nsg-0762\\ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-3-b93b5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-3-b93b5-ff7cdc1ca1c0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-3-b93b5-ff7cdc1ca1c0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-3-b93b5-ff7cdc1ca1c0.webp"
+  },
+  "web_images\\nsg-0762\\ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-4-6f8b6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-4-6f8b6-150ea0ae26b9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-4-6f8b6-150ea0ae26b9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-4-6f8b6-150ea0ae26b9.webp"
+  },
+  "web_images\\nsg-0762\\ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-5-24e5f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-5-24e5f-fe3ac33741e0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-5-24e5f-fe3ac33741e0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-5-24e5f-fe3ac33741e0.webp"
+  },
+  "web_images\\nsg-0762\\ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-6-d7b8e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-6-d7b8e-482e1ec9f280.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-6-d7b8e-482e1ec9f280.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0762/ban-toa-chdv-khach-san-duong-duong-quang-ham-phuong-5-go-vap-nsg-0762-hinh-6-d7b8e-482e1ec9f280.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-2-c4413.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-2-c4413-ba2a02cc449a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-2-c4413-ba2a02cc449a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-2-c4413-ba2a02cc449a.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-3-1e9a5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-3-1e9a5-59e09ffd2ebd.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-3-1e9a5-59e09ffd2ebd.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-3-1e9a5-59e09ffd2ebd.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-4-961e2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-4-961e2-ea257ebf39b9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-4-961e2-ea257ebf39b9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-4-961e2-ea257ebf39b9.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-5-464ff.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-5-464ff-c233c3afdcdc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-5-464ff-c233c3afdcdc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-5-464ff-c233c3afdcdc.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-6-10f83.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-6-10f83-f60643983334.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-6-10f83-f60643983334.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-6-10f83-f60643983334.webp"
+  },
+  "web_images\\nsg-0760\\ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-7-6d30d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-7-6d30d-880ef0aecf48.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-7-6d30d-880ef0aecf48.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0760/ban-biet-thu-dinh-thu-duong-quach-van-tuan-phuong-12-tan-binh-nsg-0760-hinh-7-6d30d-880ef0aecf48.webp"
+  },
+  "web_images\\nsg-0759\\ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-2-95dd6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-2-95dd6-b37498b1d675.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-2-95dd6-b37498b1d675.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-2-95dd6-b37498b1d675.webp"
+  },
+  "web_images\\nsg-0759\\ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-3-eecad.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-3-eecad-10d69d084b04.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-3-eecad-10d69d084b04.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-3-eecad-10d69d084b04.webp"
+  },
+  "web_images\\nsg-0759\\ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-4-83318.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-4-83318-54ba8ec138af.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-4-83318-54ba8ec138af.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0759/ban-quy-dat-xay-cao-tang-duong-suong-nguyet-anh-phuong-ben-thanh-quan-1-nsg-0759-hinh-4-83318-54ba8ec138af.webp"
+  },
+  "web_images\\nsg-0758\\ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-2-e0500.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-2-e0500-da147dc12460.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-2-e0500-da147dc12460.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-2-e0500-da147dc12460.webp"
+  },
+  "web_images\\nsg-0758\\ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-3-dcb9e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-3-dcb9e-645c51d90662.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-3-dcb9e-645c51d90662.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0758/ban-toa-chdv-khach-san-duong-tang-bat-ho-phuong-11-binh-thanh-nsg-0758-hinh-3-dcb9e-645c51d90662.webp"
+  },
+  "web_images\\nsg-0745\\ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-2-57800.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-2-57800-3b9e1eefb52e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-2-57800-3b9e1eefb52e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-2-57800-3b9e1eefb52e.webp"
+  },
+  "web_images\\nsg-0745\\ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-3-22606.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-3-22606-7543c1a35c9e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-3-22606-7543c1a35c9e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0745/ban-nha-pho-mat-tien-duong-nguyen-dinh-chieu-phuong-4-quan-3-nsg-0745-hinh-3-22606-7543c1a35c9e.webp"
+  },
+  "web_images\\nsg-0746\\ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-2-cbec5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-2-cbec5-f0894fea552f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-2-cbec5-f0894fea552f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-2-cbec5-f0894fea552f.webp"
+  },
+  "web_images\\nsg-0746\\ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-3-b839a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-3-b839a-214fc3ca8a5b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-3-b839a-214fc3ca8a5b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-3-b839a-214fc3ca8a5b.webp"
+  },
+  "web_images\\nsg-0746\\ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-4-02378.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-4-02378-4b878f4469d4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-4-02378-4b878f4469d4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0746/ban-toa-van-phong-duong-bui-dinh-tuy-phuong-24-binh-thanh-nsg-0746-hinh-4-02378-4b878f4469d4.webp"
+  },
+  "web_images\\nsg-0747\\ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-2-50359.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-2-50359-3b889064f9de.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-2-50359-3b889064f9de.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-2-50359-3b889064f9de.webp"
+  },
+  "web_images\\nsg-0747\\ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-3-6139b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-3-6139b-38b67c8c9324.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-3-6139b-38b67c8c9324.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-3-6139b-38b67c8c9324.webp"
+  },
+  "web_images\\nsg-0747\\ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-4-88641.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-4-88641-7e339208b601.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-4-88641-7e339208b601.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0747/ban-nha-pho-mat-tien-duong-le-lai-phuong-ben-thanh-quan-1-nsg-0747-hinh-4-88641-7e339208b601.webp"
+  },
+  "web_images\\nsg-0749\\ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-2-7fb4f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-2-7fb4f-feea02efef06.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-2-7fb4f-feea02efef06.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-2-7fb4f-feea02efef06.webp"
+  },
+  "web_images\\nsg-0749\\ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-3-72446.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-3-72446-aa69cb42e4bc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-3-72446-aa69cb42e4bc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0749/ban-toa-chdv-khach-san-duong-xuan-dieu-phuong-4-tan-binh-nsg-0749-hinh-3-72446-aa69cb42e4bc.webp"
+  },
+  "web_images\\nsg-0751\\ban-nha-pho-mat-tien-duong-cao-thang-phuong-ban-co-quan-3-nsg-0751-hinh-2-30682.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0751/ban-nha-pho-mat-tien-duong-cao-thang-phuong-ban-co-quan-3-nsg-0751-hinh-2-30682-8994ac9fd5a7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0751/ban-nha-pho-mat-tien-duong-cao-thang-phuong-ban-co-quan-3-nsg-0751-hinh-2-30682-8994ac9fd5a7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0751/ban-nha-pho-mat-tien-duong-cao-thang-phuong-ban-co-quan-3-nsg-0751-hinh-2-30682-8994ac9fd5a7.webp"
+  },
+  "web_images\\nsg-0756\\ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-2-13120.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-2-13120-4970276502b9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-2-13120-4970276502b9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-2-13120-4970276502b9.webp"
+  },
+  "web_images\\nsg-0756\\ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-3-18114.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-3-18114-682c9470ec16.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-3-18114-682c9470ec16.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0756/ban-nha-pho-mat-tien-duong-vo-van-tan-phuong-6-quan-3-nsg-0756-hinh-3-18114-682c9470ec16.webp"
+  },
+  "web_images\\nsg-0755\\ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-2-e8f06.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-2-e8f06-ad67eb8c7a11.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-2-e8f06-ad67eb8c7a11.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-2-e8f06-ad67eb8c7a11.webp"
+  },
+  "web_images\\nsg-0755\\ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-3-9f159.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-3-9f159-2fc2c4b4d503.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-3-9f159-2fc2c4b4d503.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-3-9f159-2fc2c4b4d503.webp"
+  },
+  "web_images\\nsg-0755\\ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-4-d09fd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-4-d09fd-43a411ed54c2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-4-d09fd-43a411ed54c2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-4-d09fd-43a411ed54c2.webp"
+  },
+  "web_images\\nsg-0755\\ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-5-96ca4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-5-96ca4-3bd4301cc5a9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-5-96ca4-3bd4301cc5a9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-5-96ca4-3bd4301cc5a9.webp"
+  },
+  "web_images\\nsg-0755\\ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-6-d43d9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-6-d43d9-d9bb52d2484f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-6-d43d9-d9bb52d2484f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0755/ban-nha-pho-mat-tien-duong-tran-hung-dao-phuong-nguyen-cu-trinh-quan-1-nsg-0755-hinh-6-d43d9-d9bb52d2484f.webp"
+  },
+  "web_images\\nsg-0752\\ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-2-ca049.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-2-ca049-1d1c89cd0b4a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-2-ca049-1d1c89cd0b4a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-2-ca049-1d1c89cd0b4a.webp"
+  },
+  "web_images\\nsg-0752\\ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-3-cbaf1.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-3-cbaf1-6dd69cfa7a73.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-3-cbaf1-6dd69cfa7a73.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0752/ban-biet-thu-dinh-thu-duong-nguyen-van-huong-phuong-thao-dien-tp-thu-duc-nsg-0752-hinh-3-cbaf1-6dd69cfa7a73.webp"
+  },
+  "web_images\\nsg-0750\\ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-2-7d7ed.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-2-7d7ed-051373c92cb1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-2-7d7ed-051373c92cb1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-2-7d7ed-051373c92cb1.webp"
+  },
+  "web_images\\nsg-0750\\ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-3-6faff.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-3-6faff-7273db54d3fc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-3-6faff-7273db54d3fc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0750/ban-biet-thu-dinh-thu-duong-nguyen-mong-tuan-phuong-thanh-my-loi-tp-thu-duc-nsg-0750-hinh-3-6faff-7273db54d3fc.webp"
+  },
+  "web_images\\nsg-0744\\ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-2-b1012.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-2-b1012-9d9e9c0369e7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-2-b1012-9d9e9c0369e7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-2-b1012-9d9e9c0369e7.webp"
+  },
+  "web_images\\nsg-0744\\ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-3-69ce2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-3-69ce2-7b68c37e7140.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-3-69ce2-7b68c37e7140.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0744/ban-nha-pho-mat-tien-duong-hai-ba-trung-phuong-tan-dinh-quan-1-nsg-0744-hinh-3-69ce2-7b68c37e7140.webp"
+  },
+  "web_images\\nsg-0743\\ban-biet-thu-dinh-thu-duong-nguyen-van-mai-phuong-4-tan-binh-nsg-0743-hinh-2-83070.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0743/ban-biet-thu-dinh-thu-duong-nguyen-van-mai-phuong-4-tan-binh-nsg-0743-hinh-2-83070-5f23a41a636e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0743/ban-biet-thu-dinh-thu-duong-nguyen-van-mai-phuong-4-tan-binh-nsg-0743-hinh-2-83070-5f23a41a636e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0743/ban-biet-thu-dinh-thu-duong-nguyen-van-mai-phuong-4-tan-binh-nsg-0743-hinh-2-83070-5f23a41a636e.webp"
+  },
+  "web_images\\nsg-0716\\ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-2-33470.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-2-33470-22964ba8afa9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-2-33470-22964ba8afa9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-2-33470-22964ba8afa9.webp"
+  },
+  "web_images\\nsg-0716\\ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-3-36038.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-3-36038-ad7c8ad5dfe4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-3-36038-ad7c8ad5dfe4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0716/ban-toa-nha-building-mat-tien-phuong-an-khanh-tp-thu-duc-nsg-0716-hinh-3-36038-ad7c8ad5dfe4.webp"
+  },
+  "web_images\\nsg-0730\\ban-nha-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0730-hinh-2-e7739.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0730/ban-nha-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0730-hinh-2-e7739-ce276fadf1ab.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0730/ban-nha-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0730-hinh-2-e7739-ce276fadf1ab.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0730/ban-nha-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0730-hinh-2-e7739-ce276fadf1ab.webp"
+  },
+  "web_images\\nsg-0735\\ban-khuon-dat-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0735-hinh-2-b2ea5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0735/ban-khuon-dat-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0735-hinh-2-b2ea5-d57e02dd8941.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0735/ban-khuon-dat-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0735-hinh-2-b2ea5-d57e02dd8941.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0735/ban-khuon-dat-mat-tien-phuong-nguyen-thai-binh-quan-1-nsg-0735-hinh-2-b2ea5-d57e02dd8941.webp"
+  },
+  "web_images\\nsg-0737\\ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-2-68f32.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-2-68f32-2fd4e46e3739.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-2-68f32-2fd4e46e3739.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-2-68f32-2fd4e46e3739.webp"
+  },
+  "web_images\\nsg-0737\\ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-3-d0250.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-3-d0250-dd0734fcb3d1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-3-d0250-dd0734fcb3d1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-3-d0250-dd0734fcb3d1.webp"
+  },
+  "web_images\\nsg-0737\\ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-4-be0f9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-4-be0f9-420836e2b0d6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-4-be0f9-420836e2b0d6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-4-be0f9-420836e2b0d6.webp"
+  },
+  "web_images\\nsg-0737\\ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-5-17d8b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-5-17d8b-324b9dc2d9a7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-5-17d8b-324b9dc2d9a7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0737/ban-khuon-dat-mat-tien-phuong-long-binh-tp-thu-duc-nsg-0737-hinh-5-17d8b-324b9dc2d9a7.webp"
+  },
+  "web_images\\nsg-0739\\ban-nha-mat-tien-phuong-3-quan-5-nsg-0739-hinh-2-58eee.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0739/ban-nha-mat-tien-phuong-3-quan-5-nsg-0739-hinh-2-58eee-b7e98ced2aa9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0739/ban-nha-mat-tien-phuong-3-quan-5-nsg-0739-hinh-2-58eee-b7e98ced2aa9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0739/ban-nha-mat-tien-phuong-3-quan-5-nsg-0739-hinh-2-58eee-b7e98ced2aa9.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-2-ee68a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-2-ee68a-4e3e3f37e3a9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-2-ee68a-4e3e3f37e3a9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-2-ee68a-4e3e3f37e3a9.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-3-0bbad.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-3-0bbad-251fb746b7fe.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-3-0bbad-251fb746b7fe.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-3-0bbad-251fb746b7fe.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-4-ec419.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-4-ec419-9f67ca8c74a2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-4-ec419-9f67ca8c74a2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-4-ec419-9f67ca8c74a2.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-5-ad228.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-5-ad228-b7ccad0a8228.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-5-ad228-b7ccad0a8228.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-5-ad228-b7ccad0a8228.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-6-3edf2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-6-3edf2-f09aa3cbf337.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-6-3edf2-f09aa3cbf337.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-6-3edf2-f09aa3cbf337.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-7-91ee9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-7-91ee9-5ca413ea445a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-7-91ee9-5ca413ea445a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-7-91ee9-5ca413ea445a.webp"
+  },
+  "web_images\\nsg-0740\\ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-8-e80f6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-8-e80f6-55403b517397.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-8-e80f6-55403b517397.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0740/ban-toa-nha-building-mat-tien-no-hau-phuong-9-phu-nhuan-nsg-0740-hinh-8-e80f6-55403b517397.webp"
+  },
+  "web_images\\nsg-0738\\ban-nha-mat-tien-no-hau-phuong-phuoc-long-b-tp-thu-duc-nsg-0738-hinh-2-bc331.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0738/ban-nha-mat-tien-no-hau-phuong-phuoc-long-b-tp-thu-duc-nsg-0738-hinh-2-bc331-740a8153b49e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0738/ban-nha-mat-tien-no-hau-phuong-phuoc-long-b-tp-thu-duc-nsg-0738-hinh-2-bc331-740a8153b49e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0738/ban-nha-mat-tien-no-hau-phuong-phuoc-long-b-tp-thu-duc-nsg-0738-hinh-2-bc331-740a8153b49e.webp"
+  },
+  "web_images\\nsg-0736\\ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-2-1bc45.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-2-1bc45-18498e63389b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-2-1bc45-18498e63389b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-2-1bc45-18498e63389b.webp"
+  },
+  "web_images\\nsg-0736\\ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-3-9fe2b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-3-9fe2b-eb65033ecc8f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-3-9fe2b-eb65033ecc8f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-3-9fe2b-eb65033ecc8f.webp"
+  },
+  "web_images\\nsg-0736\\ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-4-8a876.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-4-8a876-99a9d3e7ad03.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-4-8a876-99a9d3e7ad03.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-4-8a876-99a9d3e7ad03.webp"
+  },
+  "web_images\\nsg-0736\\ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-5-95fe3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-5-95fe3-33d0da746d56.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-5-95fe3-33d0da746d56.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-5-95fe3-33d0da746d56.webp"
+  },
+  "web_images\\nsg-0736\\ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-6-d37a1.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-6-d37a1-51b0b2f48e48.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-6-d37a1-51b0b2f48e48.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0736/ban-biet-thu-san-vuon-phuong-an-khanh-tp-thu-duc-nsg-0736-hinh-6-d37a1-51b0b2f48e48.webp"
+  },
+  "web_images\\nsg-0734\\ban-nha-mat-tien-hem-sau-4m-phuong-1-quan-10-nsg-0734-hinh-2-6180e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0734/ban-nha-mat-tien-hem-sau-4m-phuong-1-quan-10-nsg-0734-hinh-2-6180e-7e92ef6a8089.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0734/ban-nha-mat-tien-hem-sau-4m-phuong-1-quan-10-nsg-0734-hinh-2-6180e-7e92ef6a8089.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0734/ban-nha-mat-tien-hem-sau-4m-phuong-1-quan-10-nsg-0734-hinh-2-6180e-7e92ef6a8089.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-2-1df3b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-2-1df3b-23c1b57e6859.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-2-1df3b-23c1b57e6859.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-2-1df3b-23c1b57e6859.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-3-07797.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-3-07797-6565884ea7b0.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-3-07797-6565884ea7b0.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-3-07797-6565884ea7b0.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-4-12458.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-4-12458-fe26253f6d44.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-4-12458-fe26253f6d44.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-4-12458-fe26253f6d44.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-5-2891d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-5-2891d-c5567367ca7e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-5-2891d-c5567367ca7e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-5-2891d-c5567367ca7e.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-6-dbbcc.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-6-dbbcc-d138aa209333.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-6-dbbcc-d138aa209333.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-6-dbbcc-d138aa209333.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-7-cff84.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-7-cff84-5c62b6cc3dd7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-7-cff84-5c62b6cc3dd7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-7-cff84-5c62b6cc3dd7.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-8-ad755.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-8-ad755-9edc2cce8c5f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-8-ad755-9edc2cce8c5f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-8-ad755-9edc2cce8c5f.webp"
+  },
+  "web_images\\nsg-0733\\ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-9-b44e9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-9-b44e9-caab58c7e72c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-9-b44e9-caab58c7e72c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0733/ban-biet-thu-luxury-co-ho-boi-tp-thu-duc-nsg-0733-hinh-9-b44e9-caab58c7e72c.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-2-83b98.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-2-83b98-b08d53865c02.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-2-83b98-b08d53865c02.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-2-83b98-b08d53865c02.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-3-719f2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-3-719f2-b6c6ab9ae242.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-3-719f2-b6c6ab9ae242.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-3-719f2-b6c6ab9ae242.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-4-94c53.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-4-94c53-da78a0920939.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-4-94c53-da78a0920939.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-4-94c53-da78a0920939.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-5-1ea92.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-5-1ea92-2013a7ba2bbb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-5-1ea92-2013a7ba2bbb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-5-1ea92-2013a7ba2bbb.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-6-3e036.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-6-3e036-409af4c19c6c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-6-3e036-409af4c19c6c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-6-3e036-409af4c19c6c.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-7-593b3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-7-593b3-e4ac1da2b01b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-7-593b3-e4ac1da2b01b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-7-593b3-e4ac1da2b01b.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-8-08e71.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-8-08e71-5e0a0959cb3e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-8-08e71-5e0a0959cb3e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-8-08e71-5e0a0959cb3e.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-9-c3266.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-9-c3266-a83468e4c60f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-9-c3266-a83468e4c60f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-9-c3266-a83468e4c60f.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-10-104bc.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-10-104bc-fd665e380647.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-10-104bc-fd665e380647.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-10-104bc-fd665e380647.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-11-1cc07.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-11-1cc07-37d4f8c76726.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-11-1cc07-37d4f8c76726.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-11-1cc07-37d4f8c76726.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-12-3d941.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-12-3d941-70750fc278fb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-12-3d941-70750fc278fb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-12-3d941-70750fc278fb.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-13-b07e3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-13-b07e3-7af80d1b98ed.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-13-b07e3-7af80d1b98ed.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-13-b07e3-7af80d1b98ed.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-14-3711c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-14-3711c-1d9ed6148fbe.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-14-3711c-1d9ed6148fbe.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-14-3711c-1d9ed6148fbe.webp"
+  },
+  "web_images\\nsg-0732\\ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-15-22888.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-15-22888-9f9e94bf6c98.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-15-22888-9f9e94bf6c98.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0732/ban-nha-hem-xe-hoi-phuong-1-tan-binh-nsg-0732-hinh-15-22888-9f9e94bf6c98.webp"
+  },
+  "web_images\\nsg-0731\\ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-2-21725.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-2-21725-f5483ba95460.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-2-21725-f5483ba95460.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-2-21725-f5483ba95460.webp"
+  },
+  "web_images\\nsg-0731\\ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-3-4f1a0.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-3-4f1a0-cbdd09ca7c0d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-3-4f1a0-cbdd09ca7c0d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-3-4f1a0-cbdd09ca7c0d.webp"
+  },
+  "web_images\\nsg-0731\\ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-4-cf80c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-4-cf80c-0f49e598ca2d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-4-cf80c-0f49e598ca2d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0731/ban-toa-nha-building-phuong-binh-tho-tp-thu-duc-nsg-0731-hinh-4-cf80c-0f49e598ca2d.webp"
+  },
+  "web_images\\nsg-0729\\ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-2-bb231.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-2-bb231-41036ae31cef.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-2-bb231-41036ae31cef.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-2-bb231-41036ae31cef.webp"
+  },
+  "web_images\\nsg-0729\\ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-3-e0971.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-3-e0971-b24e02b7b11d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-3-e0971-b24e02b7b11d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-3-e0971-b24e02b7b11d.webp"
+  },
+  "web_images\\nsg-0729\\ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-4-64e32.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-4-64e32-f709b7d42993.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-4-64e32-f709b7d42993.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-4-64e32-f709b7d42993.webp"
+  },
+  "web_images\\nsg-0729\\ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-5-36079.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-5-36079-c90f45846fbc.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-5-36079-c90f45846fbc.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-5-36079-c90f45846fbc.webp"
+  },
+  "web_images\\nsg-0729\\ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-6-ea2bd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-6-ea2bd-cb9f893efc02.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-6-ea2bd-cb9f893efc02.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0729/ban-toa-nha-nha-pho-thuong-mai-phuong-thao-dien-tp-thu-duc-nsg-0729-hinh-6-ea2bd-cb9f893efc02.webp"
+  },
+  "web_images\\nsg-0728\\ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-2-d2acb.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-2-d2acb-d7a13ba7c352.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-2-d2acb-d7a13ba7c352.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-2-d2acb-d7a13ba7c352.webp"
+  },
+  "web_images\\nsg-0728\\ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-3-5d167.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-3-5d167-d8debd8b0d8c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-3-5d167-d8debd8b0d8c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0728/ban-toa-nha-can-ho-dich-vu-phuong-15-quan-10-nsg-0728-hinh-3-5d167-d8debd8b0d8c.webp"
+  },
+  "web_images\\nsg-0727\\ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-2-3370c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-2-3370c-6ad22a957a52.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-2-3370c-6ad22a957a52.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-2-3370c-6ad22a957a52.webp"
+  },
+  "web_images\\nsg-0727\\ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-3-3be36.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-3-3be36-d873e4cb4b81.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-3-3be36-d873e4cb4b81.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-3-3be36-d873e4cb4b81.webp"
+  },
+  "web_images\\nsg-0727\\ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-4-0c355.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-4-0c355-1b312f8a6213.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-4-0c355-1b312f8a6213.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-4-0c355-1b312f8a6213.webp"
+  },
+  "web_images\\nsg-0727\\ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-5-c35f7.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-5-c35f7-18f1f74e41cb.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-5-c35f7-18f1f74e41cb.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-5-c35f7-18f1f74e41cb.webp"
+  },
+  "web_images\\nsg-0727\\ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-6-84a5a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-6-84a5a-5550812a36cf.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-6-84a5a-5550812a36cf.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0727/ban-toa-nha-goc-2-mat-tien-phuong-co-giang-quan-1-nsg-0727-hinh-6-84a5a-5550812a36cf.webp"
+  },
+  "web_images\\nsg-0726\\ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-2-891aa.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-2-891aa-d84d45f9be9d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-2-891aa-d84d45f9be9d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-2-891aa-d84d45f9be9d.webp"
+  },
+  "web_images\\nsg-0726\\ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-3-1aaa6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-3-1aaa6-dad45215d9bf.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-3-1aaa6-dad45215d9bf.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-3-1aaa6-dad45215d9bf.webp"
+  },
+  "web_images\\nsg-0726\\ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-4-7c11d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-4-7c11d-3a52fd667d8c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-4-7c11d-3a52fd667d8c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0726/ban-nha-goc-2-mat-tien-phuong-da-kao-quan-1-nsg-0726-hinh-4-7c11d-3a52fd667d8c.webp"
+  },
+  "web_images\\nsg-0723\\ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-2-60b8d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-2-60b8d-b5f795f80904.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-2-60b8d-b5f795f80904.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-2-60b8d-b5f795f80904.webp"
+  },
+  "web_images\\nsg-0723\\ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-3-919af.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-3-919af-03c4584abf94.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-3-919af-03c4584abf94.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-3-919af-03c4584abf94.webp"
+  },
+  "web_images\\nsg-0723\\ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-4-fb1a0.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-4-fb1a0-07e8af28f8e2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-4-fb1a0-07e8af28f8e2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0723/ban-toa-khach-san-phuong-2-tan-binh-nsg-0723-hinh-4-fb1a0-07e8af28f8e2.webp"
+  },
+  "web_images\\nsg-0721\\ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-2-23ace.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-2-23ace-d2559bcce49b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-2-23ace-d2559bcce49b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-2-23ace-d2559bcce49b.webp"
+  },
+  "web_images\\nsg-0721\\ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-3-db509.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-3-db509-e8749fbfa10b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-3-db509-e8749fbfa10b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-3-db509-e8749fbfa10b.webp"
+  },
+  "web_images\\nsg-0721\\ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-4-ca84a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-4-ca84a-417b6fccdaa9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-4-ca84a-417b6fccdaa9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-4-ca84a-417b6fccdaa9.webp"
+  },
+  "web_images\\nsg-0721\\ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-5-23ace.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-5-23ace-d2559bcce49b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-5-23ace-d2559bcce49b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-5-23ace-d2559bcce49b.webp"
+  },
+  "web_images\\nsg-0721\\ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-6-db509.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-6-db509-e8749fbfa10b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-6-db509-e8749fbfa10b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0721/ban-nha-goc-2-mat-tien-phuong-25-binh-thanh-nsg-0721-hinh-6-db509-e8749fbfa10b.webp"
+  },
+  "web_images\\nsg-0720\\ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-2-6ef7d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-2-6ef7d-a3508399566f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-2-6ef7d-a3508399566f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-2-6ef7d-a3508399566f.webp"
+  },
+  "web_images\\nsg-0720\\ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-3-53eb6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-3-53eb6-17427a944716.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-3-53eb6-17427a944716.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-3-53eb6-17427a944716.webp"
+  },
+  "web_images\\nsg-0720\\ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-4-04c8f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-4-04c8f-0954c0297d51.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-4-04c8f-0954c0297d51.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0720/ban-toa-nha-mat-tien-phuong-da-kao-quan-1-nsg-0720-hinh-4-04c8f-0954c0297d51.webp"
+  },
+  "web_images\\nsg-0719\\ban-toa-nha-building-mat-tien-phuong-ben-thanh-quan-1-nsg-0719-hinh-2-6722d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0719/ban-toa-nha-building-mat-tien-phuong-ben-thanh-quan-1-nsg-0719-hinh-2-6722d-1233d8c5a0b6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0719/ban-toa-nha-building-mat-tien-phuong-ben-thanh-quan-1-nsg-0719-hinh-2-6722d-1233d8c5a0b6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0719/ban-toa-nha-building-mat-tien-phuong-ben-thanh-quan-1-nsg-0719-hinh-2-6722d-1233d8c5a0b6.webp"
+  },
+  "web_images\\nsg-0717\\ban-nha-goc-2-mat-tien-phuong-14-tan-binh-nsg-0717-hinh-2-74c8a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0717/ban-nha-goc-2-mat-tien-phuong-14-tan-binh-nsg-0717-hinh-2-74c8a-08899396c663.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0717/ban-nha-goc-2-mat-tien-phuong-14-tan-binh-nsg-0717-hinh-2-74c8a-08899396c663.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0717/ban-nha-goc-2-mat-tien-phuong-14-tan-binh-nsg-0717-hinh-2-74c8a-08899396c663.webp"
+  },
+  "web_images\\nsg-0715\\ban-nha-mat-tien-phuong-co-giang-quan-1-nsg-0715-hinh-2-3ca2c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0715/ban-nha-mat-tien-phuong-co-giang-quan-1-nsg-0715-hinh-2-3ca2c-a70a3b0185d2.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0715/ban-nha-mat-tien-phuong-co-giang-quan-1-nsg-0715-hinh-2-3ca2c-a70a3b0185d2.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0715/ban-nha-mat-tien-phuong-co-giang-quan-1-nsg-0715-hinh-2-3ca2c-a70a3b0185d2.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-2-5c4c9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-2-5c4c9-5cd84d2ef32d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-2-5c4c9-5cd84d2ef32d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-2-5c4c9-5cd84d2ef32d.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-3-2e5c3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-3-2e5c3-c70d1bde4bd4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-3-2e5c3-c70d1bde4bd4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-3-2e5c3-c70d1bde4bd4.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-4-f2949.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-4-f2949-b962623c18bd.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-4-f2949-b962623c18bd.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-4-f2949-b962623c18bd.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-5-956e2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-5-956e2-3b69ffa37ed1.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-5-956e2-3b69ffa37ed1.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-5-956e2-3b69ffa37ed1.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-6-5caa9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-6-5caa9-8b066b80c04a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-6-5caa9-8b066b80c04a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-6-5caa9-8b066b80c04a.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-7-42bd8.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-7-42bd8-a4a9b9397c73.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-7-42bd8-a4a9b9397c73.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-7-42bd8-a4a9b9397c73.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-8-18dc4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-8-18dc4-5d37f08eacf6.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-8-18dc4-5d37f08eacf6.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-8-18dc4-5d37f08eacf6.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-9-14a4a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-9-14a4a-3bec7cb87ac5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-9-14a4a-3bec7cb87ac5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-9-14a4a-3bec7cb87ac5.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-10-6c38c.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-10-6c38c-d13de9076f1f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-10-6c38c-d13de9076f1f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-10-6c38c-d13de9076f1f.webp"
+  },
+  "web_images\\nsg-0714\\ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-11-b07c9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-11-b07c9-254c1bd95293.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-11-b07c9-254c1bd95293.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0714/ban-biet-thu-vip-phuong-binh-trung-tay-tp-thu-duc-nsg-0714-hinh-11-b07c9-254c1bd95293.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-2-82822.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-2-82822-57ac7447f867.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-2-82822-57ac7447f867.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-2-82822-57ac7447f867.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-3-db3f8.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-3-db3f8-aa03e000a36f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-3-db3f8-aa03e000a36f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-3-db3f8-aa03e000a36f.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-4-73379.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-4-73379-d2999e70d33a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-4-73379-d2999e70d33a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-4-73379-d2999e70d33a.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-5-e0198.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-5-e0198-25f50a301348.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-5-e0198-25f50a301348.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-5-e0198-25f50a301348.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-6-7f1b9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-6-7f1b9-c0b67402a3d5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-6-7f1b9-c0b67402a3d5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-6-7f1b9-c0b67402a3d5.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-7-1976f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-7-1976f-e37b80048fd4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-7-1976f-e37b80048fd4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-7-1976f-e37b80048fd4.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-8-05eeb.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-8-05eeb-c8e199548d49.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-8-05eeb-c8e199548d49.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-8-05eeb-c8e199548d49.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-9-fb72e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-9-fb72e-6fa34d76b504.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-9-fb72e-6fa34d76b504.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-9-fb72e-6fa34d76b504.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-10-f7979.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-10-f7979-9beef320fa1b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-10-f7979-9beef320fa1b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-10-f7979-9beef320fa1b.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-11-82822.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-11-82822-57ac7447f867.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-11-82822-57ac7447f867.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-11-82822-57ac7447f867.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-12-db3f8.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-12-db3f8-aa03e000a36f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-12-db3f8-aa03e000a36f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-12-db3f8-aa03e000a36f.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-13-73379.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-13-73379-d2999e70d33a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-13-73379-d2999e70d33a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-13-73379-d2999e70d33a.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-14-e0198.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-14-e0198-25f50a301348.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-14-e0198-25f50a301348.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-14-e0198-25f50a301348.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-15-7f1b9.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-15-7f1b9-c0b67402a3d5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-15-7f1b9-c0b67402a3d5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-15-7f1b9-c0b67402a3d5.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-16-1976f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-16-1976f-e37b80048fd4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-16-1976f-e37b80048fd4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-16-1976f-e37b80048fd4.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-17-05eeb.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-17-05eeb-c8e199548d49.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-17-05eeb-c8e199548d49.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-17-05eeb-c8e199548d49.webp"
+  },
+  "web_images\\nsg-0713\\ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-18-fb72e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-18-fb72e-6fa34d76b504.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-18-fb72e-6fa34d76b504.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0713/ban-biet-thu-san-vuon-phuong-truong-tho-tp-thu-duc-nsg-0713-hinh-18-fb72e-6fa34d76b504.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-2-4435b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-2-4435b-36ee628daf3d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-2-4435b-36ee628daf3d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-2-4435b-36ee628daf3d.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-3-00279.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-3-00279-414564c9c05a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-3-00279-414564c9c05a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-3-00279-414564c9c05a.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-4-ed3f3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-4-ed3f3-08ca0cc03320.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-4-ed3f3-08ca0cc03320.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-4-ed3f3-08ca0cc03320.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-5-914ff.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-5-914ff-2a8b2616fef8.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-5-914ff-2a8b2616fef8.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-5-914ff-2a8b2616fef8.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-6-9bacc.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-6-9bacc-a8a5a7370641.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-6-9bacc-a8a5a7370641.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-6-9bacc-a8a5a7370641.webp"
+  },
+  "web_images\\nsg-0712\\ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-7-340af.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-7-340af-3f99fc04841e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-7-340af-3f99fc04841e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0712/ban-biet-thu-san-vuon-tp-thu-duc-nsg-0712-hinh-7-340af-3f99fc04841e.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-2-08fe3140396c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-2-08fe3140396c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-2-08fe3140396c.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-3.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-3-2bf4810880f4.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-3-2bf4810880f4.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-3-2bf4810880f4.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-4-15978adb775a.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-4-15978adb775a.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-4-15978adb775a.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-5-813a948ed9a9.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-5-813a948ed9a9.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-5-813a948ed9a9.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-6.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-6-58c0b8c4a9ed.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-6-58c0b8c4a9ed.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-6-58c0b8c4a9ed.webp"
+  },
+  "web_images\\nsg-0711\\ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-7.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-7-2d12e801094f.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-7-2d12e801094f.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0711/ban-biet-thu-san-vuon-co-ho-boi-tp-thu-duc-nsg-0711-hinh-7-2d12e801094f.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-2-f024a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-2-f024a-59660e70408c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-2-f024a-59660e70408c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-2-f024a-59660e70408c.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-3-f6f80.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-3-f6f80-ae10b6498015.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-3-f6f80-ae10b6498015.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-3-f6f80-ae10b6498015.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-4-420ee.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-4-420ee-52d6afba520e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-4-420ee-52d6afba520e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-4-420ee-52d6afba520e.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-5-98094.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-5-98094-2f1de461c576.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-5-98094-2f1de461c576.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-5-98094-2f1de461c576.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-6-f024a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-6-f024a-59660e70408c.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-6-f024a-59660e70408c.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-6-f024a-59660e70408c.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-7-f6f80.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-7-f6f80-ae10b6498015.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-7-f6f80-ae10b6498015.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-7-f6f80-ae10b6498015.webp"
+  },
+  "web_images\\nsg-0710\\ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-8-420ee.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-8-420ee-52d6afba520e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-8-420ee-52d6afba520e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0710/ban-biet-thu-phuong-tan-dinh-quan-1-nsg-0710-hinh-8-420ee-52d6afba520e.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-2-90a5f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-2-90a5f-c8b39b3f91da.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-2-90a5f-c8b39b3f91da.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-2-90a5f-c8b39b3f91da.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-3-b3f6b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-3-b3f6b-5d82fead5153.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-3-b3f6b-5d82fead5153.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-3-b3f6b-5d82fead5153.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-4-f1a68.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-4-f1a68-f35229cd4633.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-4-f1a68-f35229cd4633.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-4-f1a68-f35229cd4633.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-5-cba58.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-5-cba58-e40d6d079bba.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-5-cba58-e40d6d079bba.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-5-cba58-e40d6d079bba.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-6-6853d.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-6-6853d-b0553ecee9ce.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-6-6853d-b0553ecee9ce.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-6-6853d-b0553ecee9ce.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-7-90a5f.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-7-90a5f-c8b39b3f91da.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-7-90a5f-c8b39b3f91da.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-7-90a5f-c8b39b3f91da.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-8-b3f6b.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-8-b3f6b-5d82fead5153.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-8-b3f6b-5d82fead5153.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-8-b3f6b-5d82fead5153.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-9-f1a68.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-9-f1a68-f35229cd4633.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-9-f1a68-f35229cd4633.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-9-f1a68-f35229cd4633.webp"
+  },
+  "web_images\\nsg-0709\\ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-10-cba58.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-10-cba58-e40d6d079bba.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-10-cba58-e40d6d079bba.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0709/ban-biet-thu-phuong-thao-dien-tp-thu-duc-nsg-0709-hinh-10-cba58-e40d6d079bba.webp"
+  },
+  "web_images\\nsg-0704\\ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-2-63565.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-2-63565-911d72fed412.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-2-63565-911d72fed412.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-2-63565-911d72fed412.webp"
+  },
+  "web_images\\nsg-0704\\ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-3-65956.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-3-65956-776001cbe888.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-3-65956-776001cbe888.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0704/ban-toa-nha-building-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0704-hinh-3-65956-776001cbe888.webp"
+  },
+  "web_images\\nsg-0707\\ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-2-083dd.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-2-083dd-41f9288ca426.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-2-083dd-41f9288ca426.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-2-083dd-41f9288ca426.webp"
+  },
+  "web_images\\nsg-0707\\ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-3-456f5.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-3-456f5-c2cbe94f0d01.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-3-456f5-c2cbe94f0d01.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-3-456f5-c2cbe94f0d01.webp"
+  },
+  "web_images\\nsg-0707\\ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-4-74a13.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-4-74a13-70cb3f06b7d5.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-4-74a13-70cb3f06b7d5.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0707/ban-nha-2-mat-tien-truoc-sau-phuong-ben-thanh-quan-1-nsg-0707-hinh-4-74a13-70cb3f06b7d5.webp"
+  },
+  "web_images\\nsg-0706\\ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-2-caba4.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-2-caba4-ac75a71f5e76.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-2-caba4-ac75a71f5e76.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-2-caba4-ac75a71f5e76.webp"
+  },
+  "web_images\\nsg-0706\\ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-3-00c34.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-3-00c34-2b2e4891d68e.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-3-00c34-2b2e4891d68e.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-3-00c34-2b2e4891d68e.webp"
+  },
+  "web_images\\nsg-0706\\ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-4-61f72.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-4-61f72-210b76b3c389.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-4-61f72-210b76b3c389.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-4-61f72-210b76b3c389.webp"
+  },
+  "web_images\\nsg-0706\\ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-5-e0322.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-5-e0322-4bf0fa9c3d50.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-5-e0322-4bf0fa9c3d50.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0706/ban-toa-nha-ham-4-tang-phuong-tam-phu-tp-thu-duc-nsg-0706-hinh-5-e0322-4bf0fa9c3d50.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-2-bedee.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-2-bedee-a810fcb1c219.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-2-bedee-a810fcb1c219.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-2-bedee-a810fcb1c219.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-3-d3fd2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-3-d3fd2-b357638ec66b.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-3-d3fd2-b357638ec66b.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-3-d3fd2-b357638ec66b.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-4-1efff.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-4-1efff-7ce4e82ca96d.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-4-1efff-7ce4e82ca96d.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-4-1efff-7ce4e82ca96d.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-5-bb774.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-5-bb774-bd3b671fbf71.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-5-bb774-bd3b671fbf71.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-5-bb774-bd3b671fbf71.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-6-8aae0.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-6-8aae0-6d8785f20b80.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-6-8aae0-6d8785f20b80.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-6-8aae0-6d8785f20b80.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-7-1dffc.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-7-1dffc-ec7b7cae1d83.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-7-1dffc-ec7b7cae1d83.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-7-1dffc-ec7b7cae1d83.webp"
+  },
+  "web_images\\nsg-0705\\ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-8-fc68a.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-8-fc68a-8f1a957b5b62.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-8-fc68a-8f1a957b5b62.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0705/ban-khuon-dat-mat-tien-phuong-thanh-my-loi-tp-thu-duc-nsg-0705-hinh-8-fc68a-8f1a957b5b62.webp"
+  },
+  "web_images\\nsg-0688\\ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-2-2.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-2-2-ec414b4cdcee.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-2-2-ec414b4cdcee.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-2-2-ec414b4cdcee.webp"
+  },
+  "web_images\\nsg-0688\\ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-3-e.jpg": {
+    "card": "https://media.nhatosg.com.vn/web_images/public/card/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-3-e-b87f90ec81b7.webp",
+    "gallery": "https://media.nhatosg.com.vn/web_images/public/gallery/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-3-e-b87f90ec81b7.webp",
+    "detail": "https://media.nhatosg.com.vn/web_images/public/detail/NSG-0688/ban-quy-dat-xay-cao-tang-nha-pho-thuong-mai-phuong-quan-1-nsg-0688-hinh-3-e-b87f90ec81b7.webp"
   }
 };
 
