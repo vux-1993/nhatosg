@@ -73,7 +73,7 @@
       return;
     }
     var script = document.createElement("script");
-    script.src = "./properties_data.js?v=21a4cdb24322";
+    script.src = "./properties_data.js?v=21560f7465e8";
     script.defer = true;
     script.onload = function () {
       window.__NHATOSG_DATA_READY__ = true;
@@ -4652,6 +4652,59 @@
   text-decoration: none;
 }
 
+.ai-vu-cta-actions button,
+.ai-chat-guide-actions button {
+  padding: 5px 10px;
+  border-radius: 2px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--surface);
+  font: inherit;
+  font-weight: 600;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.ai-lead-box {
+  width: 100%;
+  margin: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--bronze);
+  border-radius: 3px;
+  background: var(--paper);
+  display: grid;
+  gap: 8px;
+}
+.ai-lead-box p { margin: 0; }
+.ai-lead-title { font-size: 13px; font-weight: 600; color: var(--ink); }
+.ai-lead-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.ai-lead-row input {
+  flex: 1 1 150px;
+  min-width: 0;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+}
+.ai-lead-row button {
+  flex: 1 1 130px;
+  height: 40px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--surface);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ai-lead-row button:disabled { opacity: 0.6; cursor: default; }
+.ai-lead-note { font-size: 11.5px; line-height: 1.45; color: var(--muted); }
+.ai-lead-status { font-size: 12.5px; font-weight: 600; color: var(--accent); }
+
 .ai-expand-btn {
   width: 100%;
   padding: 7px 10px;
@@ -6094,18 +6147,57 @@
       return String(rawDistrict || "").trim();
     }
 
+    // "80 tỏi" chỉ nhận ra được khi còn dấu; bỏ dấu sẽ lẫn với "tới".
+    function normalizeRawAmountSlang(raw) {
+      return String(raw || "").normalize("NFC").replace(/(\d)\s*tỏi(?=[^\p{L}]|$)/giu, "$1 tỷ");
+    }
+
+    // Đưa các cách viết về một dạng: tỉ → tỷ, trăm tỷ, triệu USD, tiền thuê tính theo tỷ/tháng, mã căn thiếu chữ NSG.
+    function normalizeAmountWords(query) {
+      const num = (s) => parseFloat(String(s).replace(",", "."));
+      const mil = (n) => String(+(num(n) * 1000).toFixed(1));
+      const words = { mot: 1, hai: 2, ba: 3, bon: 4, nam: 5 };
+      return query
+        .replace(/≥/g, ">=").replace(/≤/g, "<=")
+        .replace(/(\d)\s*ti(?=[^a-z0-9]|$)/g, "$1 ty")
+        .replace(/\b(mot|hai|ba|bon|nam|\d+(?:[.,]\d+)?)\s*tram(?:\s*(\d{1,2}))?\s*t[iy]\b/g,
+          (_, n, le) => (words[n] || num(n)) * 100 + Number(le || 0) + " ty")
+        .replace(/(\d+)\s*ty\s*ruoi\b/g, "$1.5 ty")
+        .replace(/(\d+)\s*ty\s*(\d)(?=\s*(?:$|[,;/]|(?:mot|moi)\s+thang\b))/g, "$1.$2 ty")
+        .replace(/(\d[\d.,]*)\s*(?:trieu|tr)\s*(?:usd\b|\$|do\s*la\b)/g,
+          (_, n) => +(parseVietnameseFloorNumber(n) * NSG_USD_VND / 1000).toFixed(1) + " ty")
+        .replace(/\b(trieu|tr)\s*(?:\/\s*|mot\s+|moi\s+|hang\s+|1\s+)?thang\b(?!\s*may)/g, "trieu/thang")
+        .replace(/(\d+(?:[.,]\d+)?)\s*(?:ty)?\s*den\s*(\d+(?:[.,]\d+)?)\s*ty\s*(?:\/\s*|mot\s+|moi\s+|hang\s+|1\s+)thang\b(?!\s*may)/g,
+          (_, a) => "tu " + mil(a) + " trieu/thang")
+        .replace(/(\d+(?:[.,]\d+)?)\s*(?:trieu|tr)?\s*den\s*(\d+(?:[.,]\d+)?)\s*trieu\/thang/g, "tu $1 trieu/thang")
+        .replace(/(\d+(?:[.,]\d+)?)\s*ty\s*(\/\s*|mot\s+|moi\s+|hang\s+|1\s+)?thang\b(?!\s*may)/g,
+          (m, n, noi) => (noi || num(n) <= 5) ? mil(n) + " trieu/thang" : m)
+        .replace(/\b(dong tien|thu nhap|doanh thu|tien thue|gia thue|cho thue(?: duoc)?|thue duoc|hop dong thue)\s+((?:dat\s+)?(?:tren|duoi|tu|hon|it nhat|toi thieu|toi da|khoang|tam|>=?|<=?)\s*)?(\d+(?:[.,]\d+)?)\s*ty\b/g,
+          (m, k, cmp, n) => num(n) <= 5 ? k + " " + (cmp || "") + mil(n) + " trieu/thang" : m)
+        .replace(/\bquan\s+(?:nhat|nhut)\b/g, "quan 1")
+        .replace(/\bquan\s+ba\b/g, "quan 3")
+        .replace(/(^|\s)(?:(?:can|ma|ma can|ma so|tai san)\s+(?:so\s+)?)?(0\d{3})(?=[\s?.,!]|$)(?![\s.]*\d{3})/g, "$1nsg $2");
+    }
+
     function normalizeSearchAmounts(query) {
-      return query.replace(/(\d)\s*[–—~-]\s*(?=\d)/g, "$1 den ")
+      return normalizeAmountWords(query.replace(/(\d)\s*[–—~-]\s*(?=\d)/g, "$1 den "))
         .replace(/(\d[\d.,]*)\s*(?:usd\b|\$)/g, (_, n) =>
           (parseVietnameseFloorNumber(n) * NSG_USD_VND / 1000000).toFixed(4) + " trieu");
     }
 
+    const REJECTED_CATEGORY_RX = /\b(?:khong|ko|khoi)\s+(?:(?:can|lay|tim|muon|thich|xem|phai|mua)\s+)?(?:toa\s+)?(khach san|chdv|can ho dich vu|building|toa nha|van phong|biet thu|villa|nha pho|nha mat tien|mat tien|nha cap 4|cap 4)\b/g;
+    const YIELD_QUERY_RX = /\b(?:loi nhuan|ty suat|loi suat|sinh loi|roi|yield|lai)\s*(?:cho thue\s*)?((?:dat|khoang|tam|tu|tren|hon|it nhat|toi thieu|>=?)\s*)*(\d+(?:[.,]\d+)?)\s*(?:%|phan tram)(?:\s*(?:\/|mot|moi)?\s*nam\b)?/;
+    const ROOM_QUERY_RX = /(?:\b(?:tren|hon|tu|it nhat|toi thieu|khoang|tam|co)\s*|>=?\s*)*\b(\d{1,3})\s*(?:phong(?!\s*(?:khach(?!\s*san)|bep|tho|hop|ngu|ve sinh|tam))(?:\s+khach san)?|chdv|can ho(?:\s+dich vu)?)\b(?:\s*(?:tro len|do len))?/;
+    const RANK_QUERY_RX = /\b(?:(?:gia|dien tich|loi nhuan|ty suat|sinh loi|dong tien|hieu suat|tien thue|gia thue|lai)\s+)*(?:cho thue\s+)?(?:re|thap|mem|cao|dat|mac|lon|rong|to|tot|nhieu|moi|lai)\s+nhat\b(?!\s+(?:tao|linh|chi))/g;
+
     function parseNaturalLanguageQuery(rawQuery) {
       const qRaw = String(rawQuery || "").trim();
       if (!qRaw) return null;
-      const qNoTone = normalizeSearchAmounts(expandRealEstateAbbreviations(removeVietnameseTones(qRaw)));
+      const qNoTone = normalizeSearchAmounts(expandRealEstateAbbreviations(removeVietnameseTones(normalizeRawAmountSlang(qRaw))));
       const parsed = {
         rawQuery: qRaw,
+        minYieldPct: null,
+        minRooms: null,
         propCode: null,
         districts: [],
         subAreaTokens: [],
@@ -6178,21 +6270,22 @@
         if (!parsed.categoriesAllowed.includes(label)) parsed.categoriesAllowed.push(label);
         kws.forEach(k => parsed.categoryKeywords.push(k));
       };
-      if (/\b(?:toa\s+nha|toa\s+van\s+phong|van\s+phong|building|office|cao\s+oc)\b/i.test(qNoTone)) {
+      const qCat = qNoTone.replace(REJECTED_CATEGORY_RX, " ");
+      if (/\b(?:toa\s+nha|toa\s+van\s+phong|van\s+phong|building|office|cao\s+oc)\b/i.test(qCat)) {
         addCat("Tòa Nhà Văn Phòng (Building)", ["van phong", "building", "toa"]);
       }
-      if (/\b(?:chdv|can\s+ho\s+dich\s+vu|khach\s+san|hotel)\b/i.test(qNoTone)) {
+      if (/\b(?:chdv|can\s+ho\s+dich\s+vu|khach\s+san|hotel)\b/i.test(qCat)) {
         addCat("Tòa CHDV / Khách Sạn", ["khach san", "chdv"]);
       }
-      if (/\b(?:biet\s+thu|villa|dinh\s+thu|compound)\b/i.test(qNoTone)) {
+      if (/\b(?:biet\s+thu|villa|dinh\s+thu|compound)\b/i.test(qCat)) {
         addCat("Biệt thự / Dinh thự", ["biet thu", "dinh thu", "compound"]);
       }
-      if (/\b(?:quy\s+dat|dat(?=\s+(?:tp\.?\s+)?thu duc)|dat\s+lon|dat\s+xay\s+cao\s+tang|dat\s+trong|lo\s+dat(?:\s+trong)?|nha\s+cap\s*4|cap\s*4|nha\s+cu|du\s+an)\b/i.test(qNoTone)) {
+      if (/\b(?:quy\s+dat|dat\s+nen|dat(?=\s+(?:tp\.?\s+)?thu duc)|dat\s+lon|dat\s+xay\s+cao\s+tang|dat\s+trong|lo\s+dat(?:\s+trong)?|nha\s+cap\s*4|cap\s*4|nha\s+cu|du\s+an)\b/i.test(qCat)) {
         addCat("Đất / Nhà Cấp 4", ["quy dat", "lo dat", "dat", "cap 4", "nha cu"]);
         if (/\b(?:dat\s+trong|lo\s+dat\s+trong)\b/i.test(qNoTone)) parsed.landSubtype = "vacant";
         else if (/\b(?:nha\s+cap\s*4|cap\s*4|nha\s+cu)\b/i.test(qNoTone)) parsed.landSubtype = "old_house";
       }
-      if (/\b(?:nha\s+pho|nha\s+mat\s+tien|mat\s+tien|shophouse|showroom)\b/i.test(qNoTone)) {
+      if (/\b(?:nha\s+pho|nha\s+mat\s+tien|mat\s+tien|shophouse|showroom)\b/i.test(qCat)) {
         addCat("Nhà Mặt Tiền Kinh Doanh", ["nha pho", "mat tien"]);
         if (/\bshowroom\b/i.test(qNoTone)) parsed.preferKeyword = "showroom";
       }
@@ -6220,7 +6313,7 @@
           parsed.minPriceBil = parseFloat((overMatch[3] || overMatch[4]).replace(",", "."));
           parsed.minPriceStrict = Boolean(overMatch[1]);
         }
-        const aroundMatch = qNoTone.match(/(?:tam|khoang|quanh|gia)\s*(\d+(?:[.,]\d+)?)\s*ty/);
+        const aroundMatch = qNoTone.match(/(?:tam|khoang|quanh|gia)\s*(\d+(?:[.,]\d+)?)\s*ty/) || qNoTone.match(/(?:^|\s)(\d+(?:[.,]\d+)?)\s*ty\b/);
         if (aroundMatch && parsed.minPriceBil === null && parsed.maxPriceBil === null) {
           const target = parseFloat(aroundMatch[1].replace(",", "."));
           parsed.minPriceBil = +(target * 0.85).toFixed(1);
@@ -6253,6 +6346,10 @@
           }
         }
       }
+      const yieldQuery = qNoTone.match(YIELD_QUERY_RX);
+      if (yieldQuery) parsed.minYieldPct = parseFloat(yieldQuery[2].replace(",", "."));
+      const roomQuery = qNoTone.replace(/\b(?:quan|q|phuong|p|duong so|duong|so|khu)\s*\.?\s*\d+\b/g, " ").match(ROOM_QUERY_RX);
+      if (roomQuery && Number(roomQuery[1]) > 0) parsed.minRooms = Number(roomQuery[1]);
       const floorQuery = qNoTone.match(/(?:tu|tren|it nhat)?\s*(\d+)\s*(?:tang|lau)\b/);
       if (floorQuery) parsed.minFloors = parseInt(floorQuery[1], 10);
 
@@ -6267,7 +6364,8 @@
         parsed.mustHaveRentalIncome = true;
       }
 
-      let residual = (" " + qNoTone.replace(/[,.;!?/]+/g, " ") + " ")
+      let residual = (" " + qNoTone.replace(YIELD_QUERY_RX, " ").replace(roomQuery ? roomQuery[0] : "\u0000", " ").replace(RANK_QUERY_RX, " ")
+        .replace(REJECTED_CATEGORY_RX, " ").replace(/\b(?:tien|gia)\s+thue\b/g, " ").replace(/[,.;!?/]+/g, " ") + " ")
         .replace(/\bnsg[\s\-]?\d{3,4}\b/g, " ")
         .replace(/(?:tu\s+|khoang\s+|tam\s+|quanh\s+)?\d+(?:[.,]\d+)?\s*(?:ty)?\s*(?:den|-|toi|~)\s*\d+(?:[.,]\d+)?\s*ty\b/g, " ")
         .replace(/(?:duoi(?:\s+muc)?|nho\s+hon|<=?|toi\s+da|khong\s+qua|tren|hon|lon\s+hon|vuot|>=?|tu|it\s+nhat|toi\s+thieu|tam|khoang|quanh|gia)\s*\d+(?:[.,]\d+)?\s*ty\b/g, " ")
@@ -6283,7 +6381,7 @@
         "toa nha van phong", "toa van phong", "toa nha", "van phong", "building", "cao oc", "office",
         "toa chdv", "chdv", "can ho dich vu", "khach san", "hotel",
         "biet thu", "dinh thu", "villa", "compound",
-        "quy dat xay cao tang", "quy dat", "dat lon", "lo dat trong", "dat trong", "lo dat", "nha cap 4", "cap 4", "nha cu", "du an",
+        "quy dat xay cao tang", "quy dat", "dat nen", "dat lon", "lo dat trong", "dat trong", "lo dat", "nha cap 4", "cap 4", "nha cu", "du an",
         "nha mat tien kinh doanh", "nha mat tien", "nha pho mat tien", "nha pho", "mat tien", "shophouse", "showroom"
       ];
       catPhrases.forEach(cp => { residual = residual.replace(new RegExp("(^|\\s)" + cp + "(?=\\s|$)", "gi"), " "); });
@@ -6318,11 +6416,12 @@
       const cleanedResidual = residual.replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
       parsed.streetPhraseNoTone = cleanedResidual;
       parsed.freeTokens = cleanedResidual.split(" ").map(t => t.trim()).filter(t => t.length >= 2 && !VI_STOP_WORDS.has(t));
-      parsed.sortBy = /\b(?:giam gia sau|giam sau|hang ngop|cat lo)\b/.test(qNoTone) ? "discount_desc" :
-        /\b(?:ty suat|dong tien cao)\b/.test(qNoTone) ? "yield_desc" :
-        /\b(?:gia (?:thap|re) nhat|gia tang dan)\b/.test(qNoTone) ? "price_asc" :
-        /\b(?:gia cao nhat|gia giam dan)\b/.test(qNoTone) ? "price_desc" :
-        /\b(?:dien tich lon nhat|dien tich giam dan)\b/.test(qNoTone) ? "area_desc" : null;
+      parsed.sortBy = /\b(?:giam gia sau|giam sau|giam (?:gia )?nhieu nhat|hang ngop|cat lo)\b/.test(qNoTone) ? "discount_desc" :
+        /\b(?:ty suat|dong tien cao|(?:loi nhuan|sinh loi|dong tien|hieu suat|tien thue|gia thue|lai)\s+(?:cho thue\s+)?(?:(?:cao|tot|nhieu)\s+)?nhat)\b/.test(qNoTone) ? "yield_desc" :
+        /\b(?:(?:re|mem) nhat|gia thap nhat|gia tang dan)\b/.test(qNoTone) ? "price_asc" :
+        /\b(?:(?:dat|mac) nhat|gia cao nhat|gia giam dan)\b/.test(qNoTone) ? "price_desc" :
+        /\b(?:(?:lon|rong|to) nhat|dien tich giam dan)\b/.test(qNoTone) ? "area_desc" :
+        /\bmoi (?:nhat|len|dang|cap nhat)\b/.test(qNoTone) ? "newest" : null;
 
       return parsed;
     }
@@ -6759,6 +6858,10 @@
 
       const floorMatch = String(structure || "").match(/(\d+)\s*(?:tầng|lầu)/i);
       const floorsCount = floorMatch ? Number(floorMatch[1]) : 0;
+      const roomsCount = Math.max(0, ...Array.from(
+        (String(structure || "") + " " + String(sec2 || "")).matchAll(/(\d{1,3})\s*(?:phòng(?!\s*(?:khách(?!\s*sạn)|bếp|thờ|họp|ngủ|vệ\s*sinh|tắm|gia\s*đình))|chdv|căn\s*hộ)/giu),
+        function (m) { return Number(m[1]); }
+      ));
       function hasBuiltFeature(text, feature) {
         const pattern = new RegExp("\\b" + feature + "\\b", "g");
         for (const match of text.matchAll(pattern)) {
@@ -6812,6 +6915,8 @@
         isYieldHighlight: isYieldHighlight,
         cashflowMasked: cashflowMasked,
         monthlyMil: monthlyMil,
+        yieldPct: !masked && !isSold && monthlyMil > 0 && price > 0 ? +(monthlyMil * 1.2 / price).toFixed(2) : 0,
+        roomsCount: roomsCount,
         legal: legal,
         price: price,
         oldPrice: oldPrice,
@@ -7464,8 +7569,10 @@
       if (parsedQuery.minWidthM !== null) tags.push("Ngang " + (parsedQuery.minWidthStrict ? "> " : ">= ") + parsedQuery.minWidthM + "m");
       if (parsedQuery.minAreaM2 !== null) tags.push("DTCN " + (parsedQuery.minAreaStrict ? "> " : ">= ") + parsedQuery.minAreaM2 + "m²");
       if (parsedQuery.minFloors !== null) tags.push(">= " + parsedQuery.minFloors + " tầng");
+      if (parsedQuery.minRooms > 0) tags.push(">= " + parsedQuery.minRooms + " phòng");
+      if (parsedQuery.minYieldPct > 0) tags.push("Lợi nhuận cho thuê >= " + parsedQuery.minYieldPct + "%/năm");
       if (parsedQuery.mustHaveBasement) tags.push("Có hầm");
-      if (parsedQuery.minCashflowMil !== null) tags.push("HĐT " + (parsedQuery.minCashflowStrict ? "> " : ">= ") + parsedQuery.minCashflowMil + " tr/tháng");
+      if (parsedQuery.minCashflowMil !== null) tags.push("Tiền thuê " + (parsedQuery.minCashflowStrict ? "> " : ">= ") + parsedQuery.minCashflowMil + " tr/tháng");
       else if (parsedQuery.mustHaveRentalIncome) tags.push("Có hợp đồng thuê");
       if (parsedQuery.onlyUpdate) tags.push("Vừa giảm giá");
       if (parsedQuery.freeTokens && parsedQuery.freeTokens.length) {
@@ -7613,6 +7720,9 @@
       if (parsed.minFloors !== null) {
         if (!(Number(p.floorsCount || 0) >= parsed.minFloors)) return false;
       }
+      if (parsed.sortBy === "yield_desc" && !(Number(p.yieldPct || 0) > 0)) return false;
+      if (parsed.minYieldPct > 0 && !(Number(p.yieldPct || 0) >= parsed.minYieldPct)) return false;
+      if (parsed.minRooms > 0 && !(Number(p.roomsCount || 0) >= parsed.minRooms)) return false;
       if (parsed.mustHaveElevator && !p.hasElevator) return false;
       if (parsed.mustHaveBasement) {
         if (!p.hasBasement) return false;
@@ -7705,7 +7815,10 @@
       const effectiveSort = sort !== "DEFAULT" ? sort : (parsed && parsed.sortBy ? (
         parsed.sortBy === "discount_desc" ? "DROP" :
         parsed.sortBy === "price_asc" ? "PRICE_ASC" :
-        parsed.sortBy === "price_desc" ? "PRICE_DESC" : "DEFAULT"
+        parsed.sortBy === "price_desc" ? "PRICE_DESC" :
+        parsed.sortBy === "yield_desc" ? "YIELD" :
+        parsed.sortBy === "area_desc" ? "AREA" :
+        parsed.sortBy === "newest" ? "NEWEST" : "DEFAULT"
       ) : "DEFAULT");
 
       list.sort(function (a, b) {
@@ -7727,6 +7840,8 @@
           if (a.masked !== b.masked) return a.masked ? 1 : -1;
           return b.price - a.price;
         }
+        if (effectiveSort === "YIELD" && b.yieldPct !== a.yieldPct) return b.yieldPct - a.yieldPct;
+        if (effectiveSort === "AREA" && Number(b.area || 0) !== Number(a.area || 0)) return Number(b.area || 0) - Number(a.area || 0);
         if (parsed) {
           const sa = scorePropertyForSearch(a, parsed);
           const sb = scorePropertyForSearch(b, parsed);
@@ -10066,7 +10181,7 @@
         if ((c.districts && c.districts.length > 1) || (c.categoriesAllowed && c.categoriesAllowed.length > 1) ||
             (c.subAreaTokens && c.subAreaTokens.length > 0) || c.minWidthM !== null || c.minAreaM2 !== null ||
             c.minFloors !== null || c.minCashflowMil !== null || c.maxCashflowMil !== null ||
-            c.mustHaveElevator || c.mustHaveBasement || c.mustHaveRentalIncome || c.onlyUpdate || c.streetPhraseNoTone ||
+            c.minRooms > 0 || c.minYieldPct > 0 || c.sortBy || c.mustHaveElevator || c.mustHaveBasement || c.mustHaveRentalIncome || c.onlyUpdate || c.streetPhraseNoTone ||
             (c.freeTokens && c.freeTokens.length > 0)) {
           needsRawQuery = true;
         }
@@ -10087,7 +10202,7 @@
       const qEl = document.getElementById("qInput");
       if (qEl) qEl.value = (needsRawQuery && snap && snap.rawQuery) ? snap.rawQuery : "";
       const sortEl = document.getElementById("sortSelect");
-      if (sortEl) sortEl.value = "DEFAULT";
+      if (sortEl) sortEl.value = ({ price_asc: "PRICE_ASC", price_desc: "PRICE_DESC", discount_desc: "DROP", newest: "NEWEST" })[c && c.sortBy] || "DEFAULT";
 
       if (typeof renderDistrictTabs === "function") renderDistrictTabs();
       if (typeof renderCategoryPills === "function") renderCategoryPills();
@@ -10597,8 +10712,18 @@
     reason: "",
   };
 
+  const SORT_LABELS = {
+    price_asc: "giá thấp trước",
+    price_desc: "giá cao trước",
+    yield_desc: "lợi nhuận cho thuê cao trước",
+    area_desc: "diện tích lớn trước",
+    discount_desc: "giảm giá nhiều trước",
+    newest: "mới lên trước",
+  };
+
   function createEmptyState() {
     return {
+      sortBy: null,
       districts: [],
       subAreas: [],
       streetQuery: "",
@@ -10622,6 +10747,9 @@
         minFloors: null,
         minWidthM: null,
         minAreaM2: null,
+        minRooms: null,
+        minYieldPct: null,
+        priceDrop: false,
       },
       softPrefs: {
         basement: false,
@@ -10679,14 +10807,18 @@
   }
 
   function parseAdvisorTurnDelta(rawText, currentState) {
-    const qRaw = String(rawText || "").trim();
+    const qRaw =
+      typeof global.normalizeRawAmountSlang === "function"
+        ? global.normalizeRawAmountSlang(rawText).trim()
+        : String(rawText || "").trim();
     const baseNlu =
       typeof global.parseNaturalLanguageQuery === "function"
         ? global.parseNaturalLanguageQuery(qRaw)
         : null;
-    const qNoTone = fold(qRaw)
-      .replace(/(\d)\s*[–—~-]\s*(?=\d)/g, "$1 den ")
-      .replace(/\bhdt\b/g, "hop dong thue");
+    const qFold = fold(qRaw).replace(/\bhdt\b/g, "hop dong thue");
+    const rejectedCats = Array.from(qFold.matchAll(new RegExp(REJECTED_CATEGORY_RX.source, "g")), (m) => m[1]);
+    const qNoTone = (typeof global.normalizeSearchAmounts === "function" ? global.normalizeSearchAmounts(qFold) : qFold)
+      .replace(new RegExp(REJECTED_CATEGORY_RX.source, "g"), " ");
     const next = cloneState(currentState);
     const meta = {
       isGreeting: false,
@@ -10719,6 +10851,64 @@
         : /^(?:xin\s+)?(?:chao|alo|hello|hi)\b/.test(qNoTone) && qNoTone.length < 40;
     if (isGreetingOnly) {
       meta.isGreeting = true;
+      return { state: next, meta, baseNlu };
+    }
+
+    // "So sánh căn 1 và căn 2": giữ nguyên đúng các căn khách đang nhìn thấy
+    if (/\bso sanh\b/.test(qNoTone) && next.lastShownIds.length >= 2) {
+      const wordNum = { nhat: 1, hai: 2, ba: 3, tu: 4, nam: 5 };
+      const picked = Array.from(
+        qNoTone.matchAll(/\b(?:can|toa|nha|thu|so|va|voi)\s*(?:so\s*|thu\s*)?([1-9]|nhat|hai|ba|tu|nam)\b(?!\s*(?:can|toa|nha|ty|tang|dau|cuoi|\d))/g),
+        (m) => (wordNum[m[1]] || Number(m[1])) - 1
+      ).filter((i, k, arr) => i >= 0 && i < next.lastShownIds.length && arr.indexOf(i) === k);
+      const idx = picked.length >= 2 ? picked : /\b(?:hai|2)\s+(?:can|toa|nha)\b/.test(qNoTone) ? [0, 1] : next.lastShownIds.slice(0, 5).map((_, i) => i);
+      meta.compareIds = idx.map((i) => next.lastShownIds[i]);
+      return { state: next, meta, baseNlu };
+    }
+
+    const shownProps = next.lastShownIds
+      .map((id) => (typeof global.getProp === "function" ? global.getProp(id) : null))
+      .filter(Boolean);
+    const thisOne = next.focusedId || (next.lastShownIds.length === 1 ? next.lastShownIds[0] : null);
+    const asksThisOne = /\b(?:can|nha|toa|cho)\s+(?:nay|do|vua roi|vua xem)\b/.test(qNoTone) ||
+      (next.focusedId && /\bco\b.*\b(?:khong|ko|chua)\b/.test(qNoTone) && !/\bnao\b|\bkhac\b/.test(qNoTone));
+    const likeOne = thisOne && /\b(?:tuong tu|giong (?:can|nha|vay|the)|cung tam)\b/.test(qNoTone) && typeof global.getProp === "function" ? global.getProp(thisOne) : null;
+    if (likeOne && !(baseNlu && (baseNlu.districts.length || baseNlu.categoriesAllowed.length || baseNlu.propCode))) {
+      next.districts = [canonDistrict(likeOne.district)].filter(Boolean);
+      next.categories = [likeOne.category].filter(Boolean);
+      next.streetQuery = "";
+      next.subAreas = [];
+      if (!likeOne.masked && likeOne.price > 0) {
+        const lo = Math.floor(likeOne.price * 0.7), hi = Math.ceil(likeOne.price * 1.3);
+        next.budget = Object.assign(createEmptyState().budget, { mode: "range_hard", minBil: lo, maxBil: hi, refBil: likeOne.price, label: `${lo}–${hi} tỷ` });
+      }
+      return { state: next, meta, baseNlu };
+    }
+    if (thisOne && asksThisOne && !(baseNlu && (baseNlu.districts.length || baseNlu.propCode)) && !/\b(?:so sanh|tuong tu|giong)\b/.test(qNoTone)) {
+      meta.selectedRefId = thisOne;
+      next.focusedId = thisOne;
+      return { state: next, meta, baseNlu };
+    }
+    const namesPlace = Boolean(baseNlu && (baseNlu.districts.length || baseNlu.categoriesAllowed.length || baseNlu.propCode));
+    // "Căn nào rẻ hơn / lãi nhất" trong các căn vừa gửi
+    const pickM = !namesPlace && shownProps.length >= 2 && !/\b(?:con|co|kiem|tim)\s+(?:can|toa|nha)\s+nao\b/.test(qNoTone)
+      ? qNoTone.match(/\b(?:can|toa|nha)\s+nao\b.*\b(re|mem|thap|dat|mac|lon|rong|to|loi|lai|loi nhuan|sinh loi|dong tien)\b/)
+      : null;
+    if (pickM) {
+      meta.pickKind = /re|mem|thap/.test(pickM[1]) ? "price_asc" : /dat|mac/.test(pickM[1]) ? "price_desc" : /lon|rong|to/.test(pickM[1]) ? "area_desc" : "yield_desc";
+      return { state: next, meta, baseNlu };
+    }
+    // "Rẻ hơn nữa được không": chỉ lấy căn thấp hơn mức đang xem
+    if (!namesPlace && shownProps.length && /\b(?:re|mem|thap)\s+hon\b/.test(qNoTone) && !/\d\s*ty\b/.test(qNoTone)) {
+      const prices = shownProps.filter((p) => !p.masked && p.price > 0).map((p) => p.price);
+      const floor = prices.length ? Math.min(...prices) : 0;
+      const cheaper = cloneState(next);
+      cheaper.budget = Object.assign(createEmptyState().budget, { mode: "max_hard", maxBil: floor, strictMax: true, label: `dưới ${floor} tỷ` });
+      cheaper.sortBy = "price_asc";
+      if (floor > 0 && getPropsPool().some((p) => matchesNonBudgetHard(p, cheaper) && matchesBudgetStrict(p, cheaper.budget))) {
+        return { state: cheaper, meta, baseNlu };
+      }
+      meta.noCheaperThan = floor;
       return { state: next, meta, baseNlu };
     }
 
@@ -10790,6 +10980,8 @@
         next.focusedId = hitCode.id;
         return { state: next, meta, baseNlu };
       }
+      meta.codeNotFound = meta.explicitPropCode;
+      return { state: next, meta, baseNlu };
     }
 
     // "xem thêm" / "xem 10 căn" / "còn căn nào khác"
@@ -10813,6 +11005,10 @@
       if (rel.action === "drop_hdt") {
         next.rentalReq = null;
         next.minCashflowMil = null;
+      } else if (rel.action === "drop_minCashflowMil") {
+        next.minCashflowMil = null;
+      } else if (rel.action === "drop_minRooms" || rel.action === "drop_minYieldPct") {
+        next.hardFeatures[rel.action.slice(5)] = null;
       } else if (rel.action === "drop_basement") {
         next.hardFeatures.basement = false;
       } else if (rel.action === "drop_elevator") {
@@ -10827,6 +11023,10 @@
       next.pendingRelaxation = null;
       meta.isAcceptingRelaxation = true;
     }
+
+    if (/\bbo (?:muc )?(?:tien thue|dong tien)\b/.test(qNoTone)) next.minCashflowMil = null;
+    if (/\bbo (?:yeu cau )?so phong\b/.test(qNoTone)) next.hardFeatures.minRooms = null;
+    if (/\bbo (?:muc )?loi nhuan\b/.test(qNoTone)) next.hardFeatures.minYieldPct = null;
 
     // 1. District delta (add vs replace vs clear)
     if (/\b(?:tat ca quan|moi quan|toan tphcm|toan thanh pho|khong gioi han quan|bo loc quan)\b/.test(qNoTone)) {
@@ -10880,6 +11080,31 @@
           ? Array.from(new Set(next.categories.concat(cats)))
           : cats;
       }
+    }
+
+    const streetM = qRaw.match(/(?:^|\s)đường\s+([\p{L}\d][\p{L}\d\s]{1,40})/iu);
+    if (streetM) {
+      const words = [];
+      for (const w of streetM[1].trim().split(/\s+/)) {
+        if (words.length >= 5 || /^(?:quận|q\d*|dưới|trên|giá|có|phường|khoảng|tầm|nào|không|còn|ở|tại|thì|này|đó|lớn|rộng|ô|xe|nhựa|nội|chính|hai|trước|đẹp|sầm|thoáng|to|bao|và|hoặc|hay|tp|thành|tôi|em|anh)$/iu.test(w)) break;
+        words.push(w);
+      }
+      const name = words.join(" ");
+      const nameFold = fold(name);
+      if (nameFold.length >= 4 && !getPropsPool().some((p) => fold(p.streetDisplay + " " + p.street).includes(nameFold))) {
+        meta.streetNotFound = name.replace(/(^|\s)(\p{L})/gu, (m) => m.toUpperCase());
+      }
+    }
+
+    if (rejectedCats.length) {
+      const wanted = (baseNlu && baseNlu.categoriesAllowed) || [];
+      const rejectedLabels = rejectedCats.map((c) =>
+        /khach san|chdv|can ho/.test(c) ? "Tòa CHDV / Khách Sạn"
+          : /building|toa nha|van phong/.test(c) ? "Tòa Nhà Văn Phòng (Building)"
+          : /biet thu|villa/.test(c) ? "Biệt thự / Dinh thự"
+          : /cap 4/.test(c) ? "Đất / Nhà Cấp 4" : "Nhà Mặt Tiền Kinh Doanh"
+      );
+      next.categories = next.categories.filter((c) => !rejectedLabels.includes(c) || wanted.includes(c));
     }
 
     // Street phrase (only if explicit word-boundary street match and not advisory phrasing)
@@ -11046,7 +11271,7 @@
 
     if (baseNlu && baseNlu.minCashflowMil !== null && !dropHdtRx.test(qNoTone)) {
       next.minCashflowMil = baseNlu.minCashflowMil;
-      next.rentalReq = "must_hdt";
+      if (next.rentalReq === "need_vacant") next.rentalReq = null;
     }
 
     // 6. Basement & Elevator (soft preference vs hard requirement vs removal)
@@ -11092,7 +11317,10 @@
       if (baseNlu.minWidthM !== null) next.hardFeatures.minWidthM = baseNlu.minWidthM;
       if (baseNlu.minAreaM2 !== null) next.hardFeatures.minAreaM2 = baseNlu.minAreaM2;
       if (baseNlu.minFloors !== null) next.hardFeatures.minFloors = baseNlu.minFloors;
-      if (baseNlu.onlyUpdate) next.softPrefs.priceDrop = true;
+      if (baseNlu.minRooms > 0) next.hardFeatures.minRooms = baseNlu.minRooms;
+      if (baseNlu.minYieldPct > 0) next.hardFeatures.minYieldPct = baseNlu.minYieldPct;
+      if (baseNlu.onlyUpdate) next.hardFeatures.priceDrop = true;
+      if (baseNlu.sortBy) next.sortBy = baseNlu.sortBy;
     }
 
     return { state: next, meta, baseNlu };
@@ -11163,8 +11391,13 @@
     }
     if (st.rentalReq === "must_hdt") {
       if (!p.hasLeaseContract) return false;
-      if (st.minCashflowMil !== null && !(Number(p.monthlyMil || 0) >= st.minCashflowMil)) return false;
     }
+    if (st.minCashflowMil > 0 && !(Number(p.monthlyMil || 0) >= st.minCashflowMil)) return false;
+    if (st.hardFeatures.minRooms > 0 && !(Number(p.roomsCount || 0) >= st.hardFeatures.minRooms)) return false;
+    if (st.hardFeatures.minYieldPct > 0 && !(Number(p.yieldPct || 0) >= st.hardFeatures.minYieldPct)) return false;
+    if (st.hardFeatures.priceDrop && (p.masked || !(Number(p.dropPct || 0) > 0))) return false;
+    if (st.sortBy === "yield_desc" && !(Number(p.yieldPct || 0) > 0)) return false;
+    if (st.sortBy === "discount_desc" && (p.masked || !(Number(p.dropPct || 0) > 0))) return false;
     if (st.hardFeatures.basement && !p.hasBasement) return false;
     if (st.hardFeatures.elevator && !p.hasElevator) return false;
     if (st.hardFeatures.minWidthM !== null && !(Number(p.widthM || 0) >= st.hardFeatures.minWidthM)) return false;
@@ -11254,6 +11487,20 @@
     return chosen.slice(0, targetCount);
   }
 
+  function rankComparator(kind) {
+    const priced = (p) => !p.masked && p.price > 0;
+    return (a, b) => {
+      if (kind === "price_asc" || kind === "price_desc") {
+        if (priced(a) !== priced(b)) return priced(a) ? -1 : 1;
+        return kind === "price_asc" ? a.price - b.price : b.price - a.price;
+      }
+      if (kind === "yield_desc") return Number(b.yieldPct || 0) - Number(a.yieldPct || 0);
+      if (kind === "area_desc") return Number(b.area || 0) - Number(a.area || 0);
+      if (kind === "discount_desc") return Number(b.dropPct || 0) - Number(a.dropPct || 0);
+      return a.order - b.order;
+    };
+  }
+
   function evaluateAdvisorPool(st, meta) {
     const pool = getPropsPool();
     const seenSet = new Set(advisorState.allShownIds || []);
@@ -11299,8 +11546,14 @@
     const preferUnseen = Boolean(meta.isExpandMore);
     verified.sort((a, b) => scoreSoftAndRelevance(b, st, seenSet, preferUnseen) - scoreSoftAndRelevance(a, st, seenSet, preferUnseen));
     unconfirmed.sort((a, b) => scoreSoftAndRelevance(b, st, seenSet, preferUnseen) - scoreSoftAndRelevance(a, st, seenSet, preferUnseen));
+    if (st.sortBy) verified.sort(rankComparator(st.sortBy));
 
     const isBroadInitial =
+      !st.sortBy &&
+      !st.minCashflowMil &&
+      !st.hardFeatures.minRooms &&
+      !st.hardFeatures.minYieldPct &&
+      !st.hardFeatures.priceDrop &&
       !st.budget.mode &&
       !st.rentalReq &&
       !st.purpose &&
@@ -11316,6 +11569,27 @@
       displayList = single ? [single] : [];
       stage = "single_detail";
       aboveRef = [];
+    } else if (meta.compareIds) {
+      displayList = meta.compareIds.map((id) => pool.find((p) => p.id === id)).filter(Boolean);
+      stage = "compare";
+      aboveRef = [];
+      unconfirmed = [];
+    } else if (meta.pickKind) {
+      const shown = (st.lastShownIds || []).map((id) => pool.find((p) => p.id === id)).filter(Boolean);
+      displayList = shown.sort(rankComparator(meta.pickKind)).slice(0, 1);
+      stage = "pick";
+      aboveRef = [];
+      unconfirmed = [];
+    } else if (meta.isFollowUp || meta.noCheaperThan || meta.codeNotFound || meta.streetOnly) {
+      displayList = [];
+      stage = "followup";
+      aboveRef = [];
+      unconfirmed = [];
+    } else if (meta.isExpandMore && verified.length && verified.every((p) => seenSet.has(p.id))) {
+      displayList = [];
+      stage = "no_more";
+      aboveRef = [];
+      unconfirmed = [];
     } else if (verified.length === 0) {
       displayList = [];
       stage = "zero_exact";
@@ -11378,6 +11652,18 @@
         });
       }
     }
+    [
+      ["minCashflowMil", st.rentalReq === "must_hdt" ? 0 : st.minCashflowMil, "Bỏ mức tiền thuê tối thiểu", "mức tiền thuê yêu cầu", "Bỏ mức tiền thuê"],
+      ["minRooms", st.hardFeatures.minRooms, "Bỏ số phòng tối thiểu", "số phòng yêu cầu", "Bỏ số phòng"],
+      ["minYieldPct", st.hardFeatures.minYieldPct, "Bỏ mức lợi nhuận tối thiểu", "mức lợi nhuận yêu cầu", "Bỏ mức lợi nhuận"],
+    ].forEach(([key, value, label, limitingText, chipText]) => {
+      if (!(value > 0)) return;
+      const s2 = cloneState(st);
+      if (key === "minCashflowMil") s2.minCashflowMil = null;
+      else s2.hardFeatures[key] = null;
+      const cnt = pool.filter((p) => matchesNonBudgetHard(p, s2) && matchesBudgetStrict(p, s2.budget)).length;
+      if (cnt > 0) tests.push({ action: "drop_" + key, label, limitingText, count: cnt, chipText });
+    });
     if (st.hardFeatures.basement) {
       const s2 = cloneState(st);
       s2.hardFeatures.basement = false;
@@ -11500,6 +11786,10 @@
     if (p.hasElevator) {
       parts.push("Có thang máy");
     }
+    if (st.hardFeatures.minRooms > 0 && p.roomsCount > 0) parts.push(`${p.roomsCount} phòng`);
+    if ((st.sortBy === "yield_desc" || st.hardFeatures.minYieldPct > 0) && p.yieldPct > 0) {
+      parts.push(`Tiền thuê khoảng ${String(p.yieldPct.toFixed(1)).replace(".", ",")}%/năm trên giá chào`);
+    }
     if (Number(p.dropPct || 0) > 0 && p.dropText) {
       parts.push(p.dropText);
     }
@@ -11514,6 +11804,26 @@
         chips: ["Xem thêm căn khác", "Đổi sang Quận khác"],
         includeZaloCta: true,
       };
+    }
+
+    if (evalRes.stage === "compare" || evalRes.stage === "pick") {
+      return {
+        goal: "compare_cta",
+        question: "Anh/Chị muốn mở chi tiết căn nào, hay để Vũ gọi lại trao đổi thêm?",
+        chips: ["Xem thêm căn khác"],
+        includeZaloCta: true,
+      };
+    }
+    if (evalRes.stage === "no_more") {
+      return {
+        goal: "no_more",
+        question: "Anh/Chị muốn đổi khu vực, đổi tầm giá, hay để Vũ gọi lại khi có thêm căn phù hợp?",
+        chips: ["Bỏ tầm tiền, xem mọi giá", "Mọi quận đều được"],
+        includeZaloCta: true,
+      };
+    }
+    if (evalRes.stage === "followup") {
+      return { goal: "none", question: "", chips: [], includeZaloCta: false };
     }
 
     if (evalRes.stage === "zero_exact") {
@@ -11605,7 +11915,7 @@
         goal: "structure",
         topic: "structure",
         question: "Về kết cấu, Anh/Chị có ưu tiên hoặc bắt buộc phải có tầng hầm / thang máy không ạ?",
-        chips: ["Có hầm càng tốt", "Bắt buộc có hầm", "Không cần HĐT nữa"],
+        chips: ["Có hầm càng tốt", "Bắt buộc có hầm"].concat(st.rentalReq === "must_hdt" ? ["Không cần HĐT nữa"] : []),
         includeZaloCta: false,
       };
     }
@@ -11627,13 +11937,38 @@
     };
   }
 
+  // Bot không có dữ liệu về các việc này, nên câu nào khẳng định thay Vũ thì bỏ cả câu.
+  const UNSUPPORTED_CLAIM_RX = [
+    /ngân hàng(?=[^.!?\n]*(?:đối tác|liên kết|hỗ trợ|kết nối|thẩm định|ưu đãi))|(?:đối tác|liên kết|hỗ trợ|kết nối)[^.!?\n]*ngân hàng/iu,
+    /giải ngân|(?:hỗ trợ|lo|làm)[^.!?\n]{0,20}(?:vay vốn|hồ sơ vay|thủ tục vay)/iu,
+    /(?:đội ngũ|mạng lưới|tệp khách|lượng khách|khách hàng đầu tư)/iu,
+    /pháp lý[^.!?\n]{0,40}(?:rõ ràng|chuẩn|sạch|đầy đủ|minh bạch|hoàn chỉnh|an toàn|sẵn sàng|đảm bảo)/iu,
+    /sổ (?:hồng|đỏ)[^.!?\n]{0,40}(?:rõ ràng|chuẩn|sạch|đầy đủ|sẵn sàng|chính chủ)/iu,
+    /(?:cam kết|bảo đảm|đảm bảo|chắc chắn)[^.!?\n]{0,40}(?:lợi nhuận|sinh lời|tăng giá|pháp lý|giá tốt)/iu,
+    /(?:phí|hoa hồng)[^.!?\n]{0,40}(?:miễn phí|không thu|không mất|\d+(?:[.,]\d+)?\s*%)|miễn phí[^.!?\n]{0,20}(?:môi giới|tư vấn)/iu,
+  ];
+
+  function dropUnsupportedClaims(text) {
+    return String(text || "")
+      .split("\n")
+      .map((line) =>
+        line
+          .split(/(?<=[.!?…])\s+(?=[\p{Lu}*"“(-])/u)
+          .filter((s) => !UNSUPPORTED_CLAIM_RX.some((rx) => rx.test(s.replace(/\*/g, ""))))
+          .join(" ")
+      )
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+  }
+
   function sanitizeReplyProse(text) {
     let clean =
       typeof global.sanitizeProseNsgCodes === "function"
         ? global.sanitizeProseNsgCodes(text)
         : String(text || "").replace(/\bNSG[-_\s]?\d{3,5}\b/gi, "").trim();
     clean = clean.replace(FORBIDDEN_HYPE_RX, "thông số công khai");
-    return clean;
+    return dropUnsupportedClaims(clean);
   }
 
   function buildLocalConsultativeReply(st, evalRes, followUp, meta) {
@@ -11649,6 +11984,36 @@
     if (meta.isLegalOrDetailQuestion && meta.selectedRefId && sel.length === 1) {
       const p = sel[0];
       return `Với căn **${p.streetDisplay}** (${canonDistrict(p.district)}, ${p.masked ? "Liên Hệ" : fmtBilLocal(p.price)}): thông tin công khai ghi nhận ${p.sec1 || p.dimsShort}. Để đối chiếu sổ hồng, hoàn công, PCCC hoặc nhận số nhà chính xác, Anh/Chị liên hệ trực tiếp **Vũ (${HOTLINE_DISPLAY})** qua Zalo nhé.`;
+    }
+    if (meta.codeNotFound) {
+      return `Em không thấy căn mã **${meta.codeNotFound}** trong danh sách đang chào bán trên web. Anh/Chị kiểm tra lại mã, hoặc nhắn Vũ hỏi trực tiếp căn này giúp em nhé.`;
+    }
+    if (meta.streetOnly) {
+      return `Em chưa thấy căn nào trên đường **${meta.streetNotFound}** đang chào bán trên web. Anh/Chị cho em biết quận hoặc tầm giá để em gửi căn gần đó nhé.`;
+    }
+    if (meta.noCheaperThan) {
+      return `Theo các điều kiện đang lọc, **${fmtBilLocal(meta.noCheaperThan)}** đã là mức thấp nhất trên web. Anh/Chị muốn đổi khu vực hoặc loại nhà để tìm căn giá thấp hơn không ạ?`;
+    }
+    if (evalRes.stage === "compare") {
+      return "Em đặt các căn cạnh nhau để Anh/Chị so sánh:\n\n" + sel.map((p) =>
+        `- **${p.streetDisplay}**, ${canonDistrict(p.district)}: ${p.masked ? "giá Liên Hệ" : fmtBilLocal(p.price)} · ${p.dimsShort}${p.area > 0 ? ` · công nhận ${global.fmtNum ? global.fmtNum(p.area) : p.area}m²` : ""}${p.structShort ? ` · ${p.structShort}` : ""}${p.hasCashflow && p.yieldShort !== "Liên Hệ" ? ` · ${p.yieldShort}` : ""}`
+      ).join("\n");
+    }
+    if (evalRes.stage === "pick") {
+      const p = sel[0];
+      if (!p) return "Các căn vừa gửi chưa đủ thông tin công khai để so sánh theo tiêu chí này.";
+      const label = { price_asc: "giá thấp nhất", price_desc: "giá cao nhất", area_desc: "diện tích công nhận lớn nhất", yield_desc: "tiền thuê so với giá chào cao nhất" }[meta.pickKind];
+      if (meta.pickKind === "yield_desc" && !(p.yieldPct > 0)) return "Các căn vừa gửi chưa ghi tiền thuê công khai nên em chưa so sánh được lợi nhuận.";
+      const value = meta.pickKind === "area_desc" ? `${global.fmtNum ? global.fmtNum(p.area) : p.area}m²`
+        : meta.pickKind === "yield_desc" ? `khoảng ${String(p.yieldPct.toFixed(1)).replace(".", ",")}%/năm, giá ${fmtBilLocal(p.price)}`
+        : p.masked ? "Liên Hệ" : fmtBilLocal(p.price);
+      return `Trong các căn em vừa gửi, căn có ${label} là **${p.streetDisplay}**, ${canonDistrict(p.district)} (${value}).`;
+    }
+    if (evalRes.stage === "no_more") {
+      return `Em đã gửi hết **${evalRes.totalExact} căn** khớp điều kiện hiện tại tại ${locLabel}.`;
+    }
+    if (evalRes.stage === "followup") {
+      return "Phần này em chưa có đủ thông tin trên web để trả lời chắc chắn. Anh/Chị nhắn Vũ hỏi trực tiếp, hoặc cho em biết quận và tầm giá để em lọc nhà ạ.";
     }
     if (evalRes.stage === "single_detail" && sel.length === 1) {
       const p = sel[0];
@@ -11683,7 +12048,8 @@
       evalRes.unconfirmed.length > 0 && st.budget.mode
         ? ` Ngoài ra có ${evalRes.unconfirmed.length} căn giá Liên Hệ / chưa xác nhận ở nhóm riêng bên dưới.`
         : "";
-    return `Theo bộ điều kiện hiện tại, kho công khai có **${evalRes.totalExact} căn** trong mức tài chính phù hợp; em chọn lọc **${sel.length} căn sát nhất** bên dưới kèm lý do cụ thể.${aboveRefNote}${unconfirmedNote}`;
+    const orderNote = st.sortBy && SORT_LABELS[st.sortBy] ? `, xếp ${SORT_LABELS[st.sortBy]}` : "";
+    return `Trên web hiện có **${evalRes.totalExact} căn** khớp điều kiện; em gửi trước **${sel.length} căn** bên dưới${orderNote}.${aboveRefNote}${unconfirmedNote}`;
   }
 
   function buildSummaryParts(st) {
@@ -11695,7 +12061,7 @@
     if (st.rentalReq === "must_hdt") {
       parts.push({
         key: "rental",
-        label: st.minCashflowMil ? `cần HĐT ≥ ${st.minCashflowMil} tr` : "cần HĐT",
+        label: "cần HĐT",
       });
     } else if (st.rentalReq === "need_vacant") {
       parts.push({ key: "rental", label: "cần nhà trống" });
@@ -11706,6 +12072,16 @@
     else if (st.softPrefs.elevator) parts.push({ key: "elevator", label: "ưu tiên thang máy" });
     if (st.hardFeatures.minWidthM) parts.push({ key: "width", label: `ngang ≥ ${st.hardFeatures.minWidthM}m` });
     if (st.hardFeatures.minAreaM2) parts.push({ key: "area", label: `DT ≥ ${st.hardFeatures.minAreaM2}m²` });
+    if (st.minCashflowMil > 0) {
+      const rentText = st.minCashflowMil >= 1000 ? `${String(+(st.minCashflowMil / 1000).toFixed(2)).replace(".", ",")} tỷ` : `${st.minCashflowMil} triệu`;
+      parts.push({ key: "cashflow", label: `tiền thuê từ ${rentText}/tháng` });
+    }
+    if (st.hardFeatures.minFloors > 0) parts.push({ key: "floors", label: `từ ${st.hardFeatures.minFloors} tầng` });
+    if (st.hardFeatures.minRooms > 0) parts.push({ key: "rooms", label: `từ ${st.hardFeatures.minRooms} phòng` });
+    if (st.hardFeatures.minYieldPct > 0) parts.push({ key: "yield", label: `lợi nhuận từ ${String(st.hardFeatures.minYieldPct).replace(".", ",")}%` });
+    if (st.hardFeatures.priceDrop) parts.push({ key: "drop", label: "đang giảm giá" });
+    if (st.sortBy && SORT_LABELS[st.sortBy]) parts.push({ key: "sort", label: SORT_LABELS[st.sortBy] });
+    parts.forEach((x) => { x.label = x.label.replace(/(\d)\.(\d)/g, "$1,$2"); });
     return parts;
   }
 
@@ -11866,7 +12242,7 @@
       }
 
       // Expand button ("Xem thêm" up to 10) & "Xem tất cả trên kho" directory button
-      if (evalRes.stage !== "single_detail" && evalRes.totalExact > evalRes.selected.length) {
+      if (!["single_detail", "compare", "pick", "followup", "no_more", "local"].includes(evalRes.stage) && evalRes.totalExact > evalRes.selected.length) {
         if (evalRes.selected.length < 10 && !meta.isExpandMore) {
           const expBtn = document.createElement("button");
           expBtn.type = "button";
@@ -11913,7 +12289,9 @@
           `<span class="ai-vu-cta-actions">` +
           `<a href="${ZALO_URL}" target="_blank" rel="noopener noreferrer" onclick="typeof handleDirectZalo==='function' && handleDirectZalo()">Nhắn Zalo Vũ</a>` +
           `<a href="tel:${HOTLINE_TEL}" onclick="typeof copyPhoneToast==='function' && copyPhoneToast()">Gọi ${HOTLINE_DISPLAY}</a>` +
+          `<button type="button">Để Vũ gọi lại</button>` +
           `</span>`;
+        ctaEl.querySelector("button").onclick = () => appendLeadForm({ topic: focusP ? "Quan tâm căn đang xem" : "Cần Vũ tìm thêm nguồn" }).elements.phone.focus();
         wrap.appendChild(ctaEl);
       }
 
@@ -11959,8 +12337,43 @@
     return wrap;
   }
 
+  // Viết lại tiêu chí của chat thành câu mà ô tìm kiếm trang chủ đọc được, để nút "Xem tất cả" ra đúng số căn.
+  function buildDirectoryQuery(st) {
+    const vi = (n) => String(n).replace(".", ",");
+    const catWords = {
+      "Tòa Nhà Văn Phòng (Building)": "building",
+      "Tòa CHDV / Khách Sạn": "khách sạn",
+      "Biệt thự / Dinh thự": "biệt thự",
+      "Đất / Nhà Cấp 4": "quỹ đất",
+      "Nhà Mặt Tiền Kinh Doanh": "nhà mặt tiền",
+    };
+    const b = st.budget;
+    const h = st.hardFeatures;
+    const budget = !b.mode ? ""
+      : b.minBil !== null && b.maxBil !== null ? `từ ${vi(b.minBil)} đến ${vi(b.maxBil)} tỷ`
+      : b.maxBil !== null ? `${b.strictMax ? "dưới" : "tối đa"} ${vi(b.maxBil)} tỷ`
+      : `${b.strictMin ? "trên" : "từ"} ${vi(b.minBil)} tỷ`;
+    return [
+      st.streetQuery,
+      st.categories.map((c) => catWords[c] || c).join(" "),
+      st.subAreas.length ? st.subAreas.join(" ") : st.districts.join(", "),
+      budget,
+      st.rentalReq === "must_hdt" ? "có HĐT" : "",
+      st.minCashflowMil > 0 ? `tiền thuê từ ${st.minCashflowMil} triệu/tháng` : "",
+      h.basement ? "có hầm" : "",
+      h.elevator ? "có thang máy" : "",
+      h.minWidthM > 0 ? `ngang từ ${vi(h.minWidthM)}m` : "",
+      h.minAreaM2 > 0 ? `diện tích từ ${vi(h.minAreaM2)}m2` : "",
+      h.minFloors > 0 ? `từ ${h.minFloors} tầng` : "",
+      h.minRooms > 0 ? `từ ${h.minRooms} phòng` : "",
+      h.minYieldPct > 0 ? `lợi nhuận từ ${vi(h.minYieldPct)}%` : "",
+      h.priceDrop ? "giảm giá" : "",
+      { yield_desc: "lợi nhuận cao nhất", area_desc: "diện tích lớn nhất" }[st.sortBy],
+    ].filter(Boolean).join(" ");
+  }
+
   function buildCompatDirectoryFilter(st) {
-    const rawParts = buildSummaryParts(st).map((x) => x.label).join(" ");
+    const rawParts = buildDirectoryQuery(st);
     return {
       rawQuery: rawParts,
       constraints: {
@@ -11975,10 +12388,13 @@
         minAreaM2: st.hardFeatures.minAreaM2,
         minFloors: st.hardFeatures.minFloors,
         minCashflowMil: st.minCashflowMil,
+        minRooms: st.hardFeatures.minRooms,
+        minYieldPct: st.hardFeatures.minYieldPct,
+        sortBy: st.sortBy,
         mustHaveBasement: st.hardFeatures.basement,
         mustHaveElevator: st.hardFeatures.elevator,
         mustHaveRentalIncome: st.rentalReq === "must_hdt",
-        onlyUpdate: st.softPrefs.priceDrop,
+        onlyUpdate: st.hardFeatures.priceDrop,
       },
     };
   }
@@ -12014,6 +12430,202 @@
     }));
   }
 
+  const PROPERTY_WORD_RX = /\b(?:nha|can|toa|building|khach san|chdv|biet thu|villa|dat|mat bang|bat dong san|bds|kho|san pham|tai san|xem|tim|mua|goi y|tu van|gioi thieu)\b/;
+
+  const KNOWLEDGE_RX = /\b(?:thue (?:mua ban|tncn|thu nhap ca nhan|truoc ba|nha dat|chuyen nhuong)|truoc ba|cong chung|sang ten|thu tuc|phong thuy|quy hoach|thi truong|co nen|nen mua|kinh nghiem|tai sao|vi sao|la gi|tinh sao|tinh nhu the nao|ngap|an ninh)\b/;
+
+  // Nhận ra các câu không phải tìm nhà. "bán" (có dấu) và "bạn" bỏ dấu giống nhau, nên câu có dấu thì xét theo dấu.
+  function detectChatIntent(rawText) {
+    const raw = String(rawText || "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
+    const q = fold(raw);
+    const hasTone = /[^\x00-\x7f]/.test(raw);
+    const out = { main: null, notes: [] };
+
+    const wantsBuy = /\b(?:mua|tim mua|dau tu mua)\b/.test(q);
+    const sellTone = /(?:muốn|cần|định|tính|nhờ|gửi)\s+(?:em\s+|anh\s+|vũ\s+|bên em\s+)?(?:ký\s*gửi|bán)(?=[^\p{L}]|$)|(?:bán|rao)\s+(?:giúp|giùm|dùm|hộ)|nhờ\s+[^.!?]{0,20}\s*bán(?=[^\p{L}]|$)/u.test(raw);
+    const sellPlain = !hasTone && /\b(?:muon|can|dinh|nho)\s+(?:ky\s*gui|ban)\s+(?:(?:lai|gap|nhanh)\s+)?(?:nha|can|toa|dat|building|khach san|biet thu|mat bang)\b|\bban (?:giup|gium|dum|ho) (?:toi|anh|chi|minh|em|can|nha)\b/.test(q);
+    // "nhà chính chủ cần bán quận 3" là khách đang tìm nhà, không phải chủ nhà
+    const listingPhrase = /(?:nhà|chủ|căn|tòa|đất|khách sạn|building|biệt thự|nha|chu|toa|dat)\s+(?:đang\s+)?(?:cần|muốn|can|muon)\s+(?:bán|ban)(?=\s|$)/u.test(raw) &&
+      !/(?:^|\s)(?:tôi|toi|mình|minh|gia đình|gia dinh|ba tôi|mẹ tôi|của anh|của chị)(?=\s|$)/u.test(raw);
+    if (!wantsBuy && !listingPhrase && (/\bky\s*gui\b/.test(q) || sellTone || sellPlain)) {
+      out.main = "sell";
+      return out;
+    }
+    if (
+      !wantsBuy &&
+      (!hasTone || /thuê/.test(raw)) &&
+      !/\b(?:dang cho thue|hop dong thue|hdt|dong tien|khai thac|co khach thue|thu nhap|cho thue duoc|de cho thue|mua cho thue|cho thue san)\b/.test(q) &&
+      (/\b(?:muon|can|tim|kiem|hoi|di|nhu cau)\s+(?:di\s+)?thue\b/.test(q) ||
+        /^thue\b/.test(q) ||
+        /\bcho thue\s+(?:mat bang|van phong|nguyen can|phong|kho|nha)\b/.test(q) ||
+        /\bthue\s+(?:mat bang|van phong|nguyen can|nha nguyen can|phong|kho)\b/.test(q))
+    ) {
+      out.main = "rent";
+      return out;
+    }
+    if (/\b(?:hen (?:xem|gap|lich)|dat lich|di xem|dan (?:di )?xem|xem (?:nha )?(?:thuc te|truc tiep|tan noi)|gap (?:truc tiep )?(?:anh )?vu)\b/.test(q)) {
+      out.main = "visit";
+      return out;
+    }
+    if (/^(?:da\s+|ok\s+|vang\s+)?(?:cam on|cam on nhieu|thanks?|thank you|tks|tam biet|bye|chao em nhe)\b/.test(q) && q.length < 45) {
+      out.main = "thanks";
+      return out;
+    }
+    if (/^(?:ok|oke|okay|okie|da|vang|uh|um|u|duoc roi|hay qua|tot qua|hieu roi)(?:\s+(?:em|ban|nhe|nha|a|anh|chi|roi|cam on))*[.! ]*$/.test(q)) {
+      out.main = "ack";
+      return out;
+    }
+
+    if (/\b(?:phi|hoa hong|tien)\s*(?:moi gioi|dich vu|tu van)\b|\bhoa hong\b/.test(q)) out.notes.push("fee");
+    if (/\bvay\s+(?:von|ngan hang|tien|mua|duoc|them|bao nhieu|\d)|\b(?:ho tro|cho|can|muon|duoc) vay\b(?!\s*(?:em|a|ha|nhe))|\btra gop\b|\blai suat (?:vay|ngan hang)\b|\bngan hang (?:ho tro|cho vay|nao)\b/.test(q)) out.notes.push("loan");
+    if (/\b(?:so dien thoai|sdt|so zalo|zalo (?:cua )?(?:vu|em|ben)|lien he (?:vu|ben em|the nao|sao|voi ai)|goi (?:cho )?vu|goi lai cho)\b/.test(q)) out.notes.push("contact");
+    if (/\b(?:dia chi|van phong)\s*(?:cong ty|ben em|ben ban|cua (?:em|vu|ban|ben))\b|\bvan phong\s*(?:o dau|nam o dau|cho nao)\b/.test(q)) out.notes.push("office");
+    if (/\b(?:vu|em|ban|day)\s+la\s+(?:ai|robot|bot|may|nguoi that|ai vay)\b|\b(?:robot|chatbot|nguoi that|nguoi hay may|tri tue nhan tao)\b/.test(q)) out.notes.push("identity");
+    if (/\b(?:can ho chung cu|chung cu|can ho cao cap|penthouse chung cu|condotel)\b/.test(q)) out.notes.push("not_in_stock");
+    const elsewhere = q.match(/\b(binh duong|long an|dong nai|ha noi|da nang|vung tau|can gio|nha trang|phu quoc|cu chi|hoc mon|nha be|da lat|phan thiet|can tho|tay ninh|bien hoa)\b/);
+    if (elsewhere && !new RegExp("\\b(?:duong|pho|xa lo|quoc lo|hem|mat tien)\\s+" + elsewhere[1]).test(q)) {
+      const onStreet = getPropsPool().some((p) => fold(p.streetDisplay + " " + p.ward).includes(elsewhere[1]));
+      if (!onStreet) out.notes.push("not_in_area");
+    }
+    return out;
+  }
+
+  const INTENT_NOTES = {
+    fee: `Về phí môi giới, Vũ sẽ trao đổi trực tiếp với Anh/Chị theo từng giao dịch, em không báo thay con số được ạ.`,
+    loan: `Về vay ngân hàng, em không có thông tin để tư vấn chính xác. Anh/Chị trao đổi trực tiếp với Vũ hoặc ngân hàng mình đang dùng giúp em nhé.`,
+    contact: `Anh/Chị gọi hoặc nhắn Zalo **Vũ: ${HOTLINE_DISPLAY}**, hoặc để lại số bên dưới, Vũ sẽ gọi lại.`,
+    office: `Văn phòng Nhà Sài Gòn ở **40 Hoàng Việt, Phường Tân Sơn Nhất (Tân Bình), TP.HCM**. Anh/Chị gọi Vũ (${HOTLINE_DISPLAY}) trước khi ghé nhé.`,
+    identity: `Em là trợ lý tự động trên web, giúp Anh/Chị lọc nhà. **Vũ** là người phụ trách nhatoSG, chuyên nhà mặt tiền, building, khách sạn và biệt thự tại TP.HCM.`,
+    not_in_stock: `Trên web của Vũ hiện chỉ có nhà mặt tiền, building, khách sạn, CHDV, biệt thự và đất/nhà cấp 4 tại TP.HCM, chưa có loại Anh/Chị hỏi.`,
+    not_in_area: `Kho trên web hiện chỉ có nhà tại TP.HCM, chưa có khu vực Anh/Chị hỏi.`,
+  };
+
+  function lastUserLines() {
+    return getChatHist().filter((t) => t && t.role === "user" && t.text).slice(-3).map((t) => String(t.text).slice(0, 160));
+  }
+
+  // Khách để lại số ngay trong chat: gửi về Telegram của Vũ kèm nhu cầu đang lọc.
+  function buildLeadForm(opts) {
+    const o = opts || {};
+    const form = document.createElement("form");
+    form.className = "ai-lead-box";
+    form.noValidate = true;
+    form.innerHTML =
+      `<p class="ai-lead-title">${escHtml(o.title || "Để lại số, Vũ gọi lại cho Anh/Chị")}</p>` +
+      `<div class="ai-lead-row">` +
+      `<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo" aria-label="Số điện thoại hoặc Zalo" />` +
+      `<input name="who" type="text" autocomplete="name" maxlength="80" placeholder="Tên (tùy chọn)" aria-label="Tên của Anh/Chị" />` +
+      `<button type="submit">Để Vũ gọi lại</button></div>` +
+      `<p class="ai-lead-note">Em gửi Vũ số này kèm nhu cầu mình vừa nhắn. Vũ chỉ dùng để liên hệ lại với Anh/Chị.</p>` +
+      `<p class="ai-lead-status" role="status" aria-live="polite" hidden></p>`;
+    const status = form.querySelector(".ai-lead-status");
+    const say = (t) => { status.hidden = false; status.textContent = t; };
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      const btn = form.querySelector("button");
+      const phone = form.elements.phone.value.trim();
+      if (typeof global.isValidVietnamPhone !== "function" || !global.isValidVietnamPhone(phone)) {
+        say("Anh/Chị nhập giúp em số di động Việt Nam 10 số nhé.");
+        form.elements.phone.focus();
+        return;
+      }
+      const st = advisorState;
+      const names = (st.focusedId ? [st.focusedId] : st.lastShownIds.slice(0, 3))
+        .map((id) => (typeof global.getProp === "function" ? global.getProp(id) : null))
+        .filter(Boolean)
+        .map((p) => `${p.id} ${p.streetDisplay}, ${canonDistrict(p.district)} (${p.masked ? "Liên Hệ" : fmtBilLocal(p.price)})`);
+      const wants = buildSummaryParts(st).map((x) => x.label).join(" · ");
+      const said = lastUserLines();
+      const criteria = [
+        `[Khung chat] ${o.topic || "Khách cần Vũ gọi lại"}`,
+        said.length ? `Khách nhắn: ${said.join(" | ")}` : "",
+        o.topic === "Muốn ký gửi bán nhà" || o.topic === "Muốn thuê" ? "" : wants ? `Đang lọc: ${wants}` : "",
+        o.topic === "Muốn ký gửi bán nhà" || o.topic === "Muốn thuê" ? "" : names.length ? `Căn đang xem: ${names.join("; ")}` : "",
+      ].filter(Boolean).join("\n").slice(0, 950);
+      btn.disabled = true;
+      say("Đang gửi...");
+      Promise.resolve(
+        typeof global.sendOptionalLeadWebhook === "function"
+          ? global.sendOptionalLeadWebhook({ type: "CHAT", name: form.elements.who.value.trim() || "Khách từ khung chat", phone, criteria })
+          : false
+      ).then((ok) => {
+        if (ok) {
+          form.querySelector(".ai-lead-row").remove();
+          form.querySelector(".ai-lead-note").remove();
+          say("✓ Vũ đã nhận được số của Anh/Chị và sẽ gọi lại.");
+        } else {
+          btn.disabled = false;
+          say(`Chưa gửi được. Anh/Chị gọi hoặc nhắn Zalo Vũ ${HOTLINE_DISPLAY} giúp em nhé.`);
+        }
+      });
+    });
+    return form;
+  }
+
+  function appendLeadForm(opts) {
+    const box = document.getElementById("aiChatMessages");
+    if (!box) return;
+    box.querySelectorAll(".ai-lead-box").forEach((el) => { if (el.querySelector(".ai-lead-row")) el.remove(); });
+    const form = buildLeadForm(opts);
+    box.appendChild(form);
+    requestAnimationFrame(() => { box.scrollTop = box.scrollHeight; });
+    return form;
+  }
+
+  function answerLocally(q, reply, opts) {
+    const o = opts || {};
+    renderTurnUi("user", q, null, null, {});
+    renderTurnUi("bot", reply, { stage: "local", totalExact: 0, selected: [], aboveRef: [], unconfirmed: [], bottlenecks: [] },
+      { goal: "none", question: o.question || "", chips: o.chips || [], includeZaloCta: false }, {});
+    lastTurnMeta = { status: 200, source: "local_intent", model: "local", degraded: false, reason: o.reason || "" };
+    const hist = getChatHist();
+    hist.push({ role: "user", text: q }, { role: "assistant", text: reply, recommendedIds: [] });
+    if (hist.length > 24) hist.splice(0, hist.length - 24);
+    if (o.lead) appendLeadForm(o.lead);
+  }
+
+  // Trả lời ngay trên trang (không gọi AI) cho các câu không phải tìm nhà. Trả về true nếu đã trả lời xong.
+  function handleNonSearchTurn(q, intent, hasCriteria) {
+    if (intent.main === "sell") {
+      answerLocally(q, "Dạ, Anh/Chị để lại số điện thoại bên dưới, Vũ sẽ gọi lại để trao đổi về căn nhà mình muốn ký gửi ạ.",
+        { reason: "sell", lead: { topic: "Muốn ký gửi bán nhà", title: "Ký gửi nhà: để lại số, Vũ gọi lại" }, question: "Nếu Anh/Chị đang tìm mua, chọn giúp em bên dưới nhé:", chips: ["Tôi muốn tìm mua nhà"] });
+      return true;
+    }
+    if (intent.main === "rent") {
+      answerLocally(q, "Dạ, trên web của Vũ hiện chỉ có nhà **bán**, chưa có danh sách nhà cho thuê. Anh/Chị để lại số và nhu cầu, Vũ sẽ liên hệ lại ạ.",
+        { reason: "rent", lead: { topic: "Muốn thuê", title: "Cần thuê: để lại số, Vũ liên hệ lại" }, question: "Nếu Anh/Chị muốn mua nhà đang có sẵn khách thuê, chọn giúp em:", chips: ["Tìm mua nhà có hợp đồng thuê"] });
+      return true;
+    }
+    if (intent.main === "visit" && !hasCriteria) {
+      const ref = parseAdvisorTurnDelta(q, advisorState).meta.selectedRefId;
+      if (ref) advisorState.focusedId = ref;
+      const p = advisorState.focusedId && typeof global.getProp === "function" ? global.getProp(advisorState.focusedId) : null;
+      answerLocally(q, `Dạ, Anh/Chị để lại số, Vũ sẽ gọi lại để hẹn giờ xem${p ? ` căn **${p.streetDisplay}**, ${canonDistrict(p.district)}` : " nhà"} ạ.`,
+        { reason: "visit", lead: { topic: "Muốn hẹn xem nhà", title: "Hẹn xem nhà: để lại số, Vũ gọi lại" } });
+      return true;
+    }
+    if (intent.main === "thanks") {
+      answerLocally(q, "Dạ không có gì ạ. Khi cần xem thêm căn nào, Anh/Chị cứ nhắn em nhé.", { reason: "thanks" });
+      return true;
+    }
+    if (intent.main === "ack" && !advisorState.pendingRelaxation) {
+      answerLocally(q, "Dạ. Anh/Chị cần em lọc thêm theo quận, tầm giá hay loại nhà nào cứ nhắn em nhé.", { reason: "ack" });
+      return true;
+    }
+    if (intent.notes.length && !(hasCriteria && !intent.notes.some((k) => k === "office" || k === "not_in_stock" || k === "not_in_area"))) {
+      const wantsLead = intent.notes.some((k) => k === "fee" || k === "loan" || k === "contact");
+      answerLocally(q, intent.notes.map((k) => INTENT_NOTES[k]).join("\n\n"), {
+        reason: intent.notes.join("+"),
+        lead: wantsLead ? { topic: intent.notes.includes("loan") ? "Hỏi vay ngân hàng" : intent.notes.includes("fee") ? "Hỏi phí môi giới" : "Muốn Vũ gọi lại" } : null,
+        question: intent.notes.some((k) => k === "not_in_stock" || k === "not_in_area") ? "Anh/Chị muốn em lọc loại nào trong kho hiện có ạ?" : "",
+        chips: intent.notes.some((k) => k === "not_in_stock" || k === "not_in_area") ? ["Nhà mặt tiền dưới 50 tỷ", "Building dưới 100 tỷ", "Khách sạn, CHDV"] : [],
+      });
+      return true;
+    }
+    return false;
+  }
+
   function dropCriterionAndRerun(key) {
     const next = cloneState(advisorState);
     if (key === "districts") {
@@ -12027,7 +12639,18 @@
       next.purpose = null;
     } else if (key === "rental") {
       next.rentalReq = null;
+    } else if (key === "cashflow") {
       next.minCashflowMil = null;
+    } else if (key === "floors") {
+      next.hardFeatures.minFloors = null;
+    } else if (key === "rooms") {
+      next.hardFeatures.minRooms = null;
+    } else if (key === "yield") {
+      next.hardFeatures.minYieldPct = null;
+    } else if (key === "drop") {
+      next.hardFeatures.priceDrop = false;
+    } else if (key === "sort") {
+      next.sortBy = null;
     } else if (key === "basement") {
       next.hardFeatures.basement = false;
       next.softPrefs.basement = false;
@@ -12086,17 +12709,31 @@
       return;
     }
 
+    if (advisorSending) return;
     if (typeof inputOrEvent !== "string" && inp) inp.value = "";
     const promptsBar = document.getElementById("aiChatQuickPrompts");
     if (promptsBar) promptsBar.style.display = "none";
+
+    const blankState = createEmptyState();
+    const hasCriteria = JSON.stringify(parseAdvisorTurnDelta(q, blankState).state) !== JSON.stringify(blankState);
+    const intent = detectChatIntent(q);
+    if (handleNonSearchTurn(q, intent, hasCriteria)) return;
 
     // Render user bubble
     renderTurnUi("user", q, null, null, {});
 
     // 1. Update session state synchronously via delta parser
     const parsed = parseAdvisorTurnDelta(q, advisorState);
+    const stateUnchanged = JSON.stringify(parsed.state) === JSON.stringify(advisorState);
     advisorState = parsed.state;
     const meta = parsed.meta;
+    const shownBefore = advisorState.lastShownIds.slice();
+    meta.streetOnly = Boolean(meta.streetNotFound && !hasCriteria && !meta.selectedRefId);
+    // Câu hỏi nối tiếp hoặc chuyện khác: không đổi tiêu chí thì không đổ thêm căn mới.
+    meta.isFollowUp =
+      !hasCriteria && stateUnchanged && !meta.isGreeting && !meta.isReset && !meta.isExpandMore && !meta.selectedRefId &&
+      !meta.compareIds && !meta.pickKind && !meta.noCheaperThan && !meta.codeNotFound && !meta.streetOnly && !meta.isAcceptingRelaxation &&
+      (shownBefore.length > 0 || Boolean(advisorState.focusedId) || KNOWLEDGE_RX.test(fold(q)) || !PROPERTY_WORD_RX.test(fold(q)));
 
     // 2. Evaluate pool & choose target list + follow-up question locally first
     const evalRes = meta.isGreeting || meta.isReset
@@ -12110,7 +12747,9 @@
     if (followUp.topic && !advisorState.askedTopics.includes(followUp.topic)) {
       advisorState.askedTopics.push(followUp.topic);
     }
-    if (!meta.isGreeting && !meta.isReset) {
+    const keepsList = ["compare", "pick", "followup", "no_more", "single_detail"].includes(evalRes.stage);
+    if (!meta.isGreeting && !meta.isReset && !keepsList) {
+      advisorState.focusedId = null;
       const shownOrder = evalRes.selected.concat(evalRes.aboveRef || []);
       advisorState.lastShownIds = shownOrder.map((p) => p.id);
       evalRes.selected.forEach((p) => {
@@ -12119,6 +12758,20 @@
     }
     saveSessionState(advisorState);
     renderStateBar();
+
+    // Các câu so sánh số, hết căn, sai mã: trả lời bằng số liệu có sẵn, không cần gọi AI
+    if (meta.isGreeting || meta.isReset || evalRes.stage === "pick" || evalRes.stage === "no_more" || meta.noCheaperThan || meta.codeNotFound || meta.streetOnly) {
+      const directReply = buildLocalConsultativeReply(advisorState, evalRes, followUp, meta);
+      lastTurnMeta = { status: 200, source: "local_direct", model: "local", degraded: false, reason: evalRes.stage };
+      renderTurnUi("bot", directReply, evalRes, followUp, meta);
+      getChatHist().push({ role: "user", text: q }, { role: "assistant", text: directReply, recommendedIds: evalRes.selected.map((p) => p.id) });
+      return;
+    }
+
+    // Câu nối tiếp: AI vẫn đọc được các căn khách đang xem, nhưng không đổ lại thẻ
+    const contextProps = evalRes.stage === "followup"
+      ? Array.from(new Set([advisorState.focusedId].concat(shownBefore))).filter(Boolean).slice(0, 10).map((id) => (typeof global.getProp === "function" ? global.getProp(id) : null)).filter(Boolean)
+      : evalRes.selected;
 
     // 3. Call backend / Worker only for natural wording (with timeout + full stateful local fallback)
     const typingWrap = renderTurnUi("bot", "Em đang đối chiếu nhu cầu với giỏ hàng hiện tại...", null, null, {});
@@ -12148,14 +12801,14 @@
     const payload = {
       question: q,
       history: historySlice,
-      candidate_ids: evalRes.selected.map((p) => p.id),
-      candidates: serializeCandidatesForApi(evalRes.selected, advisorState),
-      total_exact_matches: evalRes.totalExact,
+      candidate_ids: contextProps.map((p) => p.id),
+      candidates: serializeCandidatesForApi(contextProps, advisorState),
+      total_exact_matches: ["single_detail", "compare", "followup"].includes(evalRes.stage) ? contextProps.length : evalRes.totalExact,
       advisor_context: {
         stage: evalRes.stage,
         target_count: evalRes.selected.length,
         state_summary: buildSummaryParts(advisorState).map((x) => x.label).join(" · "),
-        selected_reasons: evalRes.selected.map((p) => ({
+        selected_reasons: contextProps.map((p) => ({
           id: p.id,
           reason: buildFactualCardReason(p, advisorState),
         })),
@@ -12226,8 +12879,7 @@
           degraded: true,
           reason: data.reason || "DEGRADED",
         };
-        const genericWorkerLegacy = !data.reply || /danh sách đang xem/i.test(data.reply);
-        replyText = genericWorkerLegacy ? localFallbackText : sanitizeReplyProse(data.reply);
+        replyText = localFallbackText;
         modelMeta = `degraded:${lastTurnMeta.reason}`;
       } else if (resp.ok && data && data.reply) {
         if (typingWrap) typingWrap.remove();
@@ -12256,6 +12908,13 @@
       if (sendBtn) sendBtn.disabled = false;
     }
 
+    if (meta.streetNotFound && evalRes.stage !== "followup") {
+      replyText = `Em chưa thấy căn nào trên đường **${meta.streetNotFound}** trong kho. Dưới đây là các căn khớp những điều kiện còn lại.\n\n` + replyText;
+    }
+    if (intent.notes.length) {
+      replyText = intent.notes.map((k) => INTENT_NOTES[k]).join("\n\n") + "\n\n" + replyText;
+    }
+    if (!sanitizeReplyProse(replyText)) replyText = localFallbackText;
     renderTurnUi("bot", replyText, renderEval, renderFollowUp, meta);
     const histStore = getChatHist();
     histStore.push(
@@ -12282,7 +12941,9 @@
         `<span class="ai-chat-guide-actions">` +
         `<a href="${ZALO_URL}" target="_blank" rel="noopener noreferrer" onclick="typeof handleDirectZalo==='function' && handleDirectZalo()">Nhắn Zalo</a>` +
         `<a href="tel:${HOTLINE_TEL}" onclick="typeof copyPhoneToast==='function' && copyPhoneToast()">Gọi Vũ · ${HOTLINE_DISPLAY}</a>` +
+        `<button type="button" id="aiLeadOpenBtn">Để Vũ gọi lại</button>` +
         `</span>`;
+      guide.querySelector("#aiLeadOpenBtn").onclick = () => appendLeadForm({ topic: "Khách cần Vũ gọi lại" }).elements.phone.focus();
     }
 
     // 2. Insert dynamic criteria state bar right before #aiChatMessages
