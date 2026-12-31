@@ -376,7 +376,7 @@ const CHAT_SUB_AREAS = [
 ];
 
 function parseQueryConstraints(rawQuery) {
-  const qRaw = String(rawQuery || "").trim().replace(/(\d)\s*[–—~-]\s*(?=\d)/g, "$1 den ")
+  const qRaw = String(rawQuery || "").trim().normalize("NFC").replace(/(\d)\s*(?:tỉ|tỏi)(?![\p{L}])/giu, "$1 tỷ").replace(/(\d)\s*[–—~-]\s*(?=\d)/g, "$1 den ")
     .replace(/(\d[\d.,]*)\s*(?:usd\b|\$)/gi, (_, raw) => {
       const n = raw.replace(/[.,](?=\d{3}(?:[.,]|$))/g, "").replace(",", ".");
       return (Number(n) * 0.0254).toFixed(4) + " trieu";
@@ -1121,7 +1121,8 @@ export default {
       ? Math.min(10, Math.max(1, Math.round(Number(advisorCtx.target_count))))
       : 0;
     const histArr = Array.isArray(body.history) ? body.history.slice(-12) : [];
-    const constraints = resolveEffectiveConstraints(question, histArr);
+    // Trang web đã lọc đúng theo nhu cầu cộng dồn của khách; lọc lại ở đây chỉ làm rơi mất căn đúng.
+    const constraints = advisorCtx ? null : resolveEffectiveConstraints(question, histArr);
     const partition = partitionCandidatesByConstraints(candidates, body.candidates, constraints);
     const activeCandidates = partition.filtered.slice(0, 18);
     const validIds = new Set(activeCandidates.map((c) => c.id));
@@ -1129,7 +1130,8 @@ export default {
     const totalExactMatches = partition.strictIds.size === 0 && partition.nearIds.size > 0
       ? 0
       : Math.max(partition.strictIds.size, hasExactField ? Number(body.total_exact_matches) : partition.strictIds.size);
-    const constrained = hasAnyConstraint(constraints);
+    const constrained = advisorCtx ? true : hasAnyConstraint(constraints);
+    const advisorNoCards = Boolean(advisorCtx) && !advisorTargetCount;
     if (legalQuestion) {
       return jsonResp({ ok: true, reply: LEGAL_REPLY, recommended_ids: [], total_exact_matches: totalExactMatches,
         model: "local-policy", source: "local_policy", mode: cfg.mode });
@@ -1176,7 +1178,7 @@ export default {
     }
     function degradedReply(reason) {
       const ranked = activeCandidates.filter(c => partition.strictIds.has(c.id)).map(c => c.id);
-      const ids = strictPostFilterRecommendedIds(ranked, partition, validIds, {
+      const ids = advisorNoCards ? [] : strictPostFilterRecommendedIds(ranked, partition, validIds, {
         question, constraints, candidates: activeCandidates, targetCount: advisorTargetCount,
       });
       let reply = "Em chưa tìm được căn khớp trong danh sách đang xem. Anh/Chị có thể điều chỉnh khu vực hoặc khoảng giá.";
@@ -1225,11 +1227,17 @@ export default {
       "- KHÓA CỨNG ĐỊA GIỚI QUẬN/HUYỆN: Khi Anh/Chị đã nêu Quận/Huyện cụ thể (như Quận 1, Quận 3, Tân Bình, TP. Thủ Đức...), TUYỆT ĐỐI chỉ lọc và chọn tài sản nằm đúng Quận/Huyện đó. CẤM lấy căn ở Quận khác.\n" +
       "- SỐ LƯỢNG THẺ GỢI Ý: Khi có CHẾ ĐỘ TƯ VẤN ĐA LƯỢT, hãy chọn đúng số lượng ID bằng `target_count` (thường 5 thẻ đa dạng ở lượt rộng ban đầu, tối đa 10 khi khách xin xem thêm, 3–5 thẻ khi đã lọc sâu, <= 1 khi xem chi tiết 1 căn, [] khi chào hỏi hoặc 0 căn khớp). Nếu không có chế độ đa lượt, chọn tối đa 3 thẻ tiêu biểu.\n" +
       "- TƯ VẤN 1 CÂU HỎI CHÍNH MỖI LƯỢT: Ghi nhận ngắn gọn nhu cầu vừa cập nhật, nêu 1 lý do thực tế ngắn cho mỗi căn được chọn, và ở cuối câu trả lời CHỈ hỏi 1 câu hỏi chính gợi mở tiếp theo (tối đa 2 ý liên quan, bám sát next_question_text nếu có).\n" +
+      "- KHI GIAI ĐOẠN LÀ `followup`: khách hỏi tiếp về các căn đang xem hoặc hỏi chuyện khác. Trả lời đúng câu hỏi trong 1-3 câu, KHÔNG liệt kê lại danh sách, không nhắc số căn khớp. Thông tin không có trong danh sách thì nói web chưa có và Vũ sẽ trả lời trực tiếp.\n" +
+      "- KHI GIAI ĐOẠN LÀ `compare`: chỉ so sánh đúng các căn trong DANH SÁCH ỨNG VIÊN theo giá, bề ngang, diện tích, kết cấu, tiền thuê; tối đa 5 câu.\n" +
       "- KHI 0 CĂN KHỚP: Nêu rõ điều kiện đang siết nguồn nhất (limiting_factors), KHÔNG tự ý nới lỏng tiêu chí khi khách chưa đồng ý, và hỏi xin phép hướng nới nhẹ hoặc chuyển qua Vũ kiểm nguồn kín.\n\n" +
       "QUY TẮC TIẾT CHẾ LỜI MỜI ZALO (BẮT BUỘC):\n" +
       "- Trên hộp thoại chat đã có sẵn thanh Zalo/SĐT của Vũ và từng thẻ nhà đều có nút \"Nhắn Zalo\". Do đó CẤM lặp lại câu mời nhắn Zalo hoặc đọc số 0916.23.9898 ở cuối các lượt chào hỏi, lọc căn thông thường, thu hẹp ngân sách hay so sánh thông số — trừ khi khách hỏi pháp lý/sổ hồng/PCCC, hỏi số nhà/hẹn xem thực tế, thương lượng/giá \"Liên Hệ\", hoặc kho web có 0 căn khớp.\n\n" +
       "CÁCH XỬ LÝ PHÁP LÝ / PCCC:\n" +
       "- KHÔNG cam kết hay bảo đảm thay giấy tờ gốc; chỉ nêu đúng thông tin công khai và mời nhắn Zalo **Vũ (0916.23.9898)** kiểm chứng hồ sơ.\n\n" +
+      "ĐIỀU KHÔNG ĐƯỢC TỰ NÓI THAY VŨ:\n" +
+      "- Phí môi giới, hoa hồng, vay ngân hàng, lãi suất, thuế phí sang tên, đặt cọc: chỉ nói Vũ sẽ trao đổi trực tiếp. KHÔNG nói có ngân hàng, đối tác, đội ngũ, văn phòng, luật sư hay công ty liên kết.\n" +
+      "- KHÔNG khẳng định \"pháp lý rõ ràng\", \"sổ sạch\", \"dòng tiền ổn định\", \"tiềm năng tăng giá\", \"giá tốt nhất\", số khách đang quan tâm, tốc độ bán, hay cam kết lợi nhuận. Chỉ dùng thông số có trong DANH SÁCH ỨNG VIÊN.\n" +
+      "- KHÔNG hứa giờ gọi lại, giờ đi xem, giảm giá hay gửi giấy tờ thay Vũ.\n\n" +
       "QUY TẮC TRUNG THỰC & BẢO MẬT BẤT BIẾN:\n" +
       "- Khi có bộ lọc, mọi nhận định về số căn khớp phải lấy đúng SO_LUONG_KHOP_BO_LOC_HIEN_TAI.\n" +
       "- Chỉ gọi căn là mặt tiền đường khi có nhãn MẶT TIỀN ĐƯỜNG hoặc thuộc nhóm nhà mặt tiền gốc. Giá tham chiếu của căn che giá không được gộp vào danh sách khớp ngân sách đã xác nhận.\n" +
@@ -1243,7 +1251,7 @@ export default {
       : `THỐNG KÊ KHỚP TIÊU CHÍ TRÊN KHO: Hiện có ${totalExactMatches} tài sản phù hợp (hiển thị dưới đây tối đa ${activeCandidates.length} ứng viên tiêu biểu).\n\n`;
     const advisorBlock = advisorCtx
       ? `CHẾ ĐỘ TƯ VẤN ĐA LƯỢT:\n` +
-        `- Giai đoạn: ${advisorCtx.stage || "refined"} | Số thẻ mục tiêu (target_count): ${advisorTargetCount || 5}\n` +
+        `- Giai đoạn: ${advisorCtx.stage || "refined"} | Số thẻ mục tiêu (target_count): ${advisorTargetCount}\n` +
         `- Bộ lọc hiện tại: ${advisorCtx.state_summary || "(Chưa đặt bộ lọc hẹp)"}\n` +
         (Array.isArray(advisorCtx.limiting_factors) && advisorCtx.limiting_factors.length
           ? `- Yếu tố đang siết nguồn: ${advisorCtx.limiting_factors.join("; ")}\n`
@@ -1392,7 +1400,7 @@ export default {
         ) {
           continue;
         }
-        const recIds = strictPostFilterRecommendedIds(parsed.recommended_ids, partition, validIds, {
+        const recIds = advisorNoCards ? [] : strictPostFilterRecommendedIds(parsed.recommended_ids, partition, validIds, {
           question,
           constraints,
           candidates: activeCandidates,
