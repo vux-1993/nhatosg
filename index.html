@@ -73,7 +73,7 @@
       return;
     }
     var script = document.createElement("script");
-    script.src = "./properties_data.js?v=b6c675a76be3";
+    script.src = "./properties_data.js?v=21a4cdb24322";
     script.defer = true;
     script.onload = function () {
       window.__NHATOSG_DATA_READY__ = true;
@@ -4962,7 +4962,7 @@
               <p class="hero-brand">Kho nhato<em>SG</em></p>
               <span class="hero-accent-bar bottom" aria-hidden="true"></span>
             </div>
-            <p class="hero-sub">Tuyển chọn nhà mặt tiền, building, khách sạn &amp; biệt thự TP.HCM – Thủ Đức, đối chiếu thông số và dòng tiền thực tế.</p>
+            <p class="hero-sub">Tuyển chọn nhà mặt tiền, building, khách sạn &amp; biệt thự TP.HCM – Thủ Đức, kèm giá chào, thông số và dòng tiền cho thuê.</p>
             <div class="hero-discovery" role="group" aria-label="Khám phá kho tài sản">
               <button type="button" data-discovery="RECENT" aria-pressed="false" onclick="selectQuickDiscovery(this.dataset.discovery)">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
@@ -5094,7 +5094,7 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="kicker" style="margin-bottom:8px;">THÔNG TIN ĐƯỢC CẬP NHẬT VÀ ĐỐI CHIẾU THỰC TẾ</p>
+            <p class="kicker" style="margin-bottom:8px;">TUYỂN CHỌN TỪ KHO NHATOSG</p>
             <h2>Tài sản nổi bật</h2>
           </div>
           <span class="section-note">
@@ -5229,6 +5229,7 @@
                 Nhắn Zalo trực tiếp · 0916.23.9898
               </a>
             </div>
+            <p style="margin:2px 0 0; font-size:12px; opacity:.75;">Vũ chỉ dùng thông tin này để liên hệ lại với Anh/Chị.</p>
             <p id="mandateSuccess" class="mandate-success hidden" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -6455,7 +6456,7 @@
     // =========================================================================
     const DEFAULT_PAGE_TITLE = "Bán Nhà Mặt Tiền, Building, Khách Sạn TP.HCM | nhatoSG — Nhà Sài Gòn";
     const passePartoutEnabled = true;
-    const LEAD_WEBHOOK_URL = "";
+    const LEAD_WEBHOOK_URL = "https://nhatosg-search-ai.nhatosg.workers.dev/api/public/lead";
     const HERO_SHOWCASE_IDS = ["NSG-0753", "NSG-0544", "NSG-0528", "NSG-0718"];
 
     const OFFICIAL_CATEGORIES = [
@@ -8905,13 +8906,19 @@
       return /^(0|\+84)(3|5|7|8|9)\d{8}$/.test(clean);
     }
 
+    // Báo yêu cầu của khách về Telegram của Vũ. Trả về true chỉ khi máy chủ xác nhận đã nhận.
     function sendOptionalLeadWebhook(payload) {
-      if (!LEAD_WEBHOOK_URL) return;
-      fetch(LEAD_WEBHOOK_URL, {
+      if (!LEAD_WEBHOOK_URL) return Promise.resolve(false);
+      return fetch(LEAD_WEBHOOK_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
-      }).catch(function () {});
+        body: JSON.stringify(payload),
+        keepalive: true
+      }).then(function (res) {
+        return res.ok ? res.json() : null;
+      }).then(function (data) {
+        return !!(data && data.ok);
+      }).catch(function () { return false; });
     }
 
     function submitMandateForm(ev) {
@@ -8929,7 +8936,11 @@
 
       const text = "Chào Vũ (nhatoSG), tôi là " + name + " (" + phone + "). Nhu cầu tìm kiếm / ký gửi tài sản: " + note;
       copySafe(text);
-      sendOptionalLeadWebhook({ type: "VIP_MANDATE", name: name, phone: phone, criteria: note });
+      sendOptionalLeadWebhook({ type: "VIP_MANDATE", name: name, phone: phone, criteria: note }).then(function (received) {
+        if (received && msgEl) {
+          msgEl.textContent = "✓ Vũ đã nhận được yêu cầu và sẽ liên hệ lại. Cần gấp, Anh/Chị dán nội dung (đã chép sẵn) vào cửa sổ Zalo 0916.23.9898.";
+        }
+      });
 
       if (msgEl) {
         msgEl.textContent = "✓ Đã chuẩn bị nội dung vào bộ nhớ tạm — Vui lòng dán gửi qua cửa sổ Zalo 0916.23.9898 ( Vũ ).";

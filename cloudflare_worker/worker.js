@@ -1,7 +1,8 @@
 /**
  * nhatoSG Web AI Chat Advisor Worker (V4.10 — Gemini 4 Hydrogen + Personal Tone Vũ / nhatoSG).
  * Legacy /ai-search and search-bar { query } requests are permanently disabled (HTTP 410).
- * Credentials live solely in Worker secrets (env.GEMINI_API_KEY); no inventory or PII is stored here.
+ * Credentials live solely in Worker secrets (env.GEMINI_API_KEY, env.TELEGRAM_BOT_TOKEN, env.TELEGRAM_CHAT_ID).
+ * No inventory or PII is stored or logged here: a contact request is only relayed to Vũ's own Telegram chat.
  */
 export const MODEL_CHAIN = [
   "gemini-3.5-flash-lite",
@@ -21,6 +22,10 @@ const RATE_WINDOW_MS = 15 * 60 * 1000;
 const TOKEN_TTL_SEC = 7 * 86400;
 const AUTH_LIMIT = 10;
 const MEMBER_CHAT_LIMIT = 60;
+const LEAD_PATH = "/api/public/lead";
+const LEAD_LIMIT = 5;
+const LEAD_DAILY_MAX = 60;
+const LEAD_SEND_TIMEOUT_MS = 6000;
 
 const rateBuckets = new Map();
 let cachedSiteConfig;
@@ -910,6 +915,62 @@ async function reserveGeminiAttempt(env, signal) {
   }
 }
 
+function leadText(value, max) {
+  return String(value ?? "").replace(/[\u0000-\u0009\u000B-\u001F\u007F]/g, " ").trim().slice(0, max);
+}
+
+// Separate daily counter from the Gemini one. A broken counter must not lose a customer; only a full one refuses.
+async function reserveLead(env) {
+  const ns = env.GEMINI_DAILY_BUDGET;
+  if (!ns) return true;
+  try {
+    const quota = await withinTimeout(1500, (signal) => ns.get(ns.idFromName("nhatosg-lead-daily")).fetch(
+      "https://lead-budget.internal/reserve?limit=" + LEAD_DAILY_MAX,
+      { method: "POST", signal }
+    ));
+    return quota.status !== 429;
+  } catch {
+    return true;
+  }
+}
+
+async function handleLead(body, clientIp, env, jsonResp) {
+  const phone = String(body.phone || "").replace(/[\s.\-()]/g, "").replace(/^\+84/, "0");
+  const name = leadText(body.name, 80).replace(/\n/g, " ");
+  const criteria = leadText(body.criteria, 1000);
+  if (!/^0[35789]\d{8}$/.test(phone) || !name || !criteria) {
+    return jsonResp({ ok: false, error: "INVALID_LEAD" }, 400);
+  }
+  if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) {
+    return jsonResp({ ok: false, error: "LEAD_UNAVAILABLE" }, 503);
+  }
+  if (!takeRate(`lead:${clientIp}`, LEAD_LIMIT) || !(await reserveLead(env))) {
+    return jsonResp({ ok: false, error: "RATE_LIMITED" }, 429);
+  }
+  const text = [
+    "🔔 KHÁCH GỬI YÊU CẦU TỪ WEB",
+    `Tên: ${name}`,
+    `SĐT/Zalo: ${phone}`,
+    `Nhu cầu: ${criteria}`,
+    `Mở Zalo: https://zalo.me/${phone}`,
+  ].join("\n");
+  try {
+    const sent = await withinTimeout(LEAD_SEND_TIMEOUT_MS, (signal) => fetch(
+      `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendMessage`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text, disable_web_page_preview: true }),
+        signal,
+      }
+    ));
+    if (sent.ok) return jsonResp({ ok: true });
+  } catch {
+    // The page still opens Zalo with the text copied, so the customer is not blocked.
+  }
+  return jsonResp({ ok: false, error: "LEAD_SEND_FAILED" }, 502);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -951,6 +1012,7 @@ export default {
         enabled: cfg.mode !== "OFF",
         config_rev: cfg.config_rev,
         max_question_chars: MAX_QUESTION_CHARS,
+        lead_ready: Boolean(env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID),
       });
     }
 
@@ -980,6 +1042,8 @@ export default {
     }
 
     const clientIp = request.headers.get("CF-Connecting-IP") || "anonymous";
+
+    if (url.pathname === LEAD_PATH) return handleLead(body, clientIp, env, jsonResp);
 
     if (url.pathname === "/api/public/web-chat/auth") {
       if (!takeRate(`auth:${clientIp}`, AUTH_LIMIT)) {
